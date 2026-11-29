@@ -1,7 +1,7 @@
 {
  "date": "2026-11-28",
- "generatedAt": "2026-11-28T21:28:23Z",
- "forecastsRefreshedAt": "2026-11-28T21:20:45Z",
+ "generatedAt": "2026-11-29T02:55:30Z",
+ "forecastsRefreshedAt": "2026-11-29T02:42:37Z",
  "unit": "1 unit = 1% of bankroll",
  "rules": [
   "Spread picks in NFL, NBA and college basketball; one pick per game, including unstaked tracking picks. College football is off the card: forecast and tracked in the ledger only.",
@@ -14,8 +14,8 @@
   "A pick is locked at the line it was first listed with and graded at that line."
  ],
  "evidence": "Stakes require both documented evidence conditions; each pick shows its sport's backtest record and gate. Unstaked picks remain tracked. Historical bucket frequencies are not per-game probabilities.",
- "priced": 24,
- "qualified": 12,
+ "priced": 2,
+ "qualified": 0,
  "stakingGates": {
   "nfl": {
    "passed": false,
@@ -41,10 +41,10 @@
    "requiredLower": 0.524,
    "minimumLiveGames": 100,
    "liveClv": {
-    "count": 31,
+    "count": 34,
     "meanPts": 0.0,
     "totalPts": 0.0,
-    "positiveRate": 0.16129032258064516
+    "positiveRate": 0.14705882352941177
    }
   },
   "ncaab": {
@@ -56,28 +56,28 @@
    "requiredLower": 0.524,
    "minimumLiveGames": 100,
    "liveClv": {
-    "count": 411,
-    "meanPts": 0.2116788321167883,
-    "totalPts": 87.0,
-    "positiveRate": 0.24574209245742093
+    "count": 426,
+    "meanPts": 0.2136150234741784,
+    "totalPts": 91.0,
+    "positiveRate": 0.24647887323943662
    }
   }
  },
  "totalUnits": 0.0,
  "record": {
   "days": 17,
-  "wins": 69,
-  "losses": 81,
+  "wins": 70,
+  "losses": 85,
   "pushes": 0,
   "units": -9.564,
   "staked": 32.5,
   "roi": -0.2943,
-  "unstakedGraded": 94,
+  "unstakedGraded": 99,
   "clv": {
-   "count": 151,
-   "meanPts": 0.5662251655629139,
-   "totalPts": 85.5,
-   "positiveRate": 0.4105960264900662
+   "count": 158,
+   "meanPts": 0.5474683544303798,
+   "totalPts": 86.5,
+   "positiveRate": 0.4050632911392405
   }
  },
  "picks": [
@@ -508,11 +508,22 @@
    },
    "note": "model -1.1 vs market +5.5: leans UML by 6.6 pts (threshold 3.0)",
    "lockedAt": "2026-11-28T13:47:13Z",
-   "status": "started",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-11-28T21:28:24Z"
    },
-   "rank": 5
+   "rank": 5,
+   "clv": {
+    "points": 2.0,
+    "closeLine": 3.5,
+    "source": "last available pre-start ledger snapshot"
+   },
+   "result": {
+    "outcome": "win",
+    "homeScore": 60,
+    "awayScore": 63,
+    "units": 0.0
+   }
   },
   {
    "id": "ncaab:401917954",
@@ -605,11 +616,22 @@
    },
    "note": "model +14.5 vs market +6.5: leans FUR by 8.0 pts (threshold 3.0)",
    "lockedAt": "2026-11-28T13:47:13Z",
-   "status": "started",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-11-28T21:28:24Z"
    },
-   "rank": 2
+   "rank": 2,
+   "clv": {
+    "points": 0.0,
+    "closeLine": -6.5,
+    "source": "last available pre-start ledger snapshot"
+   },
+   "result": {
+    "outcome": "loss",
+    "homeScore": 90,
+    "awayScore": 86,
+    "units": -0.0
+   }
   },
   {
    "id": "nba:401910046",
@@ -702,7 +724,7 @@
    },
    "note": "model -1.4 vs market -6.5: leans WSH by 5.1 pts (threshold 3.0)",
    "lockedAt": "2026-11-28T21:28:23Z",
-   "status": "playable",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-11-28T21:28:24Z",
     "line": 6.5,
@@ -710,7 +732,18 @@
     "edgePts": 5.06,
     "lineObservedAt": "2026-11-28T21:18:08Z"
    },
-   "rank": 7
+   "rank": 7,
+   "clv": {
+    "points": 0.0,
+    "closeLine": 6.5,
+    "source": "last available pre-start ledger snapshot"
+   },
+   "result": {
+    "outcome": "loss",
+    "homeScore": 91,
+    "awayScore": 116,
+    "units": -0.0
+   }
   },
   {
    "id": "nba:401910047",
@@ -803,7 +836,7 @@
    },
    "note": "model +8.9 vs market +5.5: leans CHA by 3.4 pts (threshold 3.0)",
    "lockedAt": "2026-11-28T13:47:13Z",
-   "status": "edge-gone",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-11-28T21:28:24Z",
     "line": -6.5,
@@ -812,7 +845,18 @@
     "lineObservedAt": "2026-11-28T21:18:08Z"
    },
    "rank": 10,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "clv": {
+    "points": 1.0,
+    "closeLine": -6.5,
+    "source": "last available pre-start ledger snapshot"
+   },
+   "result": {
+    "outcome": "loss",
+    "homeScore": 116,
+    "awayScore": 118,
+    "units": -0.0
+   }
   },
   {
    "id": "ncaab:401912232",
@@ -905,7 +949,7 @@
    },
    "note": "model +14.9 vs market +8.5: leans ARMY by 6.4 pts (threshold 3.0)",
    "lockedAt": "2026-11-28T13:47:13Z",
-   "status": "playable",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-11-28T21:28:24Z",
     "line": -6.5,
@@ -914,7 +958,18 @@
     "lineObservedAt": "2026-11-28T21:20:42Z"
    },
    "rank": 6,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "clv": {
+    "points": -1.0,
+    "closeLine": -7.5,
+    "source": "last available pre-start ledger snapshot"
+   },
+   "result": {
+    "outcome": "loss",
+    "homeScore": 65,
+    "awayScore": 64,
+    "units": -0.0
+   }
   },
   {
    "id": "nba:401910048",
@@ -1007,15 +1062,16 @@
    },
    "note": "model +3.2 vs market -1.5: leans CHI by 4.7 pts (threshold 3.0)",
    "lockedAt": "2026-11-28T21:28:23Z",
-   "status": "playable",
+   "status": "started",
    "current": {
-    "checkedAt": "2026-11-28T21:28:24Z",
-    "line": 1.5,
-    "price": -110,
-    "edgePts": 4.67,
-    "lineObservedAt": "2026-11-28T21:18:08Z"
+    "checkedAt": "2026-11-29T02:55:33Z"
    },
-   "rank": 9
+   "rank": 9,
+   "clv": {
+    "points": 0.0,
+    "closeLine": 1.5,
+    "source": "last available pre-start ledger snapshot"
+   }
   },
   {
    "id": "nba:401910050",
@@ -1108,16 +1164,17 @@
    },
    "note": "model +7.4 vs market +12.5: leans PHI by 5.1 pts (threshold 3.0)",
    "lockedAt": "2026-11-28T13:47:13Z",
-   "status": "playable",
+   "status": "started",
    "current": {
-    "checkedAt": "2026-11-28T21:28:24Z",
-    "line": 13.5,
-    "price": -112,
-    "edgePts": 6.05,
-    "lineObservedAt": "2026-11-28T21:18:08Z"
+    "checkedAt": "2026-11-29T02:55:33Z"
    },
    "rank": 8,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "clv": {
+    "points": -1.0,
+    "closeLine": 13.5,
+    "source": "last available pre-start ledger snapshot"
+   }
   }
  ]
 }
