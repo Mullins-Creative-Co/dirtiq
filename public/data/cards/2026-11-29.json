@@ -1,7 +1,7 @@
 {
  "date": "2026-11-29",
- "generatedAt": "2026-11-29T19:50:49Z",
- "forecastsRefreshedAt": "2026-11-29T19:38:00Z",
+ "generatedAt": "2026-11-30T01:48:18Z",
+ "forecastsRefreshedAt": "2026-11-30T01:41:15Z",
  "unit": "1 unit = 1% of bankroll",
  "rules": [
   "Spread picks in NFL, NBA and college basketball; one pick per game, including unstaked tracking picks. College football is off the card: forecast and tracked in the ledger only.",
@@ -14,8 +14,8 @@
   "A pick is locked at the line it was first listed with and graded at that line."
  ],
  "evidence": "Stakes require both documented evidence conditions; each pick shows its sport's backtest record and gate. Unstaked picks remain tracked. Historical bucket frequencies are not per-game probabilities.",
- "priced": 37,
- "qualified": 14,
+ "priced": 1,
+ "qualified": 0,
  "stakingGates": {
   "nfl": {
    "passed": false,
@@ -26,10 +26,10 @@
    "requiredLower": 0.524,
    "minimumLiveGames": 100,
    "liveClv": {
-    "count": 11,
-    "meanPts": -0.045454545454545456,
+    "count": 18,
+    "meanPts": -0.027777777777777776,
     "totalPts": -0.5,
-    "positiveRate": 0.0
+    "positiveRate": 0.05555555555555555
    }
   },
   "nba": {
@@ -41,10 +41,10 @@
    "requiredLower": 0.524,
    "minimumLiveGames": 100,
    "liveClv": {
-    "count": 34,
-    "meanPts": 0.0,
-    "totalPts": 0.0,
-    "positiveRate": 0.14705882352941177
+    "count": 37,
+    "meanPts": -0.02702702702702703,
+    "totalPts": -1.0,
+    "positiveRate": 0.13513513513513514
    }
   },
   "ncaab": {
@@ -56,28 +56,28 @@
    "requiredLower": 0.524,
    "minimumLiveGames": 100,
    "liveClv": {
-    "count": 429,
-    "meanPts": 0.21445221445221446,
-    "totalPts": 92.0,
-    "positiveRate": 0.24708624708624707
+    "count": 442,
+    "meanPts": 0.19683257918552036,
+    "totalPts": 87.0,
+    "positiveRate": 0.2420814479638009
    }
   }
  },
  "totalUnits": 0.0,
  "record": {
-  "days": 17,
-  "wins": 71,
-  "losses": 86,
+  "days": 18,
+  "wins": 77,
+  "losses": 94,
   "pushes": 0,
   "units": -9.564,
   "staked": 32.5,
   "roi": -0.2943,
-  "unstakedGraded": 101,
+  "unstakedGraded": 115,
   "clv": {
-   "count": 158,
-   "meanPts": 0.5474683544303798,
-   "totalPts": 86.5,
-   "positiveRate": 0.4050632911392405
+   "count": 173,
+   "meanPts": 0.5317919075144508,
+   "totalPts": 92.0,
+   "positiveRate": 0.3988439306358382
   }
  },
  "picks": [
@@ -172,11 +172,22 @@
    },
    "note": "model +4.4 vs market -1.5: leans MASS by 5.9 pts (threshold 3.0)",
    "lockedAt": "2026-11-29T11:15:49Z",
-   "status": "started",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-11-29T19:50:52Z"
    },
-   "rank": 6
+   "rank": 6,
+   "clv": {
+    "points": -1.0,
+    "closeLine": 2.5,
+    "source": "last available pre-start ledger snapshot"
+   },
+   "result": {
+    "outcome": "win",
+    "homeScore": 66,
+    "awayScore": 62,
+    "units": 0.0
+   }
   },
   {
    "id": "nfl:2026_12_BAL_HOU",
@@ -269,11 +280,22 @@
    },
    "note": "model +8.6 vs market +6.5: leans HOU by 2.1 pts (threshold 2.0)",
    "lockedAt": "2026-11-29T11:15:49Z",
-   "status": "started",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-11-29T19:50:52Z"
    },
-   "rank": 11
+   "rank": 11,
+   "clv": {
+    "points": 0.0,
+    "closeLine": -6.5,
+    "source": "last available pre-start ledger snapshot"
+   },
+   "result": {
+    "outcome": "loss",
+    "homeScore": 26,
+    "awayScore": 23,
+    "units": -0.0
+   }
   },
   {
    "id": "nfl:2026_12_TEN_JAX",
@@ -366,11 +388,22 @@
    },
    "note": "model +17.3 vs market +13.5: leans JAX by 3.8 pts (threshold 2.0)",
    "lockedAt": "2026-11-29T11:15:49Z",
-   "status": "started",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-11-29T19:50:52Z"
    },
-   "rank": 8
+   "rank": 8,
+   "clv": {
+    "points": 0.0,
+    "closeLine": -13.5,
+    "source": "last available pre-start ledger snapshot"
+   },
+   "result": {
+    "outcome": "win",
+    "homeScore": 37,
+    "awayScore": 20,
+    "units": 0.0
+   }
   },
   {
    "id": "ncaab:401920280",
@@ -463,11 +496,22 @@
    },
    "note": "model +16.8 vs market +22.5: leans CAN by 5.7 pts (threshold 3.0)",
    "lockedAt": "2026-11-29T11:15:49Z",
-   "status": "started",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-11-29T19:50:52Z"
    },
-   "rank": 7
+   "rank": 7,
+   "clv": {
+    "points": 0.0,
+    "closeLine": 22.5,
+    "source": "last available pre-start ledger snapshot"
+   },
+   "result": {
+    "outcome": "win",
+    "homeScore": 83,
+    "awayScore": 66,
+    "units": 0.0
+   }
   },
   {
    "id": "ncaab:401920869",
@@ -560,11 +604,22 @@
    },
    "note": "model +14.6 vs market +7.5: leans SHU by 7.1 pts (threshold 3.0)",
    "lockedAt": "2026-11-29T11:15:49Z",
-   "status": "started",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-11-29T19:50:52Z"
    },
-   "rank": 3
+   "rank": 3,
+   "clv": {
+    "points": -1.0,
+    "closeLine": -6.5,
+    "source": "last available pre-start ledger snapshot"
+   },
+   "result": {
+    "outcome": "loss",
+    "homeScore": 108,
+    "awayScore": 103,
+    "units": -0.0
+   }
   },
   {
    "id": "nba:401910054",
@@ -657,7 +712,7 @@
    },
    "note": "model +2.8 vs market -1.5: leans CLE by 4.3 pts (threshold 3.0)",
    "lockedAt": "2026-11-29T11:15:49Z",
-   "status": "edge-gone",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-11-29T19:50:52Z",
     "line": -1.5,
@@ -666,7 +721,18 @@
     "lineObservedAt": "2026-11-29T19:33:39Z"
    },
    "rank": 10,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "clv": {
+    "points": 3.0,
+    "closeLine": -1.5,
+    "source": "last available pre-start ledger snapshot"
+   },
+   "result": {
+    "outcome": "loss",
+    "homeScore": 119,
+    "awayScore": 124,
+    "units": -0.0
+   }
   },
   {
    "id": "nba:401910051",
@@ -759,7 +825,7 @@
    },
    "note": "model +0.9 vs market -3.5: leans MEM by 4.4 pts (threshold 3.0)",
    "lockedAt": "2026-11-29T11:15:49Z",
-   "status": "playable",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-11-29T19:50:52Z",
     "line": 4.5,
@@ -768,7 +834,18 @@
     "lineObservedAt": "2026-11-29T19:33:39Z"
    },
    "rank": 14,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "clv": {
+    "points": -1.0,
+    "closeLine": 4.5,
+    "source": "last available pre-start ledger snapshot"
+   },
+   "result": {
+    "outcome": "loss",
+    "homeScore": 95,
+    "awayScore": 103,
+    "units": -0.0
+   }
   },
   {
    "id": "ncaab:401918456",
@@ -861,7 +938,7 @@
    },
    "note": "model +14.2 vs market +6.5: leans JMU by 7.7 pts (threshold 3.0)",
    "lockedAt": "2026-11-29T11:15:49Z",
-   "status": "playable",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-11-29T19:50:52Z",
     "line": -5.5,
@@ -870,7 +947,18 @@
     "lineObservedAt": "2026-11-29T19:37:52Z"
    },
    "rank": 1,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "clv": {
+    "points": -1.0,
+    "closeLine": -5.5,
+    "source": "last available pre-start ledger snapshot"
+   },
+   "result": {
+    "outcome": "loss",
+    "homeScore": 90,
+    "awayScore": 86,
+    "units": -0.0
+   }
   },
   {
    "id": "ncaab:401925831",
@@ -963,7 +1051,7 @@
    },
    "note": "model +17.3 vs market +10.5: leans BOIS by 6.8 pts (threshold 3.0)",
    "lockedAt": "2026-11-29T11:15:49Z",
-   "status": "playable",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-11-29T19:50:52Z",
     "line": -11.5,
@@ -972,7 +1060,18 @@
     "lineObservedAt": "2026-11-29T19:37:52Z"
    },
    "rank": 5,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "clv": {
+    "points": 3.0,
+    "closeLine": -13.5,
+    "source": "last available pre-start ledger snapshot"
+   },
+   "result": {
+    "outcome": "win",
+    "homeScore": 97,
+    "awayScore": 73,
+    "units": 0.0
+   }
   },
   {
    "id": "ncaab:401929368",
@@ -1065,7 +1164,7 @@
    },
    "note": "model +0.6 vs market -6.5: leans TXSO by 7.1 pts (threshold 3.0)",
    "lockedAt": "2026-11-29T11:15:49Z",
-   "status": "playable",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-11-29T19:50:52Z",
     "line": 3.5,
@@ -1074,7 +1173,18 @@
     "lineObservedAt": "2026-11-29T19:37:52Z"
    },
    "rank": 2,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "clv": {
+    "points": 3.0,
+    "closeLine": 3.5,
+    "source": "last available pre-start ledger snapshot"
+   },
+   "result": {
+    "outcome": "loss",
+    "homeScore": 55,
+    "awayScore": 76,
+    "units": -0.0
+   }
   },
   {
    "id": "nfl:2026_12_SEA_SF",
@@ -1167,7 +1277,7 @@
    },
    "note": "model +3.2 vs market -1.5: leans SF by 4.7 pts (threshold 2.0)",
    "lockedAt": "2026-11-29T11:15:49Z",
-   "status": "playable",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-11-29T19:50:52Z",
     "line": 1.5,
@@ -1176,7 +1286,18 @@
     "lineObservedAt": "2026-11-29T19:33:32Z"
    },
    "rank": 4,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "clv": {
+    "points": 0.0,
+    "closeLine": 1.5,
+    "source": "last available pre-start ledger snapshot"
+   },
+   "result": {
+    "outcome": "win",
+    "homeScore": 20,
+    "awayScore": 17,
+    "units": 0.0
+   }
   },
   {
    "id": "nfl:2026_12_WAS_ARI",
@@ -1269,7 +1390,7 @@
    },
    "note": "model -3.4 vs market -6.5: leans ARI by 3.1 pts (threshold 2.0)",
    "lockedAt": "2026-11-29T11:15:49Z",
-   "status": "playable",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-11-29T19:50:52Z",
     "line": 6.5,
@@ -1278,7 +1399,18 @@
     "lineObservedAt": "2026-11-29T19:33:32Z"
    },
    "rank": 13,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "clv": {
+    "points": 0.5,
+    "closeLine": 6.0,
+    "source": "last available pre-start ledger snapshot"
+   },
+   "result": {
+    "outcome": "loss",
+    "homeScore": 17,
+    "awayScore": 27,
+    "units": -0.0
+   }
   },
   {
    "id": "nba:401910055",
@@ -1371,7 +1503,7 @@
    },
    "note": "model +9.3 vs market +4.5: leans DET by 4.8 pts (threshold 3.0)",
    "lockedAt": "2026-11-29T11:15:49Z",
-   "status": "playable",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-11-29T19:50:52Z",
     "line": -4.5,
@@ -1380,7 +1512,18 @@
     "lineObservedAt": "2026-11-29T19:33:39Z"
    },
    "rank": 12,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "clv": {
+    "points": -1.0,
+    "closeLine": -3.5,
+    "source": "last available pre-start ledger snapshot"
+   },
+   "result": {
+    "outcome": "loss",
+    "homeScore": 101,
+    "awayScore": 108,
+    "units": -0.0
+   }
   },
   {
    "id": "nba:401910057",
@@ -1473,7 +1616,7 @@
    },
    "note": "model +1.5 vs market -3.5: leans TOR by 5.0 pts (threshold 3.0)",
    "lockedAt": "2026-11-29T11:15:49Z",
-   "status": "playable",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-11-29T19:50:52Z",
     "line": 2.5,
@@ -1482,7 +1625,18 @@
     "lineObservedAt": "2026-11-29T19:33:39Z"
    },
    "rank": 9,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "clv": {
+    "points": 1.0,
+    "closeLine": 2.5,
+    "source": "last available pre-start ledger snapshot"
+   },
+   "result": {
+    "outcome": "win",
+    "homeScore": 118,
+    "awayScore": 105,
+    "units": 0.0
+   }
   },
   {
    "id": "nfl:2026_12_LV_CLE",
@@ -1575,16 +1729,17 @@
    },
    "note": "model +3.6 vs market +6.0: leans LV by 2.4 pts (threshold 2.0)",
    "lockedAt": "2026-11-29T11:15:49Z",
-   "status": "playable",
+   "status": "started",
    "current": {
-    "checkedAt": "2026-11-29T19:50:52Z",
-    "line": 6.0,
-    "price": -110,
-    "edgePts": 2.38,
-    "lineObservedAt": "2026-11-29T19:33:32Z"
+    "checkedAt": "2026-11-30T01:48:19Z"
    },
    "rank": 15,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "clv": {
+    "points": 0.0,
+    "closeLine": 6.0,
+    "source": "last available pre-start ledger snapshot"
+   }
   }
  ]
 }

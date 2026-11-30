@@ -1,15 +1,15 @@
 {
  "sport": "nfl",
  "label": "NFL",
- "generatedAt": "2026-11-29T19:33:35Z",
+ "generatedAt": "2026-11-30T01:38:23Z",
  "modelId": "nfl-kalman",
  "modelVersion": "1.1",
- "dataThrough": "2026-11-27",
+ "dataThrough": "2026-11-29",
  "sources": [
   {
    "url": "https://github.com/nflverse/nfldata/raw/master/data/games.csv",
-   "sha256": "c2ea0dbd7ac29f751dbe6c2977b9e77874523edc145471d52b8d4157e6fd4135",
-   "retrievedAt": "2026-11-29T19:33:32Z"
+   "sha256": "6f8d48a74a99105c8bbb1caf254f5140d9d403166f7c73db2bdcef6cbf47a49f",
+   "retrievedAt": "2026-11-30T01:38:20Z"
   }
  ],
  "backtest": {
@@ -2964,25 +2964,19 @@
  "ratings": [
   {
    "team": "JAX",
-   "rating": 7.77,
-   "sd": 3.6,
+   "rating": 7.78,
+   "sd": 3.52,
    "rank": 1,
-   "games": 10,
-   "updatedAt": "2026-11-27T20:00:00Z",
+   "games": 11,
+   "updatedAt": "2026-11-29T21:25:00Z",
    "form": {
     "season": 2026,
-    "games": 10,
-    "wins": 7,
+    "games": 11,
+    "wins": 8,
     "losses": 3,
     "ties": 0,
-    "avgMargin": 12.0,
+    "avgMargin": 12.45,
     "last": [
-     {
-      "date": "2026-10-18T13:30:00Z",
-      "opponent": "HOU",
-      "home": true,
-      "margin": -3.0
-     },
      {
       "date": "2026-11-01T18:00:00Z",
       "opponent": "IND",
@@ -3006,18 +3000,24 @@
       "opponent": "NYG",
       "home": false,
       "margin": -5.0
+     },
+     {
+      "date": "2026-11-29T18:00:00Z",
+      "opponent": "TEN",
+      "home": true,
+      "margin": 17.0
      }
     ],
-    "lastRecord": "3-2"
+    "lastRecord": "4-1"
    }
   },
   {
    "team": "BUF",
-   "rating": 7.22,
-   "sd": 3.47,
+   "rating": 7.25,
+   "sd": 3.5,
    "rank": 2,
    "games": 11,
-   "updatedAt": "2026-11-27T20:00:00Z",
+   "updatedAt": "2026-11-29T21:25:00Z",
    "form": {
     "season": 2026,
     "games": 11,
@@ -3062,25 +3062,19 @@
   },
   {
    "team": "SF",
-   "rating": 6.19,
-   "sd": 3.6,
+   "rating": 6.16,
+   "sd": 3.51,
    "rank": 3,
-   "games": 10,
-   "updatedAt": "2026-11-27T20:00:00Z",
+   "games": 11,
+   "updatedAt": "2026-11-29T21:25:00Z",
    "form": {
     "season": 2026,
-    "games": 10,
-    "wins": 9,
+    "games": 11,
+    "wins": 10,
     "losses": 1,
     "ties": 0,
-    "avgMargin": 11.0,
+    "avgMargin": 10.27,
     "last": [
-     {
-      "date": "2026-10-20T00:15:00Z",
-      "opponent": "WAS",
-      "home": true,
-      "margin": 6.0
-     },
      {
       "date": "2026-10-25T17:00:00Z",
       "opponent": "ATL",
@@ -3104,6 +3098,12 @@
       "opponent": "MIN",
       "home": true,
       "margin": 25.0
+     },
+     {
+      "date": "2026-11-29T21:25:00Z",
+      "opponent": "SEA",
+      "home": true,
+      "margin": 3.0
      }
     ],
     "lastRecord": "4-1"
@@ -3111,11 +3111,11 @@
   },
   {
    "team": "LA",
-   "rating": 5.87,
-   "sd": 3.51,
+   "rating": 5.78,
+   "sd": 3.55,
    "rank": 4,
    "games": 11,
-   "updatedAt": "2026-11-27T20:00:00Z",
+   "updatedAt": "2026-11-29T21:25:00Z",
    "form": {
     "season": 2026,
     "games": 11,
@@ -3160,11 +3160,11 @@
   },
   {
    "team": "KC",
-   "rating": 5.12,
-   "sd": 3.47,
+   "rating": 5.01,
+   "sd": 3.5,
    "rank": 5,
    "games": 11,
-   "updatedAt": "2026-11-27T20:00:00Z",
+   "updatedAt": "2026-11-29T21:25:00Z",
    "form": {
     "season": 2026,
     "games": 11,
@@ -3209,25 +3209,19 @@
   },
   {
    "team": "SEA",
-   "rating": 5.04,
-   "sd": 3.64,
+   "rating": 5.01,
+   "sd": 3.55,
    "rank": 6,
-   "games": 10,
-   "updatedAt": "2026-11-27T20:00:00Z",
+   "games": 11,
+   "updatedAt": "2026-11-29T21:25:00Z",
    "form": {
     "season": 2026,
-    "games": 10,
+    "games": 11,
     "wins": 6,
-    "losses": 4,
+    "losses": 5,
     "ties": 0,
-    "avgMargin": 4.8,
+    "avgMargin": 4.09,
     "last": [
-     {
-      "date": "2026-10-16T00:15:00Z",
-      "opponent": "DEN",
-      "home": false,
-      "margin": -3.0
-     },
      {
       "date": "2026-10-26T00:20:00Z",
       "opponent": "KC",
@@ -3251,6 +3245,12 @@
       "opponent": "LV",
       "home": false,
       "margin": 8.0
+     },
+     {
+      "date": "2026-11-29T21:25:00Z",
+      "opponent": "SF",
+      "home": false,
+      "margin": -3.0
      }
     ],
     "lastRecord": "3-2"
@@ -3258,11 +3258,11 @@
   },
   {
    "team": "DET",
-   "rating": 4.26,
-   "sd": 3.48,
+   "rating": 4.35,
+   "sd": 3.51,
    "rank": 7,
    "games": 11,
-   "updatedAt": "2026-11-27T20:00:00Z",
+   "updatedAt": "2026-11-29T21:25:00Z",
    "form": {
     "season": 2026,
     "games": 11,
@@ -3307,25 +3307,19 @@
   },
   {
    "team": "CIN",
-   "rating": 4.1,
-   "sd": 3.6,
+   "rating": 4.11,
+   "sd": 3.5,
    "rank": 8,
-   "games": 10,
-   "updatedAt": "2026-11-27T20:00:00Z",
+   "games": 11,
+   "updatedAt": "2026-11-29T21:25:00Z",
    "form": {
     "season": 2026,
-    "games": 10,
-    "wins": 7,
+    "games": 11,
+    "wins": 8,
     "losses": 3,
     "ties": 0,
-    "avgMargin": 8.3,
+    "avgMargin": 8.45,
     "last": [
-     {
-      "date": "2026-10-25T17:00:00Z",
-      "opponent": "BAL",
-      "home": false,
-      "margin": 22.0
-     },
      {
       "date": "2026-11-01T18:00:00Z",
       "opponent": "TEN",
@@ -3349,6 +3343,12 @@
       "opponent": "WAS",
       "home": false,
       "margin": -2.0
+     },
+     {
+      "date": "2026-11-29T18:00:00Z",
+      "opponent": "NO",
+      "home": true,
+      "margin": 10.0
      }
     ],
     "lastRecord": "4-1"
@@ -3356,11 +3356,11 @@
   },
   {
    "team": "CHI",
-   "rating": 3.98,
-   "sd": 3.5,
+   "rating": 4.08,
+   "sd": 3.53,
    "rank": 9,
    "games": 11,
-   "updatedAt": "2026-11-27T20:00:00Z",
+   "updatedAt": "2026-11-29T21:25:00Z",
    "form": {
     "season": 2026,
     "games": 11,
@@ -3405,25 +3405,19 @@
   },
   {
    "team": "HOU",
-   "rating": 3.54,
-   "sd": 3.61,
+   "rating": 3.04,
+   "sd": 3.52,
    "rank": 10,
-   "games": 10,
-   "updatedAt": "2026-11-27T20:00:00Z",
+   "games": 11,
+   "updatedAt": "2026-11-29T21:25:00Z",
    "form": {
     "season": 2026,
-    "games": 10,
-    "wins": 4,
+    "games": 11,
+    "wins": 5,
     "losses": 6,
     "ties": 0,
-    "avgMargin": 3.7,
+    "avgMargin": 3.64,
     "last": [
-     {
-      "date": "2026-10-18T13:30:00Z",
-      "opponent": "JAX",
-      "home": false,
-      "margin": 3.0
-     },
      {
       "date": "2026-10-25T17:00:00Z",
       "opponent": "NYG",
@@ -3447,6 +3441,12 @@
       "opponent": "IND",
       "home": true,
       "margin": 23.0
+     },
+     {
+      "date": "2026-11-29T18:00:00Z",
+      "opponent": "BAL",
+      "home": true,
+      "margin": 3.0
      }
     ],
     "lastRecord": "3-2"
@@ -3454,25 +3454,19 @@
   },
   {
    "team": "MIN",
-   "rating": 1.95,
-   "sd": 3.6,
+   "rating": 2.4,
+   "sd": 3.5,
    "rank": 11,
-   "games": 10,
-   "updatedAt": "2026-11-27T20:00:00Z",
+   "games": 11,
+   "updatedAt": "2026-11-29T21:25:00Z",
    "form": {
     "season": 2026,
-    "games": 10,
-    "wins": 7,
+    "games": 11,
+    "wins": 8,
     "losses": 3,
     "ties": 0,
-    "avgMargin": 2.5,
+    "avgMargin": 3.55,
     "last": [
-     {
-      "date": "2026-10-25T17:00:00Z",
-      "opponent": "IND",
-      "home": true,
-      "margin": 6.0
-     },
      {
       "date": "2026-11-01T18:00:00Z",
       "opponent": "DET",
@@ -3496,67 +3490,73 @@
       "opponent": "SF",
       "home": false,
       "margin": -25.0
+     },
+     {
+      "date": "2026-11-29T18:00:00Z",
+      "opponent": "ATL",
+      "home": true,
+      "margin": 14.0
      }
     ],
     "lastRecord": "2-3"
    }
   },
   {
-   "team": "DEN",
-   "rating": 1.76,
-   "sd": 3.5,
+   "team": "NE",
+   "rating": 1.96,
+   "sd": 3.53,
    "rank": 12,
    "games": 11,
-   "updatedAt": "2026-11-27T20:00:00Z",
+   "updatedAt": "2026-11-29T21:25:00Z",
    "form": {
     "season": 2026,
     "games": 11,
-    "wins": 8,
-    "losses": 3,
+    "wins": 6,
+    "losses": 5,
     "ties": 0,
     "avgMargin": 0.36,
     "last": [
      {
-      "date": "2026-10-25T20:05:00Z",
-      "opponent": "ARI",
+      "date": "2026-10-23T00:15:00Z",
+      "opponent": "CHI",
       "home": false,
-      "margin": 14.0
+      "margin": -6.0
      },
      {
       "date": "2026-11-01T21:25:00Z",
-      "opponent": "KC",
-      "home": true,
-      "margin": 4.0
-     },
-     {
-      "date": "2026-11-08T18:00:00Z",
-      "opponent": "CAR",
+      "opponent": "MIA",
       "home": false,
       "margin": 5.0
      },
      {
-      "date": "2026-11-22T21:25:00Z",
-      "opponent": "LV",
+      "date": "2026-11-08T21:25:00Z",
+      "opponent": "GB",
       "home": true,
-      "margin": 14.0
+      "margin": -18.0
      },
      {
-      "date": "2026-11-27T20:00:00Z",
-      "opponent": "PIT",
+      "date": "2026-11-15T14:30:00Z",
+      "opponent": "DET",
       "home": false,
-      "margin": -22.0
+      "margin": -25.0
+     },
+     {
+      "date": "2026-11-29T21:05:00Z",
+      "opponent": "LAC",
+      "home": false,
+      "margin": 25.0
      }
     ],
-    "lastRecord": "4-1"
+    "lastRecord": "2-3"
    }
   },
   {
    "team": "PIT",
-   "rating": 1.67,
-   "sd": 3.5,
+   "rating": 1.69,
+   "sd": 3.53,
    "rank": 13,
    "games": 11,
-   "updatedAt": "2026-11-27T20:00:00Z",
+   "updatedAt": "2026-11-29T21:25:00Z",
    "form": {
     "season": 2026,
     "games": 11,
@@ -3600,12 +3600,61 @@
    }
   },
   {
-   "team": "TB",
-   "rating": 1.09,
-   "sd": 3.64,
+   "team": "DEN",
+   "rating": 1.68,
+   "sd": 3.53,
    "rank": 14,
+   "games": 11,
+   "updatedAt": "2026-11-29T21:25:00Z",
+   "form": {
+    "season": 2026,
+    "games": 11,
+    "wins": 8,
+    "losses": 3,
+    "ties": 0,
+    "avgMargin": 0.36,
+    "last": [
+     {
+      "date": "2026-10-25T20:05:00Z",
+      "opponent": "ARI",
+      "home": false,
+      "margin": 14.0
+     },
+     {
+      "date": "2026-11-01T21:25:00Z",
+      "opponent": "KC",
+      "home": true,
+      "margin": 4.0
+     },
+     {
+      "date": "2026-11-08T18:00:00Z",
+      "opponent": "CAR",
+      "home": false,
+      "margin": 5.0
+     },
+     {
+      "date": "2026-11-22T21:25:00Z",
+      "opponent": "LV",
+      "home": true,
+      "margin": 14.0
+     },
+     {
+      "date": "2026-11-27T20:00:00Z",
+      "opponent": "PIT",
+      "home": false,
+      "margin": -22.0
+     }
+    ],
+    "lastRecord": "4-1"
+   }
+  },
+  {
+   "team": "TB",
+   "rating": 1.1,
+   "sd": 3.67,
+   "rank": 15,
    "games": 10,
-   "updatedAt": "2026-11-27T20:00:00Z",
+   "updatedAt": "2026-11-29T21:25:00Z",
    "form": {
     "season": 2026,
     "games": 10,
@@ -3650,11 +3699,11 @@
   },
   {
    "team": "GB",
-   "rating": 0.63,
-   "sd": 3.53,
-   "rank": 15,
+   "rating": 0.77,
+   "sd": 3.56,
+   "rank": 16,
    "games": 11,
-   "updatedAt": "2026-11-27T20:00:00Z",
+   "updatedAt": "2026-11-29T21:25:00Z",
    "form": {
     "season": 2026,
     "games": 11,
@@ -3698,75 +3747,20 @@
    }
   },
   {
-   "team": "NE",
-   "rating": 0.38,
-   "sd": 3.63,
-   "rank": 16,
-   "games": 10,
-   "updatedAt": "2026-11-27T20:00:00Z",
-   "form": {
-    "season": 2026,
-    "games": 10,
-    "wins": 5,
-    "losses": 5,
-    "ties": 0,
-    "avgMargin": -2.1,
-    "last": [
-     {
-      "date": "2026-10-18T17:00:00Z",
-      "opponent": "NYJ",
-      "home": true,
-      "margin": 7.0
-     },
-     {
-      "date": "2026-10-23T00:15:00Z",
-      "opponent": "CHI",
-      "home": false,
-      "margin": -6.0
-     },
-     {
-      "date": "2026-11-01T21:25:00Z",
-      "opponent": "MIA",
-      "home": false,
-      "margin": 5.0
-     },
-     {
-      "date": "2026-11-08T21:25:00Z",
-      "opponent": "GB",
-      "home": true,
-      "margin": -18.0
-     },
-     {
-      "date": "2026-11-15T14:30:00Z",
-      "opponent": "DET",
-      "home": false,
-      "margin": -25.0
-     }
-    ],
-    "lastRecord": "2-3"
-   }
-  },
-  {
    "team": "NYG",
-   "rating": -0.17,
-   "sd": 3.63,
+   "rating": -0.04,
+   "sd": 3.53,
    "rank": 17,
-   "games": 10,
-   "updatedAt": "2026-11-27T20:00:00Z",
+   "games": 11,
+   "updatedAt": "2026-11-29T21:25:00Z",
    "form": {
     "season": 2026,
-    "games": 10,
-    "wins": 6,
+    "games": 11,
+    "wins": 7,
     "losses": 3,
     "ties": 1,
-    "avgMargin": 1.2,
+    "avgMargin": 1.45,
     "last": [
-     {
-      "date": "2026-10-18T17:00:00Z",
-      "opponent": "NO",
-      "home": true,
-      "margin": -7.0
-     },
      {
       "date": "2026-10-25T17:00:00Z",
       "opponent": "HOU",
@@ -3790,18 +3784,24 @@
       "opponent": "JAX",
       "home": true,
       "margin": 5.0
+     },
+     {
+      "date": "2026-11-29T18:00:00Z",
+      "opponent": "IND",
+      "home": false,
+      "margin": 4.0
      }
     ],
-    "lastRecord": "3-2"
+    "lastRecord": "4-1"
    }
   },
   {
    "team": "DAL",
-   "rating": -0.58,
-   "sd": 3.43,
+   "rating": -0.6,
+   "sd": 3.46,
    "rank": 18,
    "games": 12,
-   "updatedAt": "2026-11-27T20:00:00Z",
+   "updatedAt": "2026-11-29T21:25:00Z",
    "form": {
     "season": 2026,
     "games": 12,
@@ -3846,25 +3846,19 @@
   },
   {
    "team": "WAS",
-   "rating": -1.39,
-   "sd": 3.62,
+   "rating": -0.92,
+   "sd": 3.52,
    "rank": 19,
-   "games": 10,
-   "updatedAt": "2026-11-27T20:00:00Z",
+   "games": 11,
+   "updatedAt": "2026-11-29T21:25:00Z",
    "form": {
     "season": 2026,
-    "games": 10,
-    "wins": 4,
+    "games": 11,
+    "wins": 5,
     "losses": 5,
     "ties": 1,
-    "avgMargin": -2.5,
+    "avgMargin": -1.36,
     "last": [
-     {
-      "date": "2026-10-20T00:15:00Z",
-      "opponent": "SF",
-      "home": false,
-      "margin": -6.0
-     },
      {
       "date": "2026-11-02T01:20:00Z",
       "opponent": "PHI",
@@ -3888,18 +3882,24 @@
       "opponent": "CIN",
       "home": true,
       "margin": 2.0
+     },
+     {
+      "date": "2026-11-29T21:25:00Z",
+      "opponent": "ARI",
+      "home": false,
+      "margin": 10.0
      }
     ],
-    "lastRecord": "3-2"
+    "lastRecord": "4-1"
    }
   },
   {
    "team": "CAR",
-   "rating": -2.24,
-   "sd": 3.59,
+   "rating": -2.21,
+   "sd": 3.62,
    "rank": 20,
    "games": 10,
-   "updatedAt": "2026-11-27T20:00:00Z",
+   "updatedAt": "2026-11-29T21:25:00Z",
    "form": {
     "season": 2026,
     "games": 10,
@@ -3943,12 +3943,61 @@
    }
   },
   {
-   "team": "PHI",
-   "rating": -2.88,
-   "sd": 3.52,
+   "team": "BAL",
+   "rating": -2.75,
+   "sd": 3.44,
    "rank": 21,
+   "games": 12,
+   "updatedAt": "2026-11-29T21:25:00Z",
+   "form": {
+    "season": 2026,
+    "games": 12,
+    "wins": 4,
+    "losses": 8,
+    "ties": 0,
+    "avgMargin": -4.58,
+    "last": [
+     {
+      "date": "2026-11-01T18:00:00Z",
+      "opponent": "BUF",
+      "home": false,
+      "margin": -26.0
+     },
+     {
+      "date": "2026-11-06T01:15:00Z",
+      "opponent": "JAX",
+      "home": true,
+      "margin": -23.0
+     },
+     {
+      "date": "2026-11-17T01:15:00Z",
+      "opponent": "LAC",
+      "home": true,
+      "margin": -3.0
+     },
+     {
+      "date": "2026-11-22T18:00:00Z",
+      "opponent": "CAR",
+      "home": false,
+      "margin": -2.0
+     },
+     {
+      "date": "2026-11-29T18:00:00Z",
+      "opponent": "HOU",
+      "home": false,
+      "margin": -3.0
+     }
+    ],
+    "lastRecord": "0-5"
+   }
+  },
+  {
+   "team": "PHI",
+   "rating": -2.84,
+   "sd": 3.55,
+   "rank": 22,
    "games": 11,
-   "updatedAt": "2026-11-27T20:00:00Z",
+   "updatedAt": "2026-11-29T21:25:00Z",
    "form": {
     "season": 2026,
     "games": 11,
@@ -3992,61 +4041,12 @@
    }
   },
   {
-   "team": "BAL",
-   "rating": -3.04,
-   "sd": 3.53,
-   "rank": 22,
-   "games": 11,
-   "updatedAt": "2026-11-27T20:00:00Z",
-   "form": {
-    "season": 2026,
-    "games": 11,
-    "wins": 4,
-    "losses": 7,
-    "ties": 0,
-    "avgMargin": -4.73,
-    "last": [
-     {
-      "date": "2026-10-25T17:00:00Z",
-      "opponent": "CIN",
-      "home": true,
-      "margin": -22.0
-     },
-     {
-      "date": "2026-11-01T18:00:00Z",
-      "opponent": "BUF",
-      "home": false,
-      "margin": -26.0
-     },
-     {
-      "date": "2026-11-06T01:15:00Z",
-      "opponent": "JAX",
-      "home": true,
-      "margin": -23.0
-     },
-     {
-      "date": "2026-11-17T01:15:00Z",
-      "opponent": "LAC",
-      "home": true,
-      "margin": -3.0
-     },
-     {
-      "date": "2026-11-22T18:00:00Z",
-      "opponent": "CAR",
-      "home": false,
-      "margin": -2.0
-     }
-    ],
-    "lastRecord": "0-5"
-   }
-  },
-  {
    "team": "CLE",
-   "rating": -3.24,
-   "sd": 3.66,
+   "rating": -3.22,
+   "sd": 3.69,
    "rank": 23,
    "games": 10,
-   "updatedAt": "2026-11-27T20:00:00Z",
+   "updatedAt": "2026-11-29T21:25:00Z",
    "form": {
     "season": 2026,
     "games": 10,
@@ -4091,25 +4091,19 @@
   },
   {
    "team": "NO",
-   "rating": -3.64,
-   "sd": 3.61,
+   "rating": -3.63,
+   "sd": 3.51,
    "rank": 24,
-   "games": 10,
-   "updatedAt": "2026-11-27T20:00:00Z",
+   "games": 11,
+   "updatedAt": "2026-11-29T21:25:00Z",
    "form": {
     "season": 2026,
-    "games": 10,
+    "games": 11,
     "wins": 3,
-    "losses": 7,
+    "losses": 8,
     "ties": 0,
-    "avgMargin": -4.2,
+    "avgMargin": -4.73,
     "last": [
-     {
-      "date": "2026-10-18T17:00:00Z",
-      "opponent": "NYG",
-      "home": false,
-      "margin": 7.0
-     },
      {
       "date": "2026-10-25T13:30:00Z",
       "opponent": "PIT",
@@ -4133,32 +4127,32 @@
       "opponent": "CHI",
       "home": false,
       "margin": -8.0
+     },
+     {
+      "date": "2026-11-29T18:00:00Z",
+      "opponent": "CIN",
+      "home": false,
+      "margin": -10.0
      }
     ],
-    "lastRecord": "2-3"
+    "lastRecord": "1-4"
    }
   },
   {
    "team": "ATL",
-   "rating": -3.65,
-   "sd": 3.65,
+   "rating": -4.1,
+   "sd": 3.55,
    "rank": 25,
-   "games": 10,
-   "updatedAt": "2026-11-27T20:00:00Z",
+   "games": 11,
+   "updatedAt": "2026-11-29T21:25:00Z",
    "form": {
     "season": 2026,
-    "games": 10,
+    "games": 11,
     "wins": 3,
-    "losses": 7,
+    "losses": 8,
     "ties": 0,
-    "avgMargin": -5.7,
+    "avgMargin": -6.45,
     "last": [
-     {
-      "date": "2026-10-18T17:00:00Z",
-      "opponent": "CHI",
-      "home": true,
-      "margin": -8.0
-     },
      {
       "date": "2026-10-25T17:00:00Z",
       "opponent": "SF",
@@ -4182,6 +4176,12 @@
       "opponent": "KC",
       "home": true,
       "margin": -22.0
+     },
+     {
+      "date": "2026-11-29T18:00:00Z",
+      "opponent": "MIN",
+      "home": false,
+      "margin": -14.0
      }
     ],
     "lastRecord": "1-4"
@@ -4189,25 +4189,19 @@
   },
   {
    "team": "IND",
-   "rating": -4.54,
-   "sd": 3.55,
+   "rating": -4.72,
+   "sd": 3.46,
    "rank": 26,
-   "games": 11,
-   "updatedAt": "2026-11-27T20:00:00Z",
+   "games": 12,
+   "updatedAt": "2026-11-29T21:25:00Z",
    "form": {
     "season": 2026,
-    "games": 11,
+    "games": 12,
     "wins": 3,
-    "losses": 8,
+    "losses": 9,
     "ties": 0,
-    "avgMargin": -7.82,
+    "avgMargin": -7.5,
     "last": [
-     {
-      "date": "2026-10-25T17:00:00Z",
-      "opponent": "MIN",
-      "home": false,
-      "margin": -6.0
-     },
      {
       "date": "2026-11-01T18:00:00Z",
       "opponent": "JAX",
@@ -4231,6 +4225,12 @@
       "opponent": "HOU",
       "home": false,
       "margin": -23.0
+     },
+     {
+      "date": "2026-11-29T18:00:00Z",
+      "opponent": "NYG",
+      "home": true,
+      "margin": -4.0
      }
     ],
     "lastRecord": "1-4"
@@ -4238,11 +4238,11 @@
   },
   {
    "team": "LV",
-   "rating": -4.79,
-   "sd": 3.53,
+   "rating": -4.77,
+   "sd": 3.57,
    "rank": 27,
    "games": 11,
-   "updatedAt": "2026-11-27T20:00:00Z",
+   "updatedAt": "2026-11-29T21:25:00Z",
    "form": {
     "season": 2026,
     "games": 11,
@@ -4286,124 +4286,20 @@
    }
   },
   {
-   "team": "LAC",
-   "rating": -4.8,
-   "sd": 3.59,
-   "rank": 28,
-   "games": 10,
-   "updatedAt": "2026-11-27T20:00:00Z",
-   "form": {
-    "season": 2026,
-    "games": 10,
-    "wins": 1,
-    "losses": 9,
-    "ties": 0,
-    "avgMargin": -9.8,
-    "last": [
-     {
-      "date": "2026-10-18T20:25:00Z",
-      "opponent": "KC",
-      "home": false,
-      "margin": -16.0
-     },
-     {
-      "date": "2026-11-01T21:05:00Z",
-      "opponent": "LA",
-      "home": false,
-      "margin": -15.0
-     },
-     {
-      "date": "2026-11-08T21:05:00Z",
-      "opponent": "HOU",
-      "home": true,
-      "margin": -22.0
-     },
-     {
-      "date": "2026-11-17T01:15:00Z",
-      "opponent": "BAL",
-      "home": false,
-      "margin": 3.0
-     },
-     {
-      "date": "2026-11-22T21:05:00Z",
-      "opponent": "NYJ",
-      "home": true,
-      "margin": -3.0
-     }
-    ],
-    "lastRecord": "1-4"
-   }
-  },
-  {
-   "team": "MIA",
-   "rating": -5.15,
-   "sd": 3.59,
-   "rank": 29,
-   "games": 10,
-   "updatedAt": "2026-11-27T20:00:00Z",
-   "form": {
-    "season": 2026,
-    "games": 10,
-    "wins": 1,
-    "losses": 9,
-    "ties": 0,
-    "avgMargin": -9.3,
-    "last": [
-     {
-      "date": "2026-10-25T17:00:00Z",
-      "opponent": "NYJ",
-      "home": false,
-      "margin": 3.0
-     },
-     {
-      "date": "2026-11-01T21:25:00Z",
-      "opponent": "NE",
-      "home": true,
-      "margin": -5.0
-     },
-     {
-      "date": "2026-11-08T18:00:00Z",
-      "opponent": "DET",
-      "home": true,
-      "margin": -10.0
-     },
-     {
-      "date": "2026-11-15T18:00:00Z",
-      "opponent": "IND",
-      "home": false,
-      "margin": -2.0
-     },
-     {
-      "date": "2026-11-22T18:00:00Z",
-      "opponent": "BUF",
-      "home": false,
-      "margin": -17.0
-     }
-    ],
-    "lastRecord": "1-4"
-   }
-  },
-  {
    "team": "NYJ",
-   "rating": -6.14,
-   "sd": 3.53,
-   "rank": 30,
-   "games": 11,
-   "updatedAt": "2026-11-27T20:00:00Z",
+   "rating": -5.24,
+   "sd": 3.45,
+   "rank": 28,
+   "games": 12,
+   "updatedAt": "2026-11-29T21:25:00Z",
    "form": {
     "season": 2026,
-    "games": 11,
-    "wins": 3,
+    "games": 12,
+    "wins": 4,
     "losses": 8,
     "ties": 0,
-    "avgMargin": -5.18,
+    "avgMargin": -3.83,
     "last": [
-     {
-      "date": "2026-10-25T17:00:00Z",
-      "opponent": "MIA",
-      "home": true,
-      "margin": -3.0
-     },
      {
       "date": "2026-11-01T18:00:00Z",
       "opponent": "LV",
@@ -4427,190 +4323,81 @@
       "opponent": "LAC",
       "home": false,
       "margin": 3.0
+     },
+     {
+      "date": "2026-11-29T18:00:00Z",
+      "opponent": "MIA",
+      "home": false,
+      "margin": 11.0
      }
     ],
-    "lastRecord": "1-4"
+    "lastRecord": "2-3"
    }
   },
   {
-   "team": "ARI",
-   "rating": -6.89,
-   "sd": 3.55,
-   "rank": 31,
+   "team": "MIA",
+   "rating": -6.03,
+   "sd": 3.51,
+   "rank": 29,
    "games": 11,
-   "updatedAt": "2026-11-27T20:00:00Z",
+   "updatedAt": "2026-11-29T21:25:00Z",
    "form": {
     "season": 2026,
     "games": 11,
-    "wins": 3,
-    "losses": 8,
-    "ties": 0,
-    "avgMargin": -12.0,
-    "last": [
-     {
-      "date": "2026-10-25T20:05:00Z",
-      "opponent": "DEN",
-      "home": true,
-      "margin": -14.0
-     },
-     {
-      "date": "2026-11-01T18:00:00Z",
-      "opponent": "DAL",
-      "home": false,
-      "margin": 3.0
-     },
-     {
-      "date": "2026-11-08T21:25:00Z",
-      "opponent": "SEA",
-      "home": false,
-      "margin": -14.0
-     },
-     {
-      "date": "2026-11-15T21:05:00Z",
-      "opponent": "LA",
-      "home": true,
-      "margin": -28.0
-     },
-     {
-      "date": "2026-11-22T18:00:00Z",
-      "opponent": "KC",
-      "home": false,
-      "margin": -27.0
-     }
-    ],
-    "lastRecord": "1-4"
-   }
-  },
-  {
-   "team": "TEN",
-   "rating": -7.44,
-   "sd": 3.63,
-   "rank": 32,
-   "games": 10,
-   "updatedAt": "2026-11-27T20:00:00Z",
-   "form": {
-    "season": 2026,
-    "games": 10,
     "wins": 1,
-    "losses": 9,
+    "losses": 10,
     "ties": 0,
-    "avgMargin": -9.3,
+    "avgMargin": -9.45,
     "last": [
      {
-      "date": "2026-10-18T17:00:00Z",
-      "opponent": "IND",
-      "home": false,
-      "margin": 6.0
-     },
-     {
-      "date": "2026-10-25T17:00:00Z",
-      "opponent": "CLE",
+      "date": "2026-11-01T21:25:00Z",
+      "opponent": "NE",
       "home": true,
-      "margin": -3.0
+      "margin": -5.0
      },
      {
-      "date": "2026-11-01T18:00:00Z",
-      "opponent": "CIN",
-      "home": false,
-      "margin": -7.0
+      "date": "2026-11-08T18:00:00Z",
+      "opponent": "DET",
+      "home": true,
+      "margin": -10.0
      },
      {
       "date": "2026-11-15T18:00:00Z",
-      "opponent": "JAX",
-      "home": true,
-      "margin": -17.0
+      "opponent": "IND",
+      "home": false,
+      "margin": -2.0
      },
      {
       "date": "2026-11-22T18:00:00Z",
-      "opponent": "DAL",
+      "opponent": "BUF",
       "home": false,
-      "margin": -21.0
+      "margin": -17.0
+     },
+     {
+      "date": "2026-11-29T18:00:00Z",
+      "opponent": "NYJ",
+      "home": true,
+      "margin": -11.0
      }
     ],
-    "lastRecord": "1-4"
+    "lastRecord": "0-5"
    }
-  }
- ],
- "upcoming": [
+  },
   {
-   "gameId": "2026_12_NE_LAC",
-   "home": "LAC",
-   "away": "NE",
-   "startsAt": "2026-11-29T21:05:00Z",
-   "neutral": 0,
-   "week": 12,
-   "projectedHomeMargin": -3.11,
-   "marginSd": 13.32,
-   "homeWinProb": 0.3817,
-   "tieProb": 0.0321,
-   "quoteTeamOrderCorrected": false,
-   "quoteIdentityVersion": null,
-   "marketHomeSpread": 3.0,
-   "marketHomePrice": -102,
-   "marketAwayPrice": -118,
-   "marketHomeMl": 150,
-   "marketAwayMl": -178,
-   "marketTotal": 36.5,
-   "book": "nflverse consensus",
-   "lineObservedAt": "2026-11-29T19:33:32Z",
-   "uncalibratedHomeCoverProb": 0.4872,
-   "uncalibratedAwayCoverProb": 0.5128,
-   "pushProb": 0.0346,
-   "edgePts": -0.11,
-   "lean": "none",
-   "note": "model -3.1 vs market -3.0: inside the 2.0-pt threshold, no lean",
-   "anchoredHomeMargin": -2.93,
-   "anchoredHomeCoverProb": 0.493,
-   "marketHomeWinProb": 0.3845,
-   "independentHomeMargin": -3.11,
-   "independentHomeWinProb": 0.3817,
-   "stackedHomeMargin": -3.69,
-   "stackedHomeWinProb": 0.365,
-   "stackedMarketHomeWinProb": 0.3609,
-   "stackedMarketHomeMargin": -3.85,
-   "projectedTotal": 44.2,
-   "totalEdgePts": 7.72,
-   "totalLean": "over",
-   "totalEligible": true,
-   "totalThreshold": 4.0,
-   "empiricalCover": {
-    "minRatio": 0,
-    "maxRatio": 1,
-    "games": 1686,
-    "n": 1686,
-    "wins": 816,
-    "losses": 825,
-    "pushes": 45,
-    "sample": 1641,
-    "coverRate": 0.49725776965265084,
-    "priced": 1685,
-    "roi": -0.03518045820001469
-   },
-   "headline": "independent",
-   "homeRating": {
-    "rating": -4.8,
-    "sd": 3.59,
-    "rank": 28
-   },
-   "awayRating": {
-    "rating": 0.38,
-    "sd": 3.63,
-    "rank": 16
-   },
-   "homeForm": {
+   "team": "LAC",
+   "rating": -6.31,
+   "sd": 3.5,
+   "rank": 30,
+   "games": 11,
+   "updatedAt": "2026-11-29T21:25:00Z",
+   "form": {
     "season": 2026,
-    "games": 10,
+    "games": 11,
     "wins": 1,
-    "losses": 9,
+    "losses": 10,
     "ties": 0,
-    "avgMargin": -9.8,
+    "avgMargin": -11.18,
     "last": [
-     {
-      "date": "2026-10-18T20:25:00Z",
-      "opponent": "KC",
-      "home": false,
-      "margin": -16.0
-     },
      {
       "date": "2026-11-01T21:05:00Z",
       "opponent": "LA",
@@ -4634,281 +4421,32 @@
       "opponent": "NYJ",
       "home": true,
       "margin": -3.0
-     }
-    ],
-    "lastRecord": "1-4"
-   },
-   "awayForm": {
-    "season": 2026,
-    "games": 10,
-    "wins": 5,
-    "losses": 5,
-    "ties": 0,
-    "avgMargin": -2.1,
-    "last": [
+     },
      {
-      "date": "2026-10-18T17:00:00Z",
-      "opponent": "NYJ",
+      "date": "2026-11-29T21:05:00Z",
+      "opponent": "NE",
       "home": true,
-      "margin": 7.0
-     },
-     {
-      "date": "2026-10-23T00:15:00Z",
-      "opponent": "CHI",
-      "home": false,
-      "margin": -6.0
-     },
-     {
-      "date": "2026-11-01T21:25:00Z",
-      "opponent": "MIA",
-      "home": false,
-      "margin": 5.0
-     },
-     {
-      "date": "2026-11-08T21:25:00Z",
-      "opponent": "GB",
-      "home": true,
-      "margin": -18.0
-     },
-     {
-      "date": "2026-11-15T14:30:00Z",
-      "opponent": "DET",
-      "home": false,
       "margin": -25.0
      }
     ],
-    "lastRecord": "2-3"
-   },
-   "homeAdvantage": 2.07
+    "lastRecord": "1-4"
+   }
   },
   {
-   "gameId": "2026_12_SEA_SF",
-   "home": "SF",
-   "away": "SEA",
-   "startsAt": "2026-11-29T21:25:00Z",
-   "neutral": 0,
-   "week": 12,
-   "projectedHomeMargin": 3.21,
-   "marginSd": 13.28,
-   "homeWinProb": 0.6051,
-   "tieProb": 0.0383,
-   "quoteTeamOrderCorrected": false,
-   "quoteIdentityVersion": null,
-   "marketHomeSpread": 1.5,
-   "marketHomePrice": -111,
-   "marketAwayPrice": -108,
-   "marketHomeMl": 102,
-   "marketAwayMl": -120,
-   "marketTotal": 40.5,
-   "book": "nflverse consensus",
-   "lineObservedAt": "2026-11-29T19:33:32Z",
-   "uncalibratedHomeCoverProb": 0.6514,
-   "uncalibratedAwayCoverProb": 0.3486,
-   "pushProb": 0.0,
-   "edgePts": 4.71,
-   "lean": "home",
-   "note": "model +3.2 vs market -1.5: leans SF by 4.7 pts (threshold 2.0)",
-   "anchoredHomeMargin": -1.11,
-   "anchoredHomeCoverProb": 0.5077,
-   "marketHomeWinProb": 0.4758,
-   "independentHomeMargin": 3.21,
-   "independentHomeWinProb": 0.6051,
-   "stackedHomeMargin": 2.87,
-   "stackedHomeWinProb": 0.5772,
-   "stackedMarketHomeWinProb": 0.4357,
-   "stackedMarketHomeMargin": -0.6,
-   "projectedTotal": 46.7,
-   "totalEdgePts": 6.21,
-   "totalLean": "over",
-   "totalEligible": true,
-   "totalThreshold": 4.0,
-   "empiricalCover": {
-    "minRatio": 2,
-    "maxRatio": 3,
-    "games": 375,
-    "n": 375,
-    "wins": 178,
-    "losses": 190,
-    "pushes": 7,
-    "sample": 368,
-    "coverRate": 0.483695652173913,
-    "priced": 375,
-    "roi": -0.06487441833605515
-   },
-   "headline": "independent",
-   "homeRating": {
-    "rating": 6.19,
-    "sd": 3.6,
-    "rank": 3
-   },
-   "awayRating": {
-    "rating": 5.04,
-    "sd": 3.64,
-    "rank": 6
-   },
-   "homeForm": {
+   "team": "ARI",
+   "rating": -7.39,
+   "sd": 3.46,
+   "rank": 31,
+   "games": 12,
+   "updatedAt": "2026-11-29T21:25:00Z",
+   "form": {
     "season": 2026,
-    "games": 10,
-    "wins": 9,
-    "losses": 1,
-    "ties": 0,
-    "avgMargin": 11.0,
-    "last": [
-     {
-      "date": "2026-10-20T00:15:00Z",
-      "opponent": "WAS",
-      "home": true,
-      "margin": 6.0
-     },
-     {
-      "date": "2026-10-25T17:00:00Z",
-      "opponent": "ATL",
-      "home": false,
-      "margin": -9.0
-     },
-     {
-      "date": "2026-11-08T21:25:00Z",
-      "opponent": "LV",
-      "home": true,
-      "margin": 21.0
-     },
-     {
-      "date": "2026-11-15T21:25:00Z",
-      "opponent": "DAL",
-      "home": false,
-      "margin": 6.0
-     },
-     {
-      "date": "2026-11-23T01:20:00Z",
-      "opponent": "MIN",
-      "home": true,
-      "margin": 25.0
-     }
-    ],
-    "lastRecord": "4-1"
-   },
-   "awayForm": {
-    "season": 2026,
-    "games": 10,
-    "wins": 6,
-    "losses": 4,
-    "ties": 0,
-    "avgMargin": 4.8,
-    "last": [
-     {
-      "date": "2026-10-16T00:15:00Z",
-      "opponent": "DEN",
-      "home": false,
-      "margin": -3.0
-     },
-     {
-      "date": "2026-10-26T00:20:00Z",
-      "opponent": "KC",
-      "home": true,
-      "margin": 17.0
-     },
-     {
-      "date": "2026-11-03T01:15:00Z",
-      "opponent": "CHI",
-      "home": true,
-      "margin": -17.0
-     },
-     {
-      "date": "2026-11-08T21:25:00Z",
-      "opponent": "ARI",
-      "home": true,
-      "margin": 14.0
-     },
-     {
-      "date": "2026-11-15T21:05:00Z",
-      "opponent": "LV",
-      "home": false,
-      "margin": 8.0
-     }
-    ],
-    "lastRecord": "3-2"
-   },
-   "homeAdvantage": 2.07
-  },
-  {
-   "gameId": "2026_12_WAS_ARI",
-   "home": "ARI",
-   "away": "WAS",
-   "startsAt": "2026-11-29T21:25:00Z",
-   "neutral": 0,
-   "week": 12,
-   "projectedHomeMargin": -3.44,
-   "marginSd": 13.3,
-   "homeWinProb": 0.3728,
-   "tieProb": 0.0316,
-   "quoteTeamOrderCorrected": false,
-   "quoteIdentityVersion": null,
-   "marketHomeSpread": 6.5,
-   "marketHomePrice": -110,
-   "marketAwayPrice": -109,
-   "marketHomeMl": 254,
-   "marketAwayMl": -313,
-   "marketTotal": 42.5,
-   "book": "nflverse consensus",
-   "lineObservedAt": "2026-11-29T19:33:32Z",
-   "uncalibratedHomeCoverProb": 0.595,
-   "uncalibratedAwayCoverProb": 0.405,
-   "pushProb": 0.0,
-   "edgePts": 3.06,
-   "lean": "home",
-   "note": "model -3.4 vs market -6.5: leans ARI by 3.1 pts (threshold 2.0)",
-   "anchoredHomeMargin": -6.22,
-   "anchoredHomeCoverProb": 0.5031,
-   "marketHomeWinProb": 0.2715,
-   "independentHomeMargin": -3.44,
-   "independentHomeWinProb": 0.3728,
-   "stackedHomeMargin": -2.25,
-   "stackedHomeWinProb": 0.4176,
-   "stackedMarketHomeWinProb": 0.2751,
-   "stackedMarketHomeMargin": -6.55,
-   "projectedTotal": 47.2,
-   "totalEdgePts": 4.73,
-   "totalLean": "over",
-   "totalEligible": true,
-   "totalThreshold": 4.0,
-   "empiricalCover": {
-    "minRatio": 1,
-    "maxRatio": 2,
-    "games": 959,
-    "n": 959,
-    "wins": 461,
-    "losses": 472,
-    "pushes": 26,
-    "sample": 933,
-    "coverRate": 0.4941050375133976,
-    "priced": 959,
-    "roi": -0.042373591248500736
-   },
-   "headline": "independent",
-   "homeRating": {
-    "rating": -6.89,
-    "sd": 3.55,
-    "rank": 31
-   },
-   "awayRating": {
-    "rating": -1.39,
-    "sd": 3.62,
-    "rank": 19
-   },
-   "homeForm": {
-    "season": 2026,
-    "games": 11,
+    "games": 12,
     "wins": 3,
-    "losses": 8,
+    "losses": 9,
     "ties": 0,
-    "avgMargin": -12.0,
+    "avgMargin": -11.83,
     "last": [
-     {
-      "date": "2026-10-25T20:05:00Z",
-      "opponent": "DEN",
-      "home": true,
-      "margin": -14.0
-     },
      {
       "date": "2026-11-01T18:00:00Z",
       "opponent": "DAL",
@@ -4932,202 +4470,68 @@
       "opponent": "KC",
       "home": false,
       "margin": -27.0
+     },
+     {
+      "date": "2026-11-29T21:25:00Z",
+      "opponent": "WAS",
+      "home": true,
+      "margin": -10.0
      }
     ],
     "lastRecord": "1-4"
-   },
-   "awayForm": {
+   }
+  },
+  {
+   "team": "TEN",
+   "rating": -7.42,
+   "sd": 3.55,
+   "rank": 32,
+   "games": 11,
+   "updatedAt": "2026-11-29T21:25:00Z",
+   "form": {
     "season": 2026,
-    "games": 10,
-    "wins": 4,
-    "losses": 5,
-    "ties": 1,
-    "avgMargin": -2.5,
+    "games": 11,
+    "wins": 1,
+    "losses": 10,
+    "ties": 0,
+    "avgMargin": -10.0,
     "last": [
      {
-      "date": "2026-10-20T00:15:00Z",
-      "opponent": "SF",
+      "date": "2026-10-25T17:00:00Z",
+      "opponent": "CLE",
+      "home": true,
+      "margin": -3.0
+     },
+     {
+      "date": "2026-11-01T18:00:00Z",
+      "opponent": "CIN",
       "home": false,
-      "margin": -6.0
-     },
-     {
-      "date": "2026-11-02T01:20:00Z",
-      "opponent": "PHI",
-      "home": true,
-      "margin": 17.0
-     },
-     {
-      "date": "2026-11-08T18:00:00Z",
-      "opponent": "LA",
-      "home": true,
       "margin": -7.0
      },
      {
-      "date": "2026-11-13T01:15:00Z",
-      "opponent": "NYG",
-      "home": false,
-      "margin": 3.0
-     },
-     {
-      "date": "2026-11-24T01:15:00Z",
-      "opponent": "CIN",
-      "home": true,
-      "margin": 2.0
-     }
-    ],
-    "lastRecord": "3-2"
-   },
-   "homeAdvantage": 2.07
-  },
-  {
-   "gameId": "2026_12_LV_CLE",
-   "home": "CLE",
-   "away": "LV",
-   "startsAt": "2026-11-30T01:20:00Z",
-   "neutral": 0,
-   "week": 12,
-   "projectedHomeMargin": 3.62,
-   "marginSd": 13.32,
-   "homeWinProb": 0.6185,
-   "tieProb": 0.0362,
-   "quoteTeamOrderCorrected": false,
-   "quoteIdentityVersion": null,
-   "marketHomeSpread": -6.0,
-   "marketHomePrice": -109,
-   "marketAwayPrice": -110,
-   "marketHomeMl": -254,
-   "marketAwayMl": 210,
-   "marketTotal": 37.5,
-   "book": "nflverse consensus",
-   "lineObservedAt": "2026-11-29T19:33:32Z",
-   "uncalibratedHomeCoverProb": 0.4078,
-   "uncalibratedAwayCoverProb": 0.5922,
-   "pushProb": 0.0332,
-   "edgePts": -2.38,
-   "lean": "away",
-   "note": "model +3.6 vs market +6.0: leans LV by 2.4 pts (threshold 2.0)",
-   "anchoredHomeMargin": 5.92,
-   "anchoredHomeCoverProb": 0.4851,
-   "marketHomeWinProb": 0.6899,
-   "independentHomeMargin": 3.62,
-   "independentHomeWinProb": 0.6185,
-   "stackedHomeMargin": 3.89,
-   "stackedHomeWinProb": 0.6172,
-   "stackedMarketHomeWinProb": 0.6999,
-   "stackedMarketHomeMargin": 6.1,
-   "projectedTotal": 45.6,
-   "totalEdgePts": 8.09,
-   "totalLean": "over",
-   "totalEligible": true,
-   "totalThreshold": 4.0,
-   "empiricalCover": {
-    "minRatio": 1,
-    "maxRatio": 2,
-    "games": 959,
-    "n": 959,
-    "wins": 461,
-    "losses": 472,
-    "pushes": 26,
-    "sample": 933,
-    "coverRate": 0.4941050375133976,
-    "priced": 959,
-    "roi": -0.042373591248500736
-   },
-   "headline": "independent",
-   "homeRating": {
-    "rating": -3.24,
-    "sd": 3.66,
-    "rank": 23
-   },
-   "awayRating": {
-    "rating": -4.79,
-    "sd": 3.53,
-    "rank": 27
-   },
-   "homeForm": {
-    "season": 2026,
-    "games": 10,
-    "wins": 6,
-    "losses": 4,
-    "ties": 0,
-    "avgMargin": -3.2,
-    "last": [
-     {
-      "date": "2026-10-18T17:00:00Z",
-      "opponent": "BAL",
-      "home": true,
-      "margin": 3.0
-     },
-     {
-      "date": "2026-10-25T17:00:00Z",
-      "opponent": "TEN",
-      "home": false,
-      "margin": 3.0
-     },
-     {
-      "date": "2026-11-01T18:00:00Z",
-      "opponent": "PIT",
-      "home": false,
-      "margin": -21.0
-     },
-     {
-      "date": "2026-11-08T18:00:00Z",
-      "opponent": "NO",
-      "home": false,
-      "margin": -1.0
-     },
-     {
       "date": "2026-11-15T18:00:00Z",
-      "opponent": "HOU",
+      "opponent": "JAX",
       "home": true,
-      "margin": 3.0
-     }
-    ],
-    "lastRecord": "3-2"
-   },
-   "awayForm": {
-    "season": 2026,
-    "games": 11,
-    "wins": 4,
-    "losses": 7,
-    "ties": 0,
-    "avgMargin": -4.73,
-    "last": [
-     {
-      "date": "2026-10-25T20:25:00Z",
-      "opponent": "LA",
-      "home": true,
-      "margin": -14.0
+      "margin": -17.0
      },
      {
-      "date": "2026-11-01T18:00:00Z",
-      "opponent": "NYJ",
-      "home": false,
-      "margin": 5.0
-     },
-     {
-      "date": "2026-11-08T21:25:00Z",
-      "opponent": "SF",
+      "date": "2026-11-22T18:00:00Z",
+      "opponent": "DAL",
       "home": false,
       "margin": -21.0
      },
      {
-      "date": "2026-11-15T21:05:00Z",
-      "opponent": "SEA",
-      "home": true,
-      "margin": -8.0
-     },
-     {
-      "date": "2026-11-22T21:25:00Z",
-      "opponent": "DEN",
+      "date": "2026-11-29T18:00:00Z",
+      "opponent": "JAX",
       "home": false,
-      "margin": -14.0
+      "margin": -17.0
      }
     ],
-    "lastRecord": "1-4"
-   },
-   "homeAdvantage": 2.07
-  },
+    "lastRecord": "0-5"
+   }
+  }
+ ],
+ "upcoming": [
   {
    "gameId": "2026_12_CAR_TB",
    "home": "TB",
@@ -5135,37 +4539,37 @@
    "startsAt": "2026-12-01T01:15:00Z",
    "neutral": 0,
    "week": 12,
-   "projectedHomeMargin": 5.39,
+   "projectedHomeMargin": 5.38,
    "marginSd": 13.28,
-   "homeWinProb": 0.6757,
-   "tieProb": 0.0282,
+   "homeWinProb": 0.6755,
+   "tieProb": 0.0289,
    "quoteTeamOrderCorrected": false,
    "quoteIdentityVersion": null,
    "marketHomeSpread": -3.0,
-   "marketHomePrice": -112,
-   "marketAwayPrice": -107,
-   "marketHomeMl": -170,
-   "marketAwayMl": 143,
+   "marketHomePrice": -117,
+   "marketAwayPrice": -102,
+   "marketHomeMl": -175,
+   "marketAwayMl": 147,
    "marketTotal": 43.5,
    "book": "nflverse consensus",
-   "lineObservedAt": "2026-11-29T19:33:32Z",
-   "uncalibratedHomeCoverProb": 0.5749,
-   "uncalibratedAwayCoverProb": 0.4251,
-   "pushProb": 0.0328,
-   "edgePts": 2.39,
+   "lineObservedAt": "2026-11-30T01:38:20Z",
+   "uncalibratedHomeCoverProb": 0.5745,
+   "uncalibratedAwayCoverProb": 0.4255,
+   "pushProb": 0.033,
+   "edgePts": 2.38,
    "lean": "home",
    "note": "model +5.4 vs market +3.0: leans TB by 2.4 pts (threshold 2.0)",
    "anchoredHomeMargin": 3.24,
-   "anchoredHomeCoverProb": 0.5005,
-   "marketHomeWinProb": 0.6047,
-   "independentHomeMargin": 5.39,
-   "independentHomeWinProb": 0.6757,
-   "stackedHomeMargin": 5.95,
-   "stackedHomeWinProb": 0.676,
-   "stackedMarketHomeWinProb": 0.6061,
-   "stackedMarketHomeMargin": 3.85,
+   "anchoredHomeCoverProb": 0.5004,
+   "marketHomeWinProb": 0.6112,
+   "independentHomeMargin": 5.38,
+   "independentHomeWinProb": 0.6755,
+   "stackedHomeMargin": 5.92,
+   "stackedHomeWinProb": 0.6757,
+   "stackedMarketHomeWinProb": 0.6099,
+   "stackedMarketHomeMargin": 4.01,
    "projectedTotal": 46.9,
-   "totalEdgePts": 3.45,
+   "totalEdgePts": 3.36,
    "totalLean": "none",
    "totalEligible": true,
    "totalThreshold": 4.0,
@@ -5184,13 +4588,13 @@
    },
    "headline": "independent",
    "homeRating": {
-    "rating": 1.09,
-    "sd": 3.64,
-    "rank": 14
+    "rating": 1.1,
+    "sd": 3.67,
+    "rank": 15
    },
    "awayRating": {
-    "rating": -2.24,
-    "sd": 3.59,
+    "rating": -2.21,
+    "sd": 3.62,
     "rank": 20
    },
    "homeForm": {
@@ -5284,37 +4688,37 @@
    "startsAt": "2026-12-04T01:15:00Z",
    "neutral": 0,
    "week": 13,
-   "projectedHomeMargin": 2.82,
+   "projectedHomeMargin": 2.84,
    "marginSd": 13.29,
-   "homeWinProb": 0.5906,
-   "tieProb": 0.0337,
+   "homeWinProb": 0.5916,
+   "tieProb": 0.0342,
    "quoteTeamOrderCorrected": false,
    "quoteIdentityVersion": null,
    "marketHomeSpread": 1.5,
    "marketHomePrice": -112,
    "marketAwayPrice": -107,
-   "marketHomeMl": 101,
-   "marketAwayMl": -119,
+   "marketHomeMl": 100,
+   "marketAwayMl": -118,
    "marketTotal": 43.5,
    "book": "nflverse consensus",
-   "lineObservedAt": "2026-11-29T19:33:32Z",
-   "uncalibratedHomeCoverProb": 0.6379,
-   "uncalibratedAwayCoverProb": 0.3621,
+   "lineObservedAt": "2026-11-30T01:38:20Z",
+   "uncalibratedHomeCoverProb": 0.639,
+   "uncalibratedAwayCoverProb": 0.361,
    "pushProb": 0.0,
-   "edgePts": 4.32,
+   "edgePts": 4.34,
    "lean": "home",
    "note": "model +2.8 vs market -1.5: leans LA by 4.3 pts (threshold 2.0)",
    "anchoredHomeMargin": -1.14,
    "anchoredHomeCoverProb": 0.5061,
-   "marketHomeWinProb": 0.478,
-   "independentHomeMargin": 2.82,
-   "independentHomeWinProb": 0.5906,
-   "stackedHomeMargin": 3.66,
-   "stackedHomeWinProb": 0.6175,
-   "stackedMarketHomeWinProb": 0.4678,
-   "stackedMarketHomeMargin": -0.07,
-   "projectedTotal": 43.1,
-   "totalEdgePts": -0.43,
+   "marketHomeWinProb": 0.4802,
+   "independentHomeMargin": 2.84,
+   "independentHomeWinProb": 0.5916,
+   "stackedHomeMargin": 3.67,
+   "stackedHomeWinProb": 0.6174,
+   "stackedMarketHomeWinProb": 0.4684,
+   "stackedMarketHomeMargin": -0.01,
+   "projectedTotal": 43.0,
+   "totalEdgePts": -0.52,
    "totalLean": "none",
    "totalEligible": true,
    "totalThreshold": 4.0,
@@ -5333,13 +4737,13 @@
    },
    "headline": "independent",
    "homeRating": {
-    "rating": 5.87,
-    "sd": 3.51,
+    "rating": 5.78,
+    "sd": 3.55,
     "rank": 4
    },
    "awayRating": {
-    "rating": 5.12,
-    "sd": 3.47,
+    "rating": 5.01,
+    "sd": 3.5,
     "rank": 5
    },
    "homeForm": {
@@ -5433,50 +4837,62 @@
    "startsAt": "2026-12-06T18:00:00Z",
    "neutral": 0,
    "week": 13,
-   "projectedHomeMargin": -5.27,
-   "marginSd": 13.38,
-   "homeWinProb": 0.3154,
-   "tieProb": 0.0284,
+   "projectedHomeMargin": -5.26,
+   "marginSd": 13.34,
+   "homeWinProb": 0.3152,
+   "tieProb": 0.0287,
    "quoteTeamOrderCorrected": false,
    "quoteIdentityVersion": null,
-   "marketHomeSpread": null,
-   "marketHomePrice": null,
-   "marketAwayPrice": null,
-   "marketHomeMl": null,
-   "marketAwayMl": null,
-   "marketTotal": null,
+   "marketHomeSpread": 5.5,
+   "marketHomePrice": -107,
+   "marketAwayPrice": -112,
+   "marketHomeMl": 208,
+   "marketAwayMl": -251,
+   "marketTotal": 45.5,
    "book": "nflverse consensus",
-   "lineObservedAt": "2026-11-29T19:33:32Z",
-   "uncalibratedHomeCoverProb": null,
-   "uncalibratedAwayCoverProb": null,
-   "pushProb": null,
-   "edgePts": null,
+   "lineObservedAt": "2026-11-30T01:38:20Z",
+   "uncalibratedHomeCoverProb": 0.4994,
+   "uncalibratedAwayCoverProb": 0.5006,
+   "pushProb": 0.0,
+   "edgePts": 0.24,
    "lean": "none",
-   "note": "no market line in source; independent projection only",
-   "anchoredHomeMargin": null,
-   "anchoredHomeCoverProb": null,
-   "marketHomeWinProb": null,
-   "independentHomeMargin": -5.27,
-   "independentHomeWinProb": 0.3154,
-   "stackedHomeMargin": -6.4,
-   "stackedHomeWinProb": 0.2925,
-   "stackedMarketHomeWinProb": null,
-   "stackedMarketHomeMargin": null,
-   "projectedTotal": 46.8,
-   "totalEdgePts": null,
-   "totalLean": null,
+   "note": "model -5.3 vs market -5.5: inside the 2.0-pt threshold, no lean",
+   "anchoredHomeMargin": -5.41,
+   "anchoredHomeCoverProb": 0.4926,
+   "marketHomeWinProb": 0.3123,
+   "independentHomeMargin": -5.26,
+   "independentHomeWinProb": 0.3152,
+   "stackedHomeMargin": -4.88,
+   "stackedHomeWinProb": 0.3444,
+   "stackedMarketHomeWinProb": 0.305,
+   "stackedMarketHomeMargin": -6.02,
+   "projectedTotal": 45.8,
+   "totalEdgePts": 0.33,
+   "totalLean": "none",
    "totalEligible": true,
    "totalThreshold": 4.0,
-   "empiricalCover": null,
+   "empiricalCover": {
+    "minRatio": 0,
+    "maxRatio": 1,
+    "games": 1686,
+    "n": 1686,
+    "wins": 816,
+    "losses": 825,
+    "pushes": 45,
+    "sample": 1641,
+    "coverRate": 0.49725776965265084,
+    "priced": 1685,
+    "roi": -0.03518045820001469
+   },
    "headline": "independent",
    "homeRating": {
-    "rating": -3.24,
-    "sd": 3.66,
+    "rating": -3.22,
+    "sd": 3.69,
     "rank": 23
    },
    "awayRating": {
-    "rating": 4.1,
-    "sd": 3.6,
+    "rating": 4.11,
+    "sd": 3.5,
     "rank": 8
    },
    "homeForm": {
@@ -5522,18 +4938,12 @@
    },
    "awayForm": {
     "season": 2026,
-    "games": 10,
-    "wins": 7,
+    "games": 11,
+    "wins": 8,
     "losses": 3,
     "ties": 0,
-    "avgMargin": 8.3,
+    "avgMargin": 8.45,
     "last": [
-     {
-      "date": "2026-10-25T17:00:00Z",
-      "opponent": "BAL",
-      "home": false,
-      "margin": 22.0
-     },
      {
       "date": "2026-11-01T18:00:00Z",
       "opponent": "TEN",
@@ -5557,6 +4967,12 @@
       "opponent": "WAS",
       "home": false,
       "margin": -2.0
+     },
+     {
+      "date": "2026-11-29T18:00:00Z",
+      "opponent": "NO",
+      "home": true,
+      "margin": 10.0
      }
     ],
     "lastRecord": "4-1"
@@ -5570,66 +4986,72 @@
    "startsAt": "2026-12-06T18:00:00Z",
    "neutral": 0,
    "week": 13,
-   "projectedHomeMargin": -5.84,
-   "marginSd": 13.35,
-   "homeWinProb": 0.2983,
-   "tieProb": 0.0282,
+   "projectedHomeMargin": -6.38,
+   "marginSd": 13.31,
+   "homeWinProb": 0.2828,
+   "tieProb": 0.0275,
    "quoteTeamOrderCorrected": false,
    "quoteIdentityVersion": null,
-   "marketHomeSpread": null,
-   "marketHomePrice": null,
-   "marketAwayPrice": null,
-   "marketHomeMl": null,
-   "marketAwayMl": null,
-   "marketTotal": null,
+   "marketHomeSpread": 4.5,
+   "marketHomePrice": -110,
+   "marketAwayPrice": -110,
+   "marketHomeMl": 186,
+   "marketAwayMl": -224,
+   "marketTotal": 51.5,
    "book": "nflverse consensus",
-   "lineObservedAt": "2026-11-29T19:33:32Z",
-   "uncalibratedHomeCoverProb": null,
-   "uncalibratedAwayCoverProb": null,
-   "pushProb": null,
-   "edgePts": null,
+   "lineObservedAt": "2026-11-30T01:38:20Z",
+   "uncalibratedHomeCoverProb": 0.4275,
+   "uncalibratedAwayCoverProb": 0.5725,
+   "pushProb": 0.0,
+   "edgePts": -1.88,
    "lean": "none",
-   "note": "no market line in source; independent projection only",
-   "anchoredHomeMargin": null,
-   "anchoredHomeCoverProb": null,
-   "marketHomeWinProb": null,
-   "independentHomeMargin": -5.84,
-   "independentHomeWinProb": 0.2983,
-   "stackedHomeMargin": -5.9,
-   "stackedHomeWinProb": 0.3067,
-   "stackedMarketHomeWinProb": null,
-   "stackedMarketHomeMargin": null,
+   "note": "model -6.4 vs market -4.5: inside the 2.0-pt threshold, no lean",
+   "anchoredHomeMargin": -4.55,
+   "anchoredHomeCoverProb": 0.4836,
+   "marketHomeWinProb": 0.3359,
+   "independentHomeMargin": -6.38,
+   "independentHomeWinProb": 0.2828,
+   "stackedHomeMargin": -6.99,
+   "stackedHomeWinProb": 0.2696,
+   "stackedMarketHomeWinProb": 0.3127,
+   "stackedMarketHomeMargin": -5.61,
    "projectedTotal": 50.1,
-   "totalEdgePts": null,
-   "totalLean": null,
+   "totalEdgePts": -1.44,
+   "totalLean": "none",
    "totalEligible": true,
    "totalThreshold": 4.0,
-   "empiricalCover": null,
+   "empiricalCover": {
+    "minRatio": 0,
+    "maxRatio": 1,
+    "games": 1686,
+    "n": 1686,
+    "wins": 816,
+    "losses": 825,
+    "pushes": 45,
+    "sample": 1641,
+    "coverRate": 0.49725776965265084,
+    "priced": 1685,
+    "roi": -0.03518045820001469
+   },
    "headline": "independent",
    "homeRating": {
-    "rating": -3.65,
-    "sd": 3.65,
+    "rating": -4.1,
+    "sd": 3.55,
     "rank": 25
    },
    "awayRating": {
-    "rating": 4.26,
-    "sd": 3.48,
+    "rating": 4.35,
+    "sd": 3.51,
     "rank": 7
    },
    "homeForm": {
     "season": 2026,
-    "games": 10,
+    "games": 11,
     "wins": 3,
-    "losses": 7,
+    "losses": 8,
     "ties": 0,
-    "avgMargin": -5.7,
+    "avgMargin": -6.45,
     "last": [
-     {
-      "date": "2026-10-18T17:00:00Z",
-      "opponent": "CHI",
-      "home": true,
-      "margin": -8.0
-     },
      {
       "date": "2026-10-25T17:00:00Z",
       "opponent": "SF",
@@ -5653,6 +5075,12 @@
       "opponent": "KC",
       "home": true,
       "margin": -22.0
+     },
+     {
+      "date": "2026-11-29T18:00:00Z",
+      "opponent": "MIN",
+      "home": false,
+      "margin": -14.0
      }
     ],
     "lastRecord": "1-4"
@@ -5707,66 +5135,72 @@
    "startsAt": "2026-12-06T18:00:00Z",
    "neutral": 0,
    "week": 13,
-   "projectedHomeMargin": -2.2,
-   "marginSd": 13.36,
-   "homeWinProb": 0.4132,
-   "tieProb": 0.0348,
+   "projectedHomeMargin": -2.33,
+   "marginSd": 13.32,
+   "homeWinProb": 0.4094,
+   "tieProb": 0.0337,
    "quoteTeamOrderCorrected": false,
    "quoteIdentityVersion": null,
-   "marketHomeSpread": null,
-   "marketHomePrice": null,
-   "marketAwayPrice": null,
-   "marketHomeMl": null,
-   "marketAwayMl": null,
-   "marketTotal": null,
+   "marketHomeSpread": 6.5,
+   "marketHomePrice": -112,
+   "marketAwayPrice": -107,
+   "marketHomeMl": 221,
+   "marketAwayMl": -269,
+   "marketTotal": 45.5,
    "book": "nflverse consensus",
-   "lineObservedAt": "2026-11-29T19:33:32Z",
-   "uncalibratedHomeCoverProb": null,
-   "uncalibratedAwayCoverProb": null,
-   "pushProb": null,
-   "edgePts": null,
-   "lean": "none",
-   "note": "no market line in source; independent projection only",
-   "anchoredHomeMargin": null,
-   "anchoredHomeCoverProb": null,
-   "marketHomeWinProb": null,
-   "independentHomeMargin": -2.2,
-   "independentHomeWinProb": 0.4132,
-   "stackedHomeMargin": -2.23,
-   "stackedHomeWinProb": 0.4195,
-   "stackedMarketHomeWinProb": null,
-   "stackedMarketHomeMargin": null,
-   "projectedTotal": 44.7,
-   "totalEdgePts": null,
-   "totalLean": null,
+   "lineObservedAt": "2026-11-30T01:38:20Z",
+   "uncalibratedHomeCoverProb": 0.6337,
+   "uncalibratedAwayCoverProb": 0.3663,
+   "pushProb": 0.0,
+   "edgePts": 4.17,
+   "lean": "home",
+   "note": "model -2.3 vs market -6.5: leans NO by 4.2 pts (threshold 2.0)",
+   "anchoredHomeMargin": -6.15,
+   "anchoredHomeCoverProb": 0.5056,
+   "marketHomeWinProb": 0.2994,
+   "independentHomeMargin": -2.33,
+   "independentHomeWinProb": 0.4094,
+   "stackedHomeMargin": -2.93,
+   "stackedHomeWinProb": 0.3894,
+   "stackedMarketHomeWinProb": 0.2591,
+   "stackedMarketHomeMargin": -6.64,
+   "projectedTotal": 43.7,
+   "totalEdgePts": -1.77,
+   "totalLean": "none",
    "totalEligible": true,
    "totalThreshold": 4.0,
-   "empiricalCover": null,
+   "empiricalCover": {
+    "minRatio": 2,
+    "maxRatio": 3,
+    "games": 375,
+    "n": 375,
+    "wins": 178,
+    "losses": 190,
+    "pushes": 7,
+    "sample": 368,
+    "coverRate": 0.483695652173913,
+    "priced": 375,
+    "roi": -0.06487441833605515
+   },
    "headline": "independent",
    "homeRating": {
-    "rating": -3.64,
-    "sd": 3.61,
+    "rating": -3.63,
+    "sd": 3.51,
     "rank": 24
    },
    "awayRating": {
-    "rating": 0.63,
-    "sd": 3.53,
-    "rank": 15
+    "rating": 0.77,
+    "sd": 3.56,
+    "rank": 16
    },
    "homeForm": {
     "season": 2026,
-    "games": 10,
+    "games": 11,
     "wins": 3,
-    "losses": 7,
+    "losses": 8,
     "ties": 0,
-    "avgMargin": -4.2,
+    "avgMargin": -4.73,
     "last": [
-     {
-      "date": "2026-10-18T17:00:00Z",
-      "opponent": "NYG",
-      "home": false,
-      "margin": 7.0
-     },
      {
       "date": "2026-10-25T13:30:00Z",
       "opponent": "PIT",
@@ -5790,9 +5224,15 @@
       "opponent": "CHI",
       "home": false,
       "margin": -8.0
+     },
+     {
+      "date": "2026-11-29T18:00:00Z",
+      "opponent": "CIN",
+      "home": false,
+      "margin": -10.0
      }
     ],
-    "lastRecord": "2-3"
+    "lastRecord": "1-4"
    },
    "awayForm": {
     "season": 2026,
@@ -5844,50 +5284,62 @@
    "startsAt": "2026-12-06T18:00:00Z",
    "neutral": 0,
    "week": 13,
-   "projectedHomeMargin": -1.73,
-   "marginSd": 13.36,
-   "homeWinProb": 0.4306,
-   "tieProb": 0.0328,
+   "projectedHomeMargin": -1.64,
+   "marginSd": 13.33,
+   "homeWinProb": 0.4331,
+   "tieProb": 0.0332,
    "quoteTeamOrderCorrected": false,
    "quoteIdentityVersion": null,
-   "marketHomeSpread": null,
-   "marketHomePrice": null,
-   "marketAwayPrice": null,
-   "marketHomeMl": null,
-   "marketAwayMl": null,
-   "marketTotal": null,
+   "marketHomeSpread": -3.5,
+   "marketHomePrice": -114,
+   "marketAwayPrice": -105,
+   "marketHomeMl": -192,
+   "marketAwayMl": 161,
+   "marketTotal": 49.5,
    "book": "nflverse consensus",
-   "lineObservedAt": "2026-11-29T19:33:32Z",
-   "uncalibratedHomeCoverProb": null,
-   "uncalibratedAwayCoverProb": null,
-   "pushProb": null,
-   "edgePts": null,
-   "lean": "none",
-   "note": "no market line in source; independent projection only",
-   "anchoredHomeMargin": null,
-   "anchoredHomeCoverProb": null,
-   "marketHomeWinProb": null,
-   "independentHomeMargin": -1.73,
-   "independentHomeWinProb": 0.4306,
-   "stackedHomeMargin": -1.77,
-   "stackedHomeWinProb": 0.4348,
-   "stackedMarketHomeWinProb": null,
-   "stackedMarketHomeMargin": null,
-   "projectedTotal": 48.2,
-   "totalEdgePts": null,
-   "totalLean": null,
+   "lineObservedAt": "2026-11-30T01:38:20Z",
+   "uncalibratedHomeCoverProb": 0.3243,
+   "uncalibratedAwayCoverProb": 0.6757,
+   "pushProb": 0.0,
+   "edgePts": -5.14,
+   "lean": "away",
+   "note": "model -1.6 vs market +3.5: leans JAX by 5.1 pts (threshold 2.0)",
+   "anchoredHomeMargin": 3.24,
+   "anchoredHomeCoverProb": 0.4758,
+   "marketHomeWinProb": 0.6318,
+   "independentHomeMargin": -1.64,
+   "independentHomeWinProb": 0.4331,
+   "stackedHomeMargin": -1.15,
+   "stackedHomeWinProb": 0.463,
+   "stackedMarketHomeWinProb": 0.6417,
+   "stackedMarketHomeMargin": 3.74,
+   "projectedTotal": 48.5,
+   "totalEdgePts": -1.01,
+   "totalLean": "none",
    "totalEligible": true,
    "totalThreshold": 4.0,
-   "empiricalCover": null,
+   "empiricalCover": {
+    "minRatio": 2,
+    "maxRatio": 3,
+    "games": 375,
+    "n": 375,
+    "wins": 178,
+    "losses": 190,
+    "pushes": 7,
+    "sample": 368,
+    "coverRate": 0.483695652173913,
+    "priced": 375,
+    "roi": -0.06487441833605515
+   },
    "headline": "independent",
    "homeRating": {
-    "rating": 3.98,
-    "sd": 3.5,
+    "rating": 4.08,
+    "sd": 3.53,
     "rank": 9
    },
    "awayRating": {
-    "rating": 7.77,
-    "sd": 3.6,
+    "rating": 7.78,
+    "sd": 3.52,
     "rank": 1
    },
    "homeForm": {
@@ -5933,18 +5385,12 @@
    },
    "awayForm": {
     "season": 2026,
-    "games": 10,
-    "wins": 7,
+    "games": 11,
+    "wins": 8,
     "losses": 3,
     "ties": 0,
-    "avgMargin": 12.0,
+    "avgMargin": 12.45,
     "last": [
-     {
-      "date": "2026-10-18T13:30:00Z",
-      "opponent": "HOU",
-      "home": true,
-      "margin": -3.0
-     },
      {
       "date": "2026-11-01T18:00:00Z",
       "opponent": "IND",
@@ -5968,9 +5414,15 @@
       "opponent": "NYG",
       "home": false,
       "margin": -5.0
+     },
+     {
+      "date": "2026-11-29T18:00:00Z",
+      "opponent": "TEN",
+      "home": true,
+      "margin": 17.0
      }
     ],
-    "lastRecord": "3-2"
+    "lastRecord": "4-1"
    },
    "homeAdvantage": 2.07
   },
@@ -5981,51 +5433,63 @@
    "startsAt": "2026-12-06T18:00:00Z",
    "neutral": 0,
    "week": 13,
-   "projectedHomeMargin": 7.95,
-   "marginSd": 13.4,
-   "homeWinProb": 0.7483,
-   "tieProb": 0.0275,
+   "projectedHomeMargin": 9.48,
+   "marginSd": 13.36,
+   "homeWinProb": 0.7862,
+   "tieProb": 0.0225,
    "quoteTeamOrderCorrected": false,
    "quoteIdentityVersion": null,
-   "marketHomeSpread": null,
-   "marketHomePrice": null,
-   "marketAwayPrice": null,
-   "marketHomeMl": null,
-   "marketAwayMl": null,
-   "marketTotal": null,
+   "marketHomeSpread": -6.5,
+   "marketHomePrice": -115,
+   "marketAwayPrice": -104,
+   "marketHomeMl": -322,
+   "marketAwayMl": 260,
+   "marketTotal": 40.5,
    "book": "nflverse consensus",
-   "lineObservedAt": "2026-11-29T19:33:32Z",
-   "uncalibratedHomeCoverProb": null,
-   "uncalibratedAwayCoverProb": null,
-   "pushProb": null,
-   "edgePts": null,
-   "lean": "none",
-   "note": "no market line in source; independent projection only",
-   "anchoredHomeMargin": null,
-   "anchoredHomeCoverProb": null,
-   "marketHomeWinProb": null,
-   "independentHomeMargin": 7.95,
-   "independentHomeWinProb": 0.7483,
-   "stackedHomeMargin": 6.81,
-   "stackedHomeWinProb": 0.7228,
-   "stackedMarketHomeWinProb": null,
-   "stackedMarketHomeMargin": null,
-   "projectedTotal": 43.3,
-   "totalEdgePts": null,
-   "totalLean": null,
+   "lineObservedAt": "2026-11-30T01:38:20Z",
+   "uncalibratedHomeCoverProb": 0.5904,
+   "uncalibratedAwayCoverProb": 0.4096,
+   "pushProb": 0.0,
+   "edgePts": 2.98,
+   "lean": "home",
+   "note": "model +9.5 vs market +6.5: leans TB by 3.0 pts (threshold 2.0)",
+   "anchoredHomeMargin": 6.78,
+   "anchoredHomeCoverProb": 0.5029,
+   "marketHomeWinProb": 0.7331,
+   "independentHomeMargin": 9.48,
+   "independentHomeWinProb": 0.7862,
+   "stackedHomeMargin": 8.6,
+   "stackedHomeWinProb": 0.7664,
+   "stackedMarketHomeWinProb": 0.7187,
+   "stackedMarketHomeMargin": 7.01,
+   "projectedTotal": 43.2,
+   "totalEdgePts": 2.74,
+   "totalLean": "none",
    "totalEligible": true,
    "totalThreshold": 4.0,
-   "empiricalCover": null,
+   "empiricalCover": {
+    "minRatio": 1,
+    "maxRatio": 2,
+    "games": 959,
+    "n": 959,
+    "wins": 461,
+    "losses": 472,
+    "pushes": 26,
+    "sample": 933,
+    "coverRate": 0.4941050375133976,
+    "priced": 959,
+    "roi": -0.042373591248500736
+   },
    "headline": "independent",
    "homeRating": {
-    "rating": 1.09,
-    "sd": 3.64,
-    "rank": 14
+    "rating": 1.1,
+    "sd": 3.67,
+    "rank": 15
    },
    "awayRating": {
-    "rating": -4.8,
-    "sd": 3.59,
-    "rank": 28
+    "rating": -6.31,
+    "sd": 3.5,
+    "rank": 30
    },
    "homeForm": {
     "season": 2026,
@@ -6070,18 +5534,12 @@
    },
    "awayForm": {
     "season": 2026,
-    "games": 10,
+    "games": 11,
     "wins": 1,
-    "losses": 9,
+    "losses": 10,
     "ties": 0,
-    "avgMargin": -9.8,
+    "avgMargin": -11.18,
     "last": [
-     {
-      "date": "2026-10-18T20:25:00Z",
-      "opponent": "KC",
-      "home": false,
-      "margin": -16.0
-     },
      {
       "date": "2026-11-01T21:05:00Z",
       "opponent": "LA",
@@ -6105,6 +5563,12 @@
       "opponent": "NYJ",
       "home": true,
       "margin": -3.0
+     },
+     {
+      "date": "2026-11-29T21:05:00Z",
+      "opponent": "NE",
+      "home": true,
+      "margin": -25.0
      }
     ],
     "lastRecord": "1-4"
@@ -6118,66 +5582,72 @@
    "startsAt": "2026-12-06T18:00:00Z",
    "neutral": 0,
    "week": 13,
-   "projectedHomeMargin": -4.29,
-   "marginSd": 13.38,
-   "homeWinProb": 0.3456,
-   "tieProb": 0.0312,
+   "projectedHomeMargin": -4.13,
+   "marginSd": 13.32,
+   "homeWinProb": 0.3498,
+   "tieProb": 0.0289,
    "quoteTeamOrderCorrected": false,
    "quoteIdentityVersion": null,
-   "marketHomeSpread": null,
-   "marketHomePrice": null,
-   "marketAwayPrice": null,
-   "marketHomeMl": null,
-   "marketAwayMl": null,
-   "marketTotal": null,
+   "marketHomeSpread": 6.0,
+   "marketHomePrice": -110,
+   "marketAwayPrice": -110,
+   "marketHomeMl": 221,
+   "marketAwayMl": -269,
+   "marketTotal": 45.5,
    "book": "nflverse consensus",
-   "lineObservedAt": "2026-11-29T19:33:32Z",
-   "uncalibratedHomeCoverProb": null,
-   "uncalibratedAwayCoverProb": null,
-   "pushProb": null,
-   "edgePts": null,
+   "lineObservedAt": "2026-11-30T01:38:20Z",
+   "uncalibratedHomeCoverProb": 0.5578,
+   "uncalibratedAwayCoverProb": 0.4422,
+   "pushProb": 0.0328,
+   "edgePts": 1.87,
    "lean": "none",
-   "note": "no market line in source; independent projection only",
-   "anchoredHomeMargin": null,
-   "anchoredHomeCoverProb": null,
-   "marketHomeWinProb": null,
-   "independentHomeMargin": -4.29,
-   "independentHomeWinProb": 0.3456,
-   "stackedHomeMargin": -4.11,
-   "stackedHomeWinProb": 0.3728,
-   "stackedMarketHomeWinProb": null,
-   "stackedMarketHomeMargin": null,
-   "projectedTotal": 48.5,
-   "totalEdgePts": null,
-   "totalLean": null,
+   "note": "model -4.1 vs market -6.0: inside the 2.0-pt threshold, no lean",
+   "anchoredHomeMargin": -5.8,
+   "anchoredHomeCoverProb": 0.4994,
+   "marketHomeWinProb": 0.2994,
+   "independentHomeMargin": -4.13,
+   "independentHomeWinProb": 0.3498,
+   "stackedHomeMargin": -4.31,
+   "stackedHomeWinProb": 0.3551,
+   "stackedMarketHomeWinProb": 0.2796,
+   "stackedMarketHomeMargin": -6.53,
+   "projectedTotal": 48.7,
+   "totalEdgePts": 3.22,
+   "totalLean": "none",
    "totalEligible": true,
    "totalThreshold": 4.0,
-   "empiricalCover": null,
+   "empiricalCover": {
+    "minRatio": 0,
+    "maxRatio": 1,
+    "games": 1686,
+    "n": 1686,
+    "wins": 816,
+    "losses": 825,
+    "pushes": 45,
+    "sample": 1641,
+    "coverRate": 0.49725776965265084,
+    "priced": 1685,
+    "roi": -0.03518045820001469
+   },
    "headline": "independent",
    "homeRating": {
-    "rating": -0.17,
-    "sd": 3.63,
+    "rating": -0.04,
+    "sd": 3.53,
     "rank": 17
    },
    "awayRating": {
-    "rating": 6.19,
-    "sd": 3.6,
+    "rating": 6.16,
+    "sd": 3.51,
     "rank": 3
    },
    "homeForm": {
     "season": 2026,
-    "games": 10,
-    "wins": 6,
+    "games": 11,
+    "wins": 7,
     "losses": 3,
     "ties": 1,
-    "avgMargin": 1.2,
+    "avgMargin": 1.45,
     "last": [
-     {
-      "date": "2026-10-18T17:00:00Z",
-      "opponent": "NO",
-      "home": true,
-      "margin": -7.0
-     },
      {
       "date": "2026-10-25T17:00:00Z",
       "opponent": "HOU",
@@ -6201,24 +5671,24 @@
       "opponent": "JAX",
       "home": true,
       "margin": 5.0
+     },
+     {
+      "date": "2026-11-29T18:00:00Z",
+      "opponent": "IND",
+      "home": false,
+      "margin": 4.0
      }
     ],
-    "lastRecord": "3-2"
+    "lastRecord": "4-1"
    },
    "awayForm": {
     "season": 2026,
-    "games": 10,
-    "wins": 9,
+    "games": 11,
+    "wins": 10,
     "losses": 1,
     "ties": 0,
-    "avgMargin": 11.0,
+    "avgMargin": 10.27,
     "last": [
-     {
-      "date": "2026-10-20T00:15:00Z",
-      "opponent": "WAS",
-      "home": true,
-      "margin": 6.0
-     },
      {
       "date": "2026-10-25T17:00:00Z",
       "opponent": "ATL",
@@ -6242,6 +5712,12 @@
       "opponent": "MIN",
       "home": true,
       "margin": 25.0
+     },
+     {
+      "date": "2026-11-29T21:25:00Z",
+      "opponent": "SEA",
+      "home": true,
+      "margin": 3.0
      }
     ],
     "lastRecord": "4-1"
@@ -6255,66 +5731,72 @@
    "startsAt": "2026-12-06T18:00:00Z",
    "neutral": 0,
    "week": 13,
-   "projectedHomeMargin": -3.99,
-   "marginSd": 13.39,
-   "homeWinProb": 0.3552,
-   "tieProb": 0.03,
+   "projectedHomeMargin": -4.43,
+   "marginSd": 13.32,
+   "homeWinProb": 0.3406,
+   "tieProb": 0.0309,
    "quoteTeamOrderCorrected": false,
    "quoteIdentityVersion": null,
-   "marketHomeSpread": null,
-   "marketHomePrice": null,
-   "marketAwayPrice": null,
-   "marketHomeMl": null,
-   "marketAwayMl": null,
-   "marketTotal": null,
+   "marketHomeSpread": 6.0,
+   "marketHomePrice": -109,
+   "marketAwayPrice": -110,
+   "marketHomeMl": 234,
+   "marketAwayMl": -287,
+   "marketTotal": 48.5,
    "book": "nflverse consensus",
-   "lineObservedAt": "2026-11-29T19:33:32Z",
-   "uncalibratedHomeCoverProb": null,
-   "uncalibratedAwayCoverProb": null,
-   "pushProb": null,
-   "edgePts": null,
+   "lineObservedAt": "2026-11-30T01:38:20Z",
+   "uncalibratedHomeCoverProb": 0.5496,
+   "uncalibratedAwayCoverProb": 0.4504,
+   "pushProb": 0.0321,
+   "edgePts": 1.57,
    "lean": "none",
-   "note": "no market line in source; independent projection only",
-   "anchoredHomeMargin": null,
-   "anchoredHomeCoverProb": null,
-   "marketHomeWinProb": null,
-   "independentHomeMargin": -3.99,
-   "independentHomeWinProb": 0.3552,
-   "stackedHomeMargin": -3.82,
-   "stackedHomeWinProb": 0.3821,
-   "stackedMarketHomeWinProb": null,
-   "stackedMarketHomeMargin": null,
-   "projectedTotal": 47.9,
-   "totalEdgePts": null,
-   "totalLean": null,
+   "note": "model -4.4 vs market -6.0: inside the 2.0-pt threshold, no lean",
+   "anchoredHomeMargin": -5.82,
+   "anchoredHomeCoverProb": 0.4983,
+   "marketHomeWinProb": 0.2876,
+   "independentHomeMargin": -4.43,
+   "independentHomeWinProb": 0.3406,
+   "stackedHomeMargin": -4.63,
+   "stackedHomeWinProb": 0.3456,
+   "stackedMarketHomeWinProb": 0.2732,
+   "stackedMarketHomeMargin": -6.93,
+   "projectedTotal": 48.1,
+   "totalEdgePts": -0.43,
+   "totalLean": "none",
    "totalEligible": true,
    "totalThreshold": 4.0,
-   "empiricalCover": null,
+   "empiricalCover": {
+    "minRatio": 0,
+    "maxRatio": 1,
+    "games": 1686,
+    "n": 1686,
+    "wins": 816,
+    "losses": 825,
+    "pushes": 45,
+    "sample": 1641,
+    "coverRate": 0.49725776965265084,
+    "priced": 1685,
+    "roi": -0.03518045820001469
+   },
    "headline": "independent",
    "homeRating": {
-    "rating": -7.44,
-    "sd": 3.63,
+    "rating": -7.42,
+    "sd": 3.55,
     "rank": 32
    },
    "awayRating": {
-    "rating": -1.39,
-    "sd": 3.62,
+    "rating": -0.92,
+    "sd": 3.52,
     "rank": 19
    },
    "homeForm": {
     "season": 2026,
-    "games": 10,
+    "games": 11,
     "wins": 1,
-    "losses": 9,
+    "losses": 10,
     "ties": 0,
-    "avgMargin": -9.3,
+    "avgMargin": -10.0,
     "last": [
-     {
-      "date": "2026-10-18T17:00:00Z",
-      "opponent": "IND",
-      "home": false,
-      "margin": 6.0
-     },
      {
       "date": "2026-10-25T17:00:00Z",
       "opponent": "CLE",
@@ -6338,24 +5820,24 @@
       "opponent": "DAL",
       "home": false,
       "margin": -21.0
+     },
+     {
+      "date": "2026-11-29T18:00:00Z",
+      "opponent": "JAX",
+      "home": false,
+      "margin": -17.0
      }
     ],
-    "lastRecord": "1-4"
+    "lastRecord": "0-5"
    },
    "awayForm": {
     "season": 2026,
-    "games": 10,
-    "wins": 4,
+    "games": 11,
+    "wins": 5,
     "losses": 5,
     "ties": 1,
-    "avgMargin": -2.5,
+    "avgMargin": -1.36,
     "last": [
-     {
-      "date": "2026-10-20T00:15:00Z",
-      "opponent": "SF",
-      "home": false,
-      "margin": -6.0
-     },
      {
       "date": "2026-11-02T01:20:00Z",
       "opponent": "PHI",
@@ -6379,9 +5861,15 @@
       "opponent": "CIN",
       "home": true,
       "margin": 2.0
+     },
+     {
+      "date": "2026-11-29T21:25:00Z",
+      "opponent": "ARI",
+      "home": false,
+      "margin": 10.0
      }
     ],
-    "lastRecord": "3-2"
+    "lastRecord": "4-1"
    },
    "homeAdvantage": 2.07
   },
@@ -6392,50 +5880,62 @@
    "startsAt": "2026-12-06T21:05:00Z",
    "neutral": 0,
    "week": 13,
-   "projectedHomeMargin": 8.97,
-   "marginSd": 13.35,
-   "homeWinProb": 0.7738,
+   "projectedHomeMargin": 9.77,
+   "marginSd": 13.32,
+   "homeWinProb": 0.7937,
    "tieProb": 0.0213,
    "quoteTeamOrderCorrected": false,
    "quoteIdentityVersion": null,
-   "marketHomeSpread": null,
-   "marketHomePrice": null,
-   "marketAwayPrice": null,
-   "marketHomeMl": null,
-   "marketAwayMl": null,
-   "marketTotal": null,
+   "marketHomeSpread": -14.5,
+   "marketHomePrice": -112,
+   "marketAwayPrice": -107,
+   "marketHomeMl": -1140,
+   "marketAwayMl": 720,
+   "marketTotal": 38.5,
    "book": "nflverse consensus",
-   "lineObservedAt": "2026-11-29T19:33:32Z",
-   "uncalibratedHomeCoverProb": null,
-   "uncalibratedAwayCoverProb": null,
-   "pushProb": null,
-   "edgePts": null,
-   "lean": "none",
-   "note": "no market line in source; independent projection only",
-   "anchoredHomeMargin": null,
-   "anchoredHomeCoverProb": null,
-   "marketHomeWinProb": null,
-   "independentHomeMargin": 8.97,
-   "independentHomeWinProb": 0.7738,
-   "stackedHomeMargin": 9.11,
-   "stackedHomeWinProb": 0.7664,
-   "stackedMarketHomeWinProb": null,
-   "stackedMarketHomeMargin": null,
-   "projectedTotal": 42.3,
-   "totalEdgePts": null,
-   "totalLean": null,
+   "lineObservedAt": "2026-11-30T01:38:20Z",
+   "uncalibratedHomeCoverProb": 0.3365,
+   "uncalibratedAwayCoverProb": 0.6635,
+   "pushProb": 0.0,
+   "edgePts": -4.73,
+   "lean": "away",
+   "note": "model +9.8 vs market +14.5: leans MIA by 4.7 pts (threshold 2.0)",
+   "anchoredHomeMargin": 14.27,
+   "anchoredHomeCoverProb": 0.477,
+   "marketHomeWinProb": 0.8829,
+   "independentHomeMargin": 9.77,
+   "independentHomeWinProb": 0.7937,
+   "stackedHomeMargin": 10.13,
+   "stackedHomeWinProb": 0.7882,
+   "stackedMarketHomeWinProb": 0.8952,
+   "stackedMarketHomeMargin": 15.28,
+   "projectedTotal": 41.8,
+   "totalEdgePts": 3.33,
+   "totalLean": "none",
    "totalEligible": true,
    "totalThreshold": 4.0,
-   "empiricalCover": null,
+   "empiricalCover": {
+    "minRatio": 2,
+    "maxRatio": 3,
+    "games": 375,
+    "n": 375,
+    "wins": 178,
+    "losses": 190,
+    "pushes": 7,
+    "sample": 368,
+    "coverRate": 0.483695652173913,
+    "priced": 375,
+    "roi": -0.06487441833605515
+   },
    "headline": "independent",
    "homeRating": {
-    "rating": 1.76,
-    "sd": 3.5,
-    "rank": 12
+    "rating": 1.68,
+    "sd": 3.53,
+    "rank": 14
    },
    "awayRating": {
-    "rating": -5.15,
-    "sd": 3.59,
+    "rating": -6.03,
+    "sd": 3.51,
     "rank": 29
    },
    "homeForm": {
@@ -6481,18 +5981,12 @@
    },
    "awayForm": {
     "season": 2026,
-    "games": 10,
+    "games": 11,
     "wins": 1,
-    "losses": 9,
+    "losses": 10,
     "ties": 0,
-    "avgMargin": -9.3,
+    "avgMargin": -9.45,
     "last": [
-     {
-      "date": "2026-10-25T17:00:00Z",
-      "opponent": "NYJ",
-      "home": false,
-      "margin": 3.0
-     },
      {
       "date": "2026-11-01T21:25:00Z",
       "opponent": "NE",
@@ -6516,9 +6010,15 @@
       "opponent": "BUF",
       "home": false,
       "margin": -17.0
+     },
+     {
+      "date": "2026-11-29T18:00:00Z",
+      "opponent": "NYJ",
+      "home": true,
+      "margin": -11.0
      }
     ],
-    "lastRecord": "1-4"
+    "lastRecord": "0-5"
    },
    "homeAdvantage": 2.07
   },
@@ -6529,66 +6029,72 @@
    "startsAt": "2026-12-06T21:05:00Z",
    "neutral": 0,
    "week": 13,
-   "projectedHomeMargin": -1.94,
-   "marginSd": 13.34,
-   "homeWinProb": 0.4229,
-   "tieProb": 0.0314,
+   "projectedHomeMargin": -2.48,
+   "marginSd": 13.3,
+   "homeWinProb": 0.4041,
+   "tieProb": 0.0335,
    "quoteTeamOrderCorrected": false,
    "quoteIdentityVersion": null,
-   "marketHomeSpread": null,
-   "marketHomePrice": null,
-   "marketAwayPrice": null,
-   "marketHomeMl": null,
-   "marketAwayMl": null,
-   "marketTotal": null,
+   "marketHomeSpread": 3.5,
+   "marketHomePrice": -104,
+   "marketAwayPrice": -115,
+   "marketHomeMl": 162,
+   "marketAwayMl": -193,
+   "marketTotal": 38.5,
    "book": "nflverse consensus",
-   "lineObservedAt": "2026-11-29T19:33:32Z",
-   "uncalibratedHomeCoverProb": null,
-   "uncalibratedAwayCoverProb": null,
-   "pushProb": null,
-   "edgePts": null,
+   "lineObservedAt": "2026-11-30T01:38:20Z",
+   "uncalibratedHomeCoverProb": 0.5295,
+   "uncalibratedAwayCoverProb": 0.4705,
+   "pushProb": 0.0,
+   "edgePts": 1.02,
    "lean": "none",
-   "note": "no market line in source; independent projection only",
-   "anchoredHomeMargin": null,
-   "anchoredHomeCoverProb": null,
-   "marketHomeWinProb": null,
-   "independentHomeMargin": -1.94,
-   "independentHomeWinProb": 0.4229,
-   "stackedHomeMargin": -2.63,
-   "stackedHomeWinProb": 0.4002,
-   "stackedMarketHomeWinProb": null,
-   "stackedMarketHomeMargin": null,
-   "projectedTotal": 44.9,
-   "totalEdgePts": null,
-   "totalLean": null,
+   "note": "model -2.5 vs market -3.5: inside the 2.0-pt threshold, no lean",
+   "anchoredHomeMargin": -3.35,
+   "anchoredHomeCoverProb": 0.4967,
+   "marketHomeWinProb": 0.3669,
+   "independentHomeMargin": -2.48,
+   "independentHomeWinProb": 0.4041,
+   "stackedHomeMargin": -2.95,
+   "stackedHomeWinProb": 0.3867,
+   "stackedMarketHomeWinProb": 0.3449,
+   "stackedMarketHomeMargin": -4.2,
+   "projectedTotal": 44.7,
+   "totalEdgePts": 6.15,
+   "totalLean": "over",
    "totalEligible": true,
    "totalThreshold": 4.0,
-   "empiricalCover": null,
+   "empiricalCover": {
+    "minRatio": 0,
+    "maxRatio": 1,
+    "games": 1686,
+    "n": 1686,
+    "wins": 816,
+    "losses": 825,
+    "pushes": 45,
+    "sample": 1641,
+    "coverRate": 0.49725776965265084,
+    "priced": 1685,
+    "roi": -0.03518045820001469
+   },
    "headline": "independent",
    "homeRating": {
-    "rating": -6.89,
-    "sd": 3.55,
+    "rating": -7.39,
+    "sd": 3.46,
     "rank": 31
    },
    "awayRating": {
-    "rating": -2.88,
-    "sd": 3.52,
-    "rank": 21
+    "rating": -2.84,
+    "sd": 3.55,
+    "rank": 22
    },
    "homeForm": {
     "season": 2026,
-    "games": 11,
+    "games": 12,
     "wins": 3,
-    "losses": 8,
+    "losses": 9,
     "ties": 0,
-    "avgMargin": -12.0,
+    "avgMargin": -11.83,
     "last": [
-     {
-      "date": "2026-10-25T20:05:00Z",
-      "opponent": "DEN",
-      "home": true,
-      "margin": -14.0
-     },
      {
       "date": "2026-11-01T18:00:00Z",
       "opponent": "DAL",
@@ -6612,6 +6118,12 @@
       "opponent": "KC",
       "home": false,
       "margin": -27.0
+     },
+     {
+      "date": "2026-11-29T21:25:00Z",
+      "opponent": "WAS",
+      "home": true,
+      "margin": -10.0
      }
     ],
     "lastRecord": "1-4"
@@ -6666,66 +6178,72 @@
    "startsAt": "2026-12-06T21:25:00Z",
    "neutral": 0,
    "week": 13,
-   "projectedHomeMargin": -4.78,
-   "marginSd": 13.32,
-   "homeWinProb": 0.3295,
-   "tieProb": 0.0296,
+   "projectedHomeMargin": -3.22,
+   "marginSd": 13.28,
+   "homeWinProb": 0.3788,
+   "tieProb": 0.0312,
    "quoteTeamOrderCorrected": false,
    "quoteIdentityVersion": null,
-   "marketHomeSpread": null,
-   "marketHomePrice": null,
-   "marketAwayPrice": null,
-   "marketHomeMl": null,
-   "marketAwayMl": null,
-   "marketTotal": null,
+   "marketHomeSpread": 10.5,
+   "marketHomePrice": -113,
+   "marketAwayPrice": -106,
+   "marketHomeMl": 441,
+   "marketAwayMl": -592,
+   "marketTotal": 44.5,
    "book": "nflverse consensus",
-   "lineObservedAt": "2026-11-29T19:33:32Z",
-   "uncalibratedHomeCoverProb": null,
-   "uncalibratedAwayCoverProb": null,
-   "pushProb": null,
-   "edgePts": null,
-   "lean": "none",
-   "note": "no market line in source; independent projection only",
-   "anchoredHomeMargin": null,
-   "anchoredHomeCoverProb": null,
-   "marketHomeWinProb": null,
-   "independentHomeMargin": -4.78,
-   "independentHomeWinProb": 0.3295,
-   "stackedHomeMargin": -4.57,
-   "stackedHomeWinProb": 0.3418,
-   "stackedMarketHomeWinProb": null,
-   "stackedMarketHomeMargin": null,
-   "projectedTotal": 48.4,
-   "totalEdgePts": null,
-   "totalLean": null,
+   "lineObservedAt": "2026-11-30T01:38:20Z",
+   "uncalibratedHomeCoverProb": 0.7254,
+   "uncalibratedAwayCoverProb": 0.2746,
+   "pushProb": 0.0,
+   "edgePts": 7.28,
+   "lean": "home",
+   "note": "model -3.2 vs market -10.5: leans NE by 7.3 pts (threshold 2.0)",
+   "anchoredHomeMargin": -9.94,
+   "anchoredHomeCoverProb": 0.5157,
+   "marketHomeWinProb": 0.1777,
+   "independentHomeMargin": -3.22,
+   "independentHomeWinProb": 0.3788,
+   "stackedHomeMargin": -2.78,
+   "stackedHomeWinProb": 0.3938,
+   "stackedMarketHomeWinProb": 0.1628,
+   "stackedMarketHomeMargin": -10.72,
+   "projectedTotal": 48.3,
+   "totalEdgePts": 3.81,
+   "totalLean": "none",
    "totalEligible": true,
    "totalThreshold": 4.0,
-   "empiricalCover": null,
+   "empiricalCover": {
+    "minRatio": 3,
+    "maxRatio": 4,
+    "games": 90,
+    "n": 90,
+    "wins": 45,
+    "losses": 42,
+    "pushes": 3,
+    "sample": 87,
+    "coverRate": 0.5172413793103449,
+    "priced": 90,
+    "roi": -0.0016628476627963975
+   },
    "headline": "independent",
    "homeRating": {
-    "rating": 0.38,
-    "sd": 3.63,
-    "rank": 16
+    "rating": 1.96,
+    "sd": 3.53,
+    "rank": 12
    },
    "awayRating": {
-    "rating": 7.22,
-    "sd": 3.47,
+    "rating": 7.25,
+    "sd": 3.5,
     "rank": 2
    },
    "homeForm": {
     "season": 2026,
-    "games": 10,
-    "wins": 5,
+    "games": 11,
+    "wins": 6,
     "losses": 5,
     "ties": 0,
-    "avgMargin": -2.1,
+    "avgMargin": 0.36,
     "last": [
-     {
-      "date": "2026-10-18T17:00:00Z",
-      "opponent": "NYJ",
-      "home": true,
-      "margin": 7.0
-     },
      {
       "date": "2026-10-23T00:15:00Z",
       "opponent": "CHI",
@@ -6749,6 +6267,12 @@
       "opponent": "DET",
       "home": false,
       "margin": -25.0
+     },
+     {
+      "date": "2026-11-29T21:05:00Z",
+      "opponent": "LAC",
+      "home": false,
+      "margin": 25.0
      }
     ],
     "lastRecord": "2-3"
@@ -6803,66 +6327,72 @@
    "startsAt": "2026-12-06T21:25:00Z",
    "neutral": 0,
    "week": 13,
-   "projectedHomeMargin": 6.26,
-   "marginSd": 13.37,
-   "homeWinProb": 0.7005,
+   "projectedHomeMargin": 6.67,
+   "marginSd": 13.33,
+   "homeWinProb": 0.7144,
    "tieProb": 0.0282,
    "quoteTeamOrderCorrected": false,
    "quoteIdentityVersion": null,
-   "marketHomeSpread": null,
-   "marketHomePrice": null,
-   "marketAwayPrice": null,
-   "marketHomeMl": null,
-   "marketAwayMl": null,
-   "marketTotal": null,
+   "marketHomeSpread": -5.5,
+   "marketHomePrice": -110,
+   "marketAwayPrice": -110,
+   "marketHomeMl": -250,
+   "marketAwayMl": 206,
+   "marketTotal": 43.5,
    "book": "nflverse consensus",
-   "lineObservedAt": "2026-11-29T19:33:32Z",
-   "uncalibratedHomeCoverProb": null,
-   "uncalibratedAwayCoverProb": null,
-   "pushProb": null,
-   "edgePts": null,
+   "lineObservedAt": "2026-11-30T01:38:20Z",
+   "uncalibratedHomeCoverProb": 0.535,
+   "uncalibratedAwayCoverProb": 0.465,
+   "pushProb": 0.0,
+   "edgePts": 1.17,
    "lean": "none",
-   "note": "no market line in source; independent projection only",
-   "anchoredHomeMargin": null,
-   "anchoredHomeCoverProb": null,
-   "marketHomeWinProb": null,
-   "independentHomeMargin": 6.26,
-   "independentHomeWinProb": 0.7005,
-   "stackedHomeMargin": 7.11,
-   "stackedHomeWinProb": 0.7206,
-   "stackedMarketHomeWinProb": null,
-   "stackedMarketHomeMargin": null,
+   "note": "model +6.7 vs market +5.5: inside the 2.0-pt threshold, no lean",
+   "anchoredHomeMargin": 5.66,
+   "anchoredHomeCoverProb": 0.4971,
+   "marketHomeWinProb": 0.6861,
+   "independentHomeMargin": 6.67,
+   "independentHomeWinProb": 0.7144,
+   "stackedHomeMargin": 7.75,
+   "stackedHomeWinProb": 0.7338,
+   "stackedMarketHomeWinProb": 0.7006,
+   "stackedMarketHomeMargin": 6.52,
    "projectedTotal": 42.0,
-   "totalEdgePts": null,
-   "totalLean": null,
+   "totalEdgePts": -1.53,
+   "totalLean": "none",
    "totalEligible": true,
    "totalThreshold": 4.0,
-   "empiricalCover": null,
+   "empiricalCover": {
+    "minRatio": 0,
+    "maxRatio": 1,
+    "games": 1686,
+    "n": 1686,
+    "wins": 816,
+    "losses": 825,
+    "pushes": 45,
+    "sample": 1641,
+    "coverRate": 0.49725776965265084,
+    "priced": 1685,
+    "roi": -0.03518045820001469
+   },
    "headline": "independent",
    "homeRating": {
-    "rating": 1.95,
-    "sd": 3.6,
+    "rating": 2.4,
+    "sd": 3.5,
     "rank": 11
    },
    "awayRating": {
-    "rating": -2.24,
-    "sd": 3.59,
+    "rating": -2.21,
+    "sd": 3.62,
     "rank": 20
    },
    "homeForm": {
     "season": 2026,
-    "games": 10,
-    "wins": 7,
+    "games": 11,
+    "wins": 8,
     "losses": 3,
     "ties": 0,
-    "avgMargin": 2.5,
+    "avgMargin": 3.55,
     "last": [
-     {
-      "date": "2026-10-25T17:00:00Z",
-      "opponent": "IND",
-      "home": true,
-      "margin": 6.0
-     },
      {
       "date": "2026-11-01T18:00:00Z",
       "opponent": "DET",
@@ -6886,6 +6416,12 @@
       "opponent": "SF",
       "home": false,
       "margin": -25.0
+     },
+     {
+      "date": "2026-11-29T18:00:00Z",
+      "opponent": "ATL",
+      "home": true,
+      "margin": 14.0
      }
     ],
     "lastRecord": "2-3"
@@ -6940,50 +6476,62 @@
    "startsAt": "2026-12-07T01:20:00Z",
    "neutral": 0,
    "week": 13,
-   "projectedHomeMargin": 0.2,
-   "marginSd": 13.35,
-   "homeWinProb": 0.4982,
-   "tieProb": 0.0348,
+   "projectedHomeMargin": 0.71,
+   "marginSd": 13.31,
+   "homeWinProb": 0.5176,
+   "tieProb": 0.0378,
    "quoteTeamOrderCorrected": false,
    "quoteIdentityVersion": null,
-   "marketHomeSpread": null,
-   "marketHomePrice": null,
-   "marketAwayPrice": null,
-   "marketHomeMl": null,
-   "marketAwayMl": null,
-   "marketTotal": null,
+   "marketHomeSpread": 3.0,
+   "marketHomePrice": -110,
+   "marketAwayPrice": -110,
+   "marketHomeMl": 138,
+   "marketAwayMl": -163,
+   "marketTotal": 41.5,
    "book": "nflverse consensus",
-   "lineObservedAt": "2026-11-29T19:33:32Z",
-   "uncalibratedHomeCoverProb": null,
-   "uncalibratedAwayCoverProb": null,
-   "pushProb": null,
-   "edgePts": null,
-   "lean": "none",
-   "note": "no market line in source; independent projection only",
-   "anchoredHomeMargin": null,
-   "anchoredHomeCoverProb": null,
-   "marketHomeWinProb": null,
-   "independentHomeMargin": 0.2,
-   "independentHomeWinProb": 0.4982,
-   "stackedHomeMargin": 0.26,
-   "stackedHomeWinProb": 0.501,
-   "stackedMarketHomeWinProb": null,
-   "stackedMarketHomeMargin": null,
+   "lineObservedAt": "2026-11-30T01:38:20Z",
+   "uncalibratedHomeCoverProb": 0.622,
+   "uncalibratedAwayCoverProb": 0.378,
+   "pushProb": 0.0335,
+   "edgePts": 3.71,
+   "lean": "home",
+   "note": "model +0.7 vs market -3.0: leans PIT by 3.7 pts (threshold 2.0)",
+   "anchoredHomeMargin": -2.68,
+   "anchoredHomeCoverProb": 0.503,
+   "marketHomeWinProb": 0.404,
+   "independentHomeMargin": 0.71,
+   "independentHomeWinProb": 0.5176,
+   "stackedHomeMargin": 1.0,
+   "stackedHomeWinProb": 0.522,
+   "stackedMarketHomeWinProb": 0.3841,
+   "stackedMarketHomeMargin": -2.59,
    "projectedTotal": 43.7,
-   "totalEdgePts": null,
-   "totalLean": null,
+   "totalEdgePts": 2.15,
+   "totalLean": "none",
    "totalEligible": true,
    "totalThreshold": 4.0,
-   "empiricalCover": null,
+   "empiricalCover": {
+    "minRatio": 1,
+    "maxRatio": 2,
+    "games": 959,
+    "n": 959,
+    "wins": 461,
+    "losses": 472,
+    "pushes": 26,
+    "sample": 933,
+    "coverRate": 0.4941050375133976,
+    "priced": 959,
+    "roi": -0.042373591248500736
+   },
    "headline": "independent",
    "homeRating": {
-    "rating": 1.67,
-    "sd": 3.5,
+    "rating": 1.69,
+    "sd": 3.53,
     "rank": 13
    },
    "awayRating": {
-    "rating": 3.54,
-    "sd": 3.61,
+    "rating": 3.04,
+    "sd": 3.52,
     "rank": 10
    },
    "homeForm": {
@@ -7029,18 +6577,12 @@
    },
    "awayForm": {
     "season": 2026,
-    "games": 10,
-    "wins": 4,
+    "games": 11,
+    "wins": 5,
     "losses": 6,
     "ties": 0,
-    "avgMargin": 3.7,
+    "avgMargin": 3.64,
     "last": [
-     {
-      "date": "2026-10-18T13:30:00Z",
-      "opponent": "JAX",
-      "home": false,
-      "margin": 3.0
-     },
      {
       "date": "2026-10-25T17:00:00Z",
       "opponent": "NYG",
@@ -7064,6 +6606,12 @@
       "opponent": "IND",
       "home": true,
       "margin": 23.0
+     },
+     {
+      "date": "2026-11-29T18:00:00Z",
+      "opponent": "BAL",
+      "home": true,
+      "margin": 3.0
      }
     ],
     "lastRecord": "3-2"
@@ -7077,66 +6625,72 @@
    "startsAt": "2026-12-08T01:15:00Z",
    "neutral": 0,
    "week": 13,
-   "projectedHomeMargin": 7.68,
-   "marginSd": 13.35,
-   "homeWinProb": 0.7423,
-   "tieProb": 0.0268,
+   "projectedHomeMargin": 7.67,
+   "marginSd": 13.31,
+   "homeWinProb": 0.7429,
+   "tieProb": 0.0266,
    "quoteTeamOrderCorrected": false,
    "quoteIdentityVersion": null,
-   "marketHomeSpread": null,
-   "marketHomePrice": null,
-   "marketAwayPrice": null,
-   "marketHomeMl": null,
-   "marketAwayMl": null,
-   "marketTotal": null,
+   "marketHomeSpread": -6.5,
+   "marketHomePrice": -110,
+   "marketAwayPrice": -109,
+   "marketHomeMl": -291,
+   "marketAwayMl": 238,
+   "marketTotal": 51.5,
    "book": "nflverse consensus",
-   "lineObservedAt": "2026-11-29T19:33:32Z",
-   "uncalibratedHomeCoverProb": null,
-   "uncalibratedAwayCoverProb": null,
-   "pushProb": null,
-   "edgePts": null,
+   "lineObservedAt": "2026-11-30T01:38:20Z",
+   "uncalibratedHomeCoverProb": 0.535,
+   "uncalibratedAwayCoverProb": 0.465,
+   "pushProb": 0.0,
+   "edgePts": 1.17,
    "lean": "none",
-   "note": "no market line in source; independent projection only",
-   "anchoredHomeMargin": null,
-   "anchoredHomeCoverProb": null,
-   "marketHomeWinProb": null,
-   "independentHomeMargin": 7.68,
-   "independentHomeWinProb": 0.7423,
-   "stackedHomeMargin": 7.81,
-   "stackedHomeWinProb": 0.7338,
-   "stackedMarketHomeWinProb": null,
-   "stackedMarketHomeMargin": null,
-   "projectedTotal": 52.0,
-   "totalEdgePts": null,
-   "totalLean": null,
+   "note": "model +7.7 vs market +6.5: inside the 2.0-pt threshold, no lean",
+   "anchoredHomeMargin": 6.66,
+   "anchoredHomeCoverProb": 0.4971,
+   "marketHomeWinProb": 0.7155,
+   "independentHomeMargin": 7.67,
+   "independentHomeWinProb": 0.7429,
+   "stackedHomeMargin": 8.03,
+   "stackedHomeWinProb": 0.7371,
+   "stackedMarketHomeWinProb": 0.72,
+   "stackedMarketHomeMargin": 7.32,
+   "projectedTotal": 51.5,
+   "totalEdgePts": 0.02,
+   "totalLean": "none",
    "totalEligible": true,
    "totalThreshold": 4.0,
-   "empiricalCover": null,
+   "empiricalCover": {
+    "minRatio": 0,
+    "maxRatio": 1,
+    "games": 1686,
+    "n": 1686,
+    "wins": 816,
+    "losses": 825,
+    "pushes": 45,
+    "sample": 1641,
+    "coverRate": 0.49725776965265084,
+    "priced": 1685,
+    "roi": -0.03518045820001469
+   },
    "headline": "independent",
    "homeRating": {
-    "rating": 5.04,
-    "sd": 3.64,
+    "rating": 5.01,
+    "sd": 3.55,
     "rank": 6
    },
    "awayRating": {
-    "rating": -0.58,
-    "sd": 3.43,
+    "rating": -0.6,
+    "sd": 3.46,
     "rank": 18
    },
    "homeForm": {
     "season": 2026,
-    "games": 10,
+    "games": 11,
     "wins": 6,
-    "losses": 4,
+    "losses": 5,
     "ties": 0,
-    "avgMargin": 4.8,
+    "avgMargin": 4.09,
     "last": [
-     {
-      "date": "2026-10-16T00:15:00Z",
-      "opponent": "DEN",
-      "home": false,
-      "margin": -3.0
-     },
      {
       "date": "2026-10-26T00:20:00Z",
       "opponent": "KC",
@@ -7160,6 +6714,12 @@
       "opponent": "LV",
       "home": false,
       "margin": 8.0
+     },
+     {
+      "date": "2026-11-29T21:25:00Z",
+      "opponent": "SF",
+      "home": false,
+      "margin": -3.0
      }
     ],
     "lastRecord": "3-2"
@@ -7270,34 +6830,34 @@
      "starter_diff",
      "neutral"
     ],
-    "n": 4531,
+    "n": 4540,
     "ridge": {
-     "ind_mean": 1.0114,
-     "ind_sd": -6.6157,
-     "rest_diff": 0.4478,
+     "ind_mean": 1.0123,
+     "ind_sd": -6.4794,
+     "rest_diff": 0.4299,
      "home_b2b": 0.0,
      "away_b2b": 0.0,
-     "home_games7": -0.7821,
-     "away_games7": 0.3433,
+     "home_games7": -0.7866,
+     "away_games7": 0.3462,
      "starter_diff": 0.0,
-     "neutral": 0.0268
+     "neutral": 0.0389
     },
-    "ridgeIntercept": 88.3616,
+    "ridgeIntercept": 86.5341,
     "logit": {
-     "ind_mean": 0.1352,
-     "ind_sd": -0.45,
-     "rest_diff": 0.0352,
+     "ind_mean": 0.1356,
+     "ind_sd": -0.4387,
+     "rest_diff": 0.0309,
      "home_b2b": 0.0,
      "away_b2b": 0.0,
-     "home_games7": -0.1231,
-     "away_games7": 0.0933,
+     "home_games7": -0.1209,
+     "away_games7": 0.0908,
      "starter_diff": 0.0,
-     "neutral": -0.0837
+     "neutral": -0.0819
     },
-    "logitIntercept": 5.9831,
-    "trainMae": 10.2857,
-    "trainLogLoss": 0.629,
-    "empiricalResiduals": 4531
+    "logitIntercept": 5.8311,
+    "trainMae": 10.2787,
+    "trainLogLoss": 0.6286,
+    "empiricalResiduals": 4540
    },
    "stkm": {
     "features": [
@@ -7313,44 +6873,44 @@
      "market_margin",
      "mkt_logit"
     ],
-    "n": 4530,
+    "n": 4539,
     "ridge": {
-     "ind_mean": 0.0863,
-     "ind_sd": -7.7627,
-     "rest_diff": 0.2933,
+     "ind_mean": 0.0859,
+     "ind_sd": -7.7243,
+     "rest_diff": 0.2825,
      "home_b2b": 0.0,
      "away_b2b": 0.0,
-     "home_games7": -0.3875,
-     "away_games7": 0.0939,
+     "home_games7": -0.3928,
+     "away_games7": 0.1003,
      "starter_diff": 0.0,
-     "neutral": 0.0937,
-     "market_margin": 0.1535,
-     "mkt_logit": 5.9939
+     "neutral": 0.1021,
+     "market_margin": 0.1429,
+     "mkt_logit": 6.0806
     },
-    "ridgeIntercept": 103.4845,
+    "ridgeIntercept": 102.9643,
     "logit": {
-     "ind_mean": -0.0035,
-     "ind_sd": -0.5785,
-     "rest_diff": 0.0134,
+     "ind_mean": -0.0033,
+     "ind_sd": -0.5817,
+     "rest_diff": 0.01,
      "home_b2b": 0.0,
      "away_b2b": 0.0,
-     "home_games7": -0.0655,
-     "away_games7": 0.057,
+     "home_games7": -0.0631,
+     "away_games7": 0.0547,
      "starter_diff": 0.0,
-     "neutral": -0.0719,
-     "market_margin": 0.0774,
-     "mkt_logit": 0.5355
+     "neutral": -0.0708,
+     "market_margin": 0.0772,
+     "mkt_logit": 0.5393
     },
-    "logitIntercept": 7.6726,
-    "trainMae": 10.0381,
-    "trainLogLoss": 0.609,
-    "empiricalResiduals": 4530
+    "logitIntercept": 7.7153,
+    "trainMae": 10.0288,
+    "trainLogLoss": 0.6085,
+    "empiricalResiduals": 4539
    }
   },
   "headline": "independent",
   "empiricalResiduals": 4363,
   "empiricalMargin": true
  },
- "forecastGeneratedAt": "2026-11-29T19:33:35Z",
- "ledgerRecorded": 24
+ "forecastGeneratedAt": "2026-11-30T01:38:23Z",
+ "ledgerRecorded": 60
 }
