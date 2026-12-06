@@ -1,7 +1,7 @@
 {
  "date": "2026-12-05",
- "generatedAt": "2026-12-05T23:38:25Z",
- "forecastsRefreshedAt": "2026-12-05T23:30:05Z",
+ "generatedAt": "2026-12-06T04:34:01Z",
+ "forecastsRefreshedAt": "2026-12-06T04:20:54Z",
  "unit": "1 unit = 1% of bankroll",
  "rules": [
   "Spread picks in NFL, NBA and college basketball; one pick per game, including unstaked tracking picks. College football is off the card: forecast and tracked in the ledger only.",
@@ -14,8 +14,8 @@
   "A pick is locked at the line it was first listed with and graded at that line."
  ],
  "evidence": "Stakes require both documented evidence conditions; each pick shows its sport's backtest record and gate. Unstaked picks remain tracked. Historical bucket frequencies are not per-game probabilities.",
- "priced": 31,
- "qualified": 8,
+ "priced": 0,
+ "qualified": 0,
  "stakingGates": {
   "nfl": {
    "passed": false,
@@ -41,10 +41,10 @@
    "requiredLower": 0.524,
    "minimumLiveGames": 100,
    "liveClv": {
-    "count": 44,
-    "meanPts": -0.09090909090909091,
+    "count": 45,
+    "meanPts": -0.08888888888888889,
     "totalPts": -4.0,
-    "positiveRate": 0.18181818181818182
+    "positiveRate": 0.17777777777777778
    }
   },
   "ncaab": {
@@ -56,28 +56,28 @@
    "requiredLower": 0.524,
    "minimumLiveGames": 100,
    "liveClv": {
-    "count": 534,
-    "meanPts": 0.2247191011235955,
-    "totalPts": 120.0,
-    "positiveRate": 0.2602996254681648
+    "count": 551,
+    "meanPts": 0.22686025408348456,
+    "totalPts": 125.0,
+    "positiveRate": 0.2595281306715064
    }
   }
  },
  "totalUnits": 0.0,
  "record": {
   "days": 24,
-  "wins": 103,
-  "losses": 109,
+  "wins": 104,
+  "losses": 111,
   "pushes": 0,
   "units": -9.564,
   "staked": 32.5,
   "roi": -0.2943,
-  "unstakedGraded": 156,
+  "unstakedGraded": 159,
   "clv": {
-   "count": 213,
-   "meanPts": 0.48826291079812206,
-   "totalPts": 104.0,
-   "positiveRate": 0.40375586854460094
+   "count": 216,
+   "meanPts": 0.49074074074074076,
+   "totalPts": 106.0,
+   "positiveRate": 0.4074074074074074
   }
  },
  "picks": [
@@ -624,7 +624,7 @@
    },
    "note": "model +9.1 vs market +17.5: leans UML by 8.4 pts (threshold 3.0)",
    "lockedAt": "2026-12-05T08:41:45Z",
-   "status": "playable",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-12-05T23:38:27Z",
     "line": 15.5,
@@ -633,7 +633,18 @@
     "lineObservedAt": "2026-12-05T23:30:00Z"
    },
    "rank": 2,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "clv": {
+    "points": 2.0,
+    "closeLine": 15.5,
+    "source": "last available pre-start ledger snapshot"
+   },
+   "result": {
+    "outcome": "win",
+    "homeScore": 75,
+    "awayScore": 59,
+    "units": 0.0
+   }
   },
   {
    "id": "nba:401909452",
@@ -726,7 +737,7 @@
    },
    "note": "model +1.1 vs market -4.5: leans DET by 5.6 pts (threshold 3.0)",
    "lockedAt": "2026-12-05T08:41:45Z",
-   "status": "playable",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-12-05T23:38:27Z",
     "line": 5.5,
@@ -735,7 +746,18 @@
     "lineObservedAt": "2026-12-05T23:28:05Z"
    },
    "rank": 7,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "clv": {
+    "points": -1.0,
+    "closeLine": 5.5,
+    "source": "last available pre-start ledger snapshot"
+   },
+   "result": {
+    "outcome": "loss",
+    "homeScore": 103,
+    "awayScore": 117,
+    "units": -0.0
+   }
   },
   {
    "id": "ncaab:401913425",
@@ -828,7 +850,7 @@
    },
    "note": "model +11.7 vs market +3.5: leans SUU by 8.2 pts (threshold 3.0)",
    "lockedAt": "2026-12-05T08:41:45Z",
-   "status": "playable",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-12-05T23:38:27Z",
     "line": -3.5,
@@ -837,7 +859,18 @@
     "lineObservedAt": "2026-12-05T23:30:00Z"
    },
    "rank": 3,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "clv": {
+    "points": 1.0,
+    "closeLine": -4.5,
+    "source": "last available pre-start ledger snapshot"
+   },
+   "result": {
+    "outcome": "loss",
+    "homeScore": 77,
+    "awayScore": 78,
+    "units": -0.0
+   }
   }
  ]
 }
