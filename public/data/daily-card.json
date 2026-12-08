@@ -1,7 +1,7 @@
 {
- "date": "2026-12-07",
- "generatedAt": "2026-12-07T16:29:12Z",
- "forecastsRefreshedAt": "2026-12-07T16:16:33Z",
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08T05:35:02Z",
+ "forecastsRefreshedAt": "2026-12-08T05:27:12Z",
  "unit": "1 unit = 1% of bankroll",
  "rules": [
   "Spread picks in NFL, NBA and college basketball; one pick per game, including unstaked tracking picks. College football is off the card: forecast and tracked in the ledger only.",
@@ -14,8 +14,8 @@
   "A pick is locked at the line it was first listed with and graded at that line."
  ],
  "evidence": "Stakes require both documented evidence conditions; each pick shows its sport's backtest record and gate. Unstaked picks remain tracked. Historical bucket frequencies are not per-game probabilities.",
- "priced": 19,
- "qualified": 9,
+ "priced": 45,
+ "qualified": 23,
  "stakingGates": {
   "nfl": {
    "passed": false,
@@ -41,10 +41,10 @@
    "requiredLower": 0.524,
    "minimumLiveGames": 100,
    "liveClv": {
-    "count": 47,
-    "meanPts": -0.1276595744680851,
-    "totalPts": -6.0,
-    "positiveRate": 0.1702127659574468
+    "count": 48,
+    "meanPts": -0.16666666666666666,
+    "totalPts": -8.0,
+    "positiveRate": 0.16666666666666666
    }
   },
   "ncaab": {
@@ -56,57 +56,57 @@
    "requiredLower": 0.524,
    "minimumLiveGames": 100,
    "liveClv": {
-    "count": 564,
-    "meanPts": 0.22163120567375885,
-    "totalPts": 125.0,
-    "positiveRate": 0.26063829787234044
+    "count": 572,
+    "meanPts": 0.2202797202797203,
+    "totalPts": 126.0,
+    "positiveRate": 0.26223776223776224
    }
   }
  },
  "totalUnits": 0.0,
  "record": {
-  "days": 25,
-  "wins": 109,
-  "losses": 121,
+  "days": 26,
+  "wins": 113,
+  "losses": 124,
   "pushes": 0,
   "units": -9.564,
   "staked": 32.5,
   "roi": -0.2943,
-  "unstakedGraded": 174,
+  "unstakedGraded": 181,
   "clv": {
-   "count": 231,
-   "meanPts": 0.47619047619047616,
-   "totalPts": 110.0,
-   "positiveRate": 0.4025974025974026
+   "count": 238,
+   "meanPts": 0.453781512605042,
+   "totalPts": 108.0,
+   "positiveRate": 0.39915966386554624
   }
  },
  "picks": [
   {
-   "id": "nba:401937103",
+   "id": "nba:401937079",
    "sport": "nba",
    "sportLabel": "NBA",
-   "gameId": "401937103",
-   "home": "IND",
-   "away": "MIA",
-   "startsAt": "2026-12-08T00:00:00Z",
+   "gameId": "401937079",
+   "home": "ATL",
+   "away": "BOS",
+   "startsAt": "2026-12-09T00:00:00Z",
    "quoteIdentityVersion": 1,
    "neutral": 0,
    "market": "spread",
-   "pick": "MIA",
-   "opponent": "IND",
-   "side": "away",
-   "line": 1.5,
+   "pick": "ATL",
+   "opponent": "BOS",
+   "side": "home",
+   "line": 5.5,
    "price": -110,
-   "homeSpread": -1.5,
+   "homeSpread": 5.5,
    "book": "ESPN multi-book median",
-   "lineObservedAt": "2026-12-07T16:13:49Z",
-   "modelHomeMargin": -1.85,
-   "edgePts": 3.35,
+   "lineObservedAt": "2026-12-08T05:25:34Z",
+   "modelHomeMargin": -1.79,
+   "edgePts": 3.71,
    "threshold": 3.0,
-   "edgeRatio": 1.117,
-   "marketAwareAgrees": true,
-   "marketAwareEdgePts": 0.55,
-   "uncalibratedModelCoverProb": 0.5888,
+   "edgeRatio": 1.237,
+   "marketAwareAgrees": false,
+   "marketAwareEdgePts": -0.51,
+   "uncalibratedModelCoverProb": 0.6014,
    "empiricalCover": {
     "minRatio": 1,
     "maxRatio": 2,
@@ -129,10 +129,10 @@
     "requiredLower": 0.524,
     "minimumLiveGames": 100,
     "liveClv": {
-     "count": 47,
-     "meanPts": -0.1276595744680851,
-     "totalPts": -6.0,
-     "positiveRate": 0.1702127659574468
+     "count": 48,
+     "meanPts": -0.16666666666666666,
+     "totalPts": -8.0,
+     "positiveRate": 0.16666666666666666
     }
    },
    "stakingStatus": "unstaked",
@@ -151,63 +151,63 @@
     ]
    },
    "homeRating": {
-    "rating": -2.9,
+    "rating": 2.42,
     "sd": 2.64,
-    "rank": 22
+    "rank": 10
    },
    "awayRating": {
-    "rating": 1.42,
-    "sd": 2.66,
-    "rank": 12
+    "rating": 6.29,
+    "sd": 2.6,
+    "rank": 3
    },
    "homeForm": {
-    "record": "8-14",
-    "avgMargin": -2.73,
+    "record": "14-8",
+    "avgMargin": 3.36,
     "last": "3-2"
    },
    "awayForm": {
-    "record": "14-7",
-    "avgMargin": 1.43,
-    "last": "4-1"
+    "record": "15-8",
+    "avgMargin": 8.35,
+    "last": "3-2"
    },
-   "note": "model -1.9 vs market +1.5: leans MIA by 3.4 pts (threshold 3.0)",
-   "lockedAt": "2026-12-07T16:29:12Z",
+   "note": "model -1.8 vs market -5.5: leans ATL by 3.7 pts (threshold 3.0)",
+   "lockedAt": "2026-12-08T05:35:02Z",
    "status": "playable",
    "current": {
-    "checkedAt": "2026-12-07T16:29:16Z",
-    "line": 1.5,
+    "checkedAt": "2026-12-08T05:35:04Z",
+    "line": 5.5,
     "price": -110,
-    "edgePts": 3.35,
-    "lineObservedAt": "2026-12-07T16:13:49Z"
+    "edgePts": 3.71,
+    "lineObservedAt": "2026-12-08T05:25:34Z"
    },
-   "rank": 7
+   "rank": 8
   },
   {
-   "id": "ncaab:401906796",
+   "id": "ncaab:401909539",
    "sport": "ncaab",
    "sportLabel": "NCAAB",
-   "gameId": "401906796",
-   "home": "MSST",
-   "away": "AAMU",
-   "startsAt": "2026-12-08T00:00:00Z",
+   "gameId": "401909539",
+   "home": "PROV",
+   "away": "FAIR",
+   "startsAt": "2026-12-09T00:00:00Z",
    "quoteIdentityVersion": 1,
    "neutral": 0,
    "market": "spread",
-   "pick": "AAMU",
-   "opponent": "MSST",
+   "pick": "FAIR",
+   "opponent": "PROV",
    "side": "away",
-   "line": 25.5,
+   "line": 23.5,
    "price": -106,
-   "homeSpread": -25.5,
+   "homeSpread": -23.5,
    "book": "ESPN multi-book median",
-   "lineObservedAt": "2026-12-07T16:16:00Z",
-   "modelHomeMargin": 18.67,
-   "edgePts": 6.83,
+   "lineObservedAt": "2026-12-08T05:27:09Z",
+   "modelHomeMargin": 17.13,
+   "edgePts": 6.37,
    "threshold": 3.0,
-   "edgeRatio": 2.277,
+   "edgeRatio": 2.123,
    "marketAwareAgrees": true,
-   "marketAwareEdgePts": 0.27,
-   "uncalibratedModelCoverProb": 0.7223,
+   "marketAwareEdgePts": 0.52,
+   "uncalibratedModelCoverProb": 0.7097,
    "empiricalCover": {
     "minRatio": 2,
     "maxRatio": 3,
@@ -230,10 +230,10 @@
     "requiredLower": 0.524,
     "minimumLiveGames": 100,
     "liveClv": {
-     "count": 564,
-     "meanPts": 0.22163120567375885,
-     "totalPts": 125.0,
-     "positiveRate": 0.26063829787234044
+     "count": 572,
+     "meanPts": 0.2202797202797203,
+     "totalPts": 126.0,
+     "positiveRate": 0.26223776223776224
     }
    },
    "stakingStatus": "unstaked",
@@ -252,63 +252,63 @@
     ]
    },
    "homeRating": {
-    "rating": 9.4,
-    "sd": 3.27,
-    "rank": 68
+    "rating": 7.8,
+    "sd": 3.17,
+    "rank": 85
    },
    "awayRating": {
-    "rating": -5.22,
-    "sd": 3.39,
-    "rank": 273
+    "rating": -5.46,
+    "sd": 3.15,
+    "rank": 275
    },
    "homeForm": {
-    "record": "6-3",
-    "avgMargin": 10.11,
-    "last": "3-2"
+    "record": "6-4",
+    "avgMargin": 6.4,
+    "last": "2-3"
    },
    "awayForm": {
-    "record": "5-3",
-    "avgMargin": 9.62,
-    "last": "3-2"
+    "record": "7-3",
+    "avgMargin": 3.2,
+    "last": "4-1"
    },
-   "note": "model +18.7 vs market +25.5: leans AAMU by 6.8 pts (threshold 3.0)",
-   "lockedAt": "2026-12-07T16:29:12Z",
+   "note": "model +17.1 vs market +23.5: leans FAIR by 6.4 pts (threshold 3.0)",
+   "lockedAt": "2026-12-08T05:35:02Z",
    "status": "playable",
    "current": {
-    "checkedAt": "2026-12-07T16:29:16Z",
-    "line": 25.5,
+    "checkedAt": "2026-12-08T05:35:04Z",
+    "line": 23.5,
     "price": -106,
-    "edgePts": 6.83,
-    "lineObservedAt": "2026-12-07T16:16:00Z"
+    "edgePts": 6.37,
+    "lineObservedAt": "2026-12-08T05:27:09Z"
    },
-   "rank": 1
+   "rank": 3
   },
   {
-   "id": "ncaab:401911205",
+   "id": "ncaab:401919812",
    "sport": "ncaab",
    "sportLabel": "NCAAB",
-   "gameId": "401911205",
-   "home": "FOR",
-   "away": "FDU",
-   "startsAt": "2026-12-08T00:00:00Z",
+   "gameId": "401919812",
+   "home": "ND",
+   "away": "LIU",
+   "startsAt": "2026-12-09T00:00:00Z",
    "quoteIdentityVersion": 1,
    "neutral": 0,
    "market": "spread",
-   "pick": "FDU",
-   "opponent": "FOR",
+   "pick": "LIU",
+   "opponent": "ND",
    "side": "away",
-   "line": 17.5,
-   "price": -118,
-   "homeSpread": -17.5,
+   "line": 26.5,
+   "price": -116,
+   "homeSpread": -26.5,
    "book": "ESPN multi-book median",
-   "lineObservedAt": "2026-12-07T16:16:00Z",
-   "modelHomeMargin": 11.77,
-   "edgePts": 5.73,
+   "lineObservedAt": "2026-12-08T05:27:09Z",
+   "modelHomeMargin": 21.24,
+   "edgePts": 5.26,
    "threshold": 3.0,
-   "edgeRatio": 1.91,
+   "edgeRatio": 1.753,
    "marketAwareAgrees": true,
-   "marketAwareEdgePts": 0.16,
-   "uncalibratedModelCoverProb": 0.6872,
+   "marketAwareEdgePts": 0.31,
+   "uncalibratedModelCoverProb": 0.6766,
    "empiricalCover": {
     "minRatio": 1,
     "maxRatio": 2,
@@ -331,14 +331,14 @@
     "requiredLower": 0.524,
     "minimumLiveGames": 100,
     "liveClv": {
-     "count": 564,
-     "meanPts": 0.22163120567375885,
-     "totalPts": 125.0,
-     "positiveRate": 0.26063829787234044
+     "count": 572,
+     "meanPts": 0.2202797202797203,
+     "totalPts": 126.0,
+     "positiveRate": 0.26223776223776224
     }
    },
    "stakingStatus": "unstaked",
-   "breakEvenProb": 0.5413,
+   "breakEvenProb": 0.537,
    "stakeUnits": 0.0,
    "record": {
     "rule": "stk headline: 3.0 <= abs(model + spread) < 12.0",
@@ -353,63 +353,164 @@
     ]
    },
    "homeRating": {
-    "rating": 1.51,
-    "sd": 3.05,
-    "rank": 138
+    "rating": 9.89,
+    "sd": 3.08,
+    "rank": 62
    },
    "awayRating": {
-    "rating": -6.46,
-    "sd": 3.16,
-    "rank": 294
+    "rating": -7.57,
+    "sd": 3.18,
+    "rank": 322
    },
    "homeForm": {
-    "record": "9-2",
-    "avgMargin": 13.0,
-    "last": "4-1"
+    "record": "8-3",
+    "avgMargin": 10.82,
+    "last": "3-2"
    },
    "awayForm": {
-    "record": "7-3",
-    "avgMargin": 1.6,
-    "last": "5-0"
+    "record": "1-9",
+    "avgMargin": -12.4,
+    "last": "1-4"
    },
-   "note": "model +11.8 vs market +17.5: leans FDU by 5.7 pts (threshold 3.0)",
-   "lockedAt": "2026-12-07T16:29:12Z",
+   "note": "model +21.2 vs market +26.5: leans LIU by 5.3 pts (threshold 3.0)",
+   "lockedAt": "2026-12-08T05:35:02Z",
    "status": "playable",
    "current": {
-    "checkedAt": "2026-12-07T16:29:16Z",
-    "line": 17.5,
-    "price": -118,
-    "edgePts": 5.73,
-    "lineObservedAt": "2026-12-07T16:16:00Z"
+    "checkedAt": "2026-12-08T05:35:04Z",
+    "line": 26.5,
+    "price": -116,
+    "edgePts": 5.26,
+    "lineObservedAt": "2026-12-08T05:27:09Z"
    },
-   "rank": 3
+   "rank": 5
   },
   {
-   "id": "ncaab:401919832",
+   "id": "ncaab:401925815",
    "sport": "ncaab",
    "sportLabel": "NCAAB",
-   "gameId": "401919832",
-   "home": "COPP",
-   "away": "MERC",
-   "startsAt": "2026-12-08T00:00:00Z",
+   "gameId": "401925815",
+   "home": "MONM",
+   "away": "LAS",
+   "startsAt": "2026-12-09T00:00:00Z",
    "quoteIdentityVersion": 1,
    "neutral": 0,
    "market": "spread",
-   "pick": "COPP",
-   "opponent": "MERC",
+   "pick": "MONM",
+   "opponent": "LAS",
    "side": "home",
-   "line": 2.5,
-   "price": -114,
-   "homeSpread": 2.5,
+   "line": 1.5,
+   "price": -129,
+   "homeSpread": 1.5,
    "book": "ESPN multi-book median",
-   "lineObservedAt": "2026-12-07T16:16:00Z",
-   "modelHomeMargin": 3.63,
-   "edgePts": 6.13,
+   "lineObservedAt": "2026-12-08T05:27:09Z",
+   "modelHomeMargin": 3.49,
+   "edgePts": 4.99,
    "threshold": 3.0,
-   "edgeRatio": 2.043,
+   "edgeRatio": 1.663,
    "marketAwareAgrees": true,
-   "marketAwareEdgePts": 0.28,
-   "uncalibratedModelCoverProb": 0.6885,
+   "marketAwareEdgePts": 0.48,
+   "uncalibratedModelCoverProb": 0.652,
+   "empiricalCover": {
+    "minRatio": 1,
+    "maxRatio": 2,
+    "games": 8286,
+    "n": 8286,
+    "wins": 4177,
+    "losses": 4038,
+    "pushes": 71,
+    "sample": 8215,
+    "coverRate": 0.5084601339013999,
+    "priced": 8286,
+    "roi": -0.03029998685463681
+   },
+   "stakingGate": {
+    "passed": false,
+    "backtestWins": 5231,
+    "backtestLosses": 5001,
+    "coverRate": 0.5112392494136043,
+    "lower95": 0.5015512135114458,
+    "requiredLower": 0.524,
+    "minimumLiveGames": 100,
+    "liveClv": {
+     "count": 572,
+     "meanPts": 0.2202797202797203,
+     "totalPts": 126.0,
+     "positiveRate": 0.26223776223776224
+    }
+   },
+   "stakingStatus": "unstaked",
+   "breakEvenProb": 0.5633,
+   "stakeUnits": 0.0,
+   "record": {
+    "rule": "stk headline: 3.0 <= abs(model + spread) < 12.0",
+    "picks": 10326,
+    "wins": 5231,
+    "losses": 5001,
+    "winRate": 0.5112,
+    "roi": -0.02502134330216075,
+    "seasons": [
+     2019,
+     2027
+    ]
+   },
+   "homeRating": {
+    "rating": -3.86,
+    "sd": 3.26,
+    "rank": 255
+   },
+   "awayRating": {
+    "rating": -3.33,
+    "sd": 3.16,
+    "rank": 241
+   },
+   "homeForm": {
+    "record": "1-8",
+    "avgMargin": -13.44,
+    "last": "0-5"
+   },
+   "awayForm": {
+    "record": "6-4",
+    "avgMargin": 2.0,
+    "last": "4-1"
+   },
+   "note": "model +3.5 vs market -1.5: leans MONM by 5.0 pts (threshold 3.0)",
+   "lockedAt": "2026-12-08T05:35:02Z",
+   "status": "playable",
+   "current": {
+    "checkedAt": "2026-12-08T05:35:04Z",
+    "line": 1.5,
+    "price": -129,
+    "edgePts": 4.99,
+    "lineObservedAt": "2026-12-08T05:27:09Z"
+   },
+   "rank": 6
+  },
+  {
+   "id": "ncaab:401911351",
+   "sport": "ncaab",
+   "sportLabel": "NCAAB",
+   "gameId": "401911351",
+   "home": "GCU",
+   "away": "NWST",
+   "startsAt": "2026-12-09T02:00:00Z",
+   "quoteIdentityVersion": 1,
+   "neutral": 0,
+   "market": "spread",
+   "pick": "NWST",
+   "opponent": "GCU",
+   "side": "away",
+   "line": 24.5,
+   "price": -109,
+   "homeSpread": -24.5,
+   "book": "ESPN multi-book median",
+   "lineObservedAt": "2026-12-08T05:27:09Z",
+   "modelHomeMargin": 16.77,
+   "edgePts": 7.73,
+   "threshold": 3.0,
+   "edgeRatio": 2.577,
+   "marketAwareAgrees": true,
+   "marketAwareEdgePts": 0.3,
+   "uncalibratedModelCoverProb": 0.7475,
    "empiricalCover": {
     "minRatio": 2,
     "maxRatio": 3,
@@ -432,14 +533,14 @@
     "requiredLower": 0.524,
     "minimumLiveGames": 100,
     "liveClv": {
-     "count": 564,
-     "meanPts": 0.22163120567375885,
-     "totalPts": 125.0,
-     "positiveRate": 0.26063829787234044
+     "count": 572,
+     "meanPts": 0.2202797202797203,
+     "totalPts": 126.0,
+     "positiveRate": 0.26223776223776224
     }
    },
    "stakingStatus": "unstaked",
-   "breakEvenProb": 0.5327,
+   "breakEvenProb": 0.5215,
    "stakeUnits": 0.0,
    "record": {
     "rule": "stk headline: 3.0 <= abs(model + spread) < 12.0",
@@ -454,63 +555,164 @@
     ]
    },
    "homeRating": {
-    "rating": -8.82,
-    "sd": 3.17,
-    "rank": 341
+    "rating": 9.55,
+    "sd": 3.26,
+    "rank": 68
    },
    "awayRating": {
-    "rating": -8.57,
-    "sd": 3.07,
-    "rank": 335
+    "rating": -3.16,
+    "sd": 3.27,
+    "rank": 236
    },
    "homeForm": {
-    "record": "2-8",
-    "avgMargin": -5.4,
-    "last": "1-4"
-   },
-   "awayForm": {
-    "record": "5-6",
-    "avgMargin": -4.36,
+    "record": "8-1",
+    "avgMargin": 13.44,
     "last": "4-1"
    },
-   "note": "model +3.6 vs market -2.5: leans COPP by 6.1 pts (threshold 3.0)",
-   "lockedAt": "2026-12-07T16:29:12Z",
+   "awayForm": {
+    "record": "4-5",
+    "avgMargin": 2.78,
+    "last": "3-2"
+   },
+   "note": "model +16.8 vs market +24.5: leans NWST by 7.7 pts (threshold 3.0)",
+   "lockedAt": "2026-12-08T05:35:02Z",
    "status": "playable",
    "current": {
-    "checkedAt": "2026-12-07T16:29:16Z",
-    "line": 2.5,
-    "price": -114,
-    "edgePts": 6.13,
-    "lineObservedAt": "2026-12-07T16:16:00Z"
+    "checkedAt": "2026-12-08T05:35:04Z",
+    "line": 24.5,
+    "price": -109,
+    "edgePts": 7.73,
+    "lineObservedAt": "2026-12-08T05:27:09Z"
    },
    "rank": 2
   },
   {
-   "id": "ncaab:401920986",
-   "sport": "ncaab",
-   "sportLabel": "NCAAB",
-   "gameId": "401920986",
-   "home": "LAM",
-   "away": "ETAM",
-   "startsAt": "2026-12-08T00:00:00Z",
+   "id": "nba:401937080",
+   "sport": "nba",
+   "sportLabel": "NBA",
+   "gameId": "401937080",
+   "home": "MEM",
+   "away": "SA",
+   "startsAt": "2026-12-09T02:30:00Z",
    "quoteIdentityVersion": 1,
    "neutral": 0,
    "market": "spread",
-   "pick": "LAM",
-   "opponent": "ETAM",
+   "pick": "MEM",
+   "opponent": "SA",
    "side": "home",
-   "line": -10.5,
-   "price": -113,
-   "homeSpread": -10.5,
+   "line": 8.5,
+   "price": -112,
+   "homeSpread": 8.5,
    "book": "ESPN multi-book median",
-   "lineObservedAt": "2026-12-07T16:16:00Z",
-   "modelHomeMargin": 15.7,
-   "edgePts": 5.2,
+   "lineObservedAt": "2026-12-08T05:25:34Z",
+   "modelHomeMargin": -3.98,
+   "edgePts": 4.52,
    "threshold": 3.0,
-   "edgeRatio": 1.733,
+   "edgeRatio": 1.507,
    "marketAwareAgrees": true,
-   "marketAwareEdgePts": 0.53,
-   "uncalibratedModelCoverProb": 0.6782,
+   "marketAwareEdgePts": 0.1,
+   "uncalibratedModelCoverProb": 0.6253,
+   "empiricalCover": {
+    "minRatio": 1,
+    "maxRatio": 2,
+    "games": 2727,
+    "n": 2727,
+    "wins": 1352,
+    "losses": 1350,
+    "pushes": 25,
+    "sample": 2702,
+    "coverRate": 0.5003700962250185,
+    "priced": 2727,
+    "roi": -0.04444946737855829
+   },
+   "stakingGate": {
+    "passed": false,
+    "backtestWins": 1734,
+    "backtestLosses": 1763,
+    "coverRate": 0.49585358879039176,
+    "lower95": 0.4792959793849173,
+    "requiredLower": 0.524,
+    "minimumLiveGames": 100,
+    "liveClv": {
+     "count": 48,
+     "meanPts": -0.16666666666666666,
+     "totalPts": -8.0,
+     "positiveRate": 0.16666666666666666
+    }
+   },
+   "stakingStatus": "unstaked",
+   "breakEvenProb": 0.5283,
+   "stakeUnits": 0.0,
+   "record": {
+    "rule": "stk headline: 3.0 <= abs(model + spread) < 12.0",
+    "picks": 3531,
+    "wins": 1734,
+    "losses": 1763,
+    "winRate": 0.4959,
+    "roi": -0.05297854457690561,
+    "seasons": [
+     2019,
+     2027
+    ]
+   },
+   "homeRating": {
+    "rating": 2.38,
+    "sd": 2.57,
+    "rank": 11
+   },
+   "awayRating": {
+    "rating": 8.16,
+    "sd": 2.55,
+    "rank": 1
+   },
+   "homeForm": {
+    "record": "16-8",
+    "avgMargin": 7.29,
+    "last": "2-3"
+   },
+   "awayForm": {
+    "record": "19-5",
+    "avgMargin": 10.38,
+    "last": "4-1"
+   },
+   "note": "model -4.0 vs market -8.5: leans MEM by 4.5 pts (threshold 3.0)",
+   "lockedAt": "2026-12-08T05:35:02Z",
+   "status": "playable",
+   "current": {
+    "checkedAt": "2026-12-08T05:35:04Z",
+    "line": 8.5,
+    "price": -112,
+    "edgePts": 4.52,
+    "lineObservedAt": "2026-12-08T05:25:34Z"
+   },
+   "rank": 7
+  },
+  {
+   "id": "ncaab:401921736",
+   "sport": "ncaab",
+   "sportLabel": "NCAAB",
+   "gameId": "401921736",
+   "home": "ASU",
+   "away": "MER",
+   "startsAt": "2026-12-09T03:00:00Z",
+   "quoteIdentityVersion": 1,
+   "neutral": 0,
+   "market": "spread",
+   "pick": "MER",
+   "opponent": "ASU",
+   "side": "away",
+   "line": 19.5,
+   "price": -110,
+   "homeSpread": -19.5,
+   "book": "ESPN multi-book median",
+   "lineObservedAt": "2026-12-08T05:27:09Z",
+   "modelHomeMargin": 13.72,
+   "edgePts": 5.78,
+   "threshold": 3.0,
+   "edgeRatio": 1.927,
+   "marketAwareAgrees": true,
+   "marketAwareEdgePts": 0.05,
+   "uncalibratedModelCoverProb": 0.6892,
    "empiricalCover": {
     "minRatio": 1,
     "maxRatio": 2,
@@ -533,14 +735,14 @@
     "requiredLower": 0.524,
     "minimumLiveGames": 100,
     "liveClv": {
-     "count": 564,
-     "meanPts": 0.22163120567375885,
-     "totalPts": 125.0,
-     "positiveRate": 0.26063829787234044
+     "count": 572,
+     "meanPts": 0.2202797202797203,
+     "totalPts": 126.0,
+     "positiveRate": 0.26223776223776224
     }
    },
    "stakingStatus": "unstaked",
-   "breakEvenProb": 0.5305,
+   "breakEvenProb": 0.5238,
    "stakeUnits": 0.0,
    "record": {
     "rule": "stk headline: 3.0 <= abs(model + spread) < 12.0",
@@ -555,75 +757,75 @@
     ]
    },
    "homeRating": {
-    "rating": 3.98,
-    "sd": 3.36,
-    "rank": 110
+    "rating": 7.34,
+    "sd": 3.27,
+    "rank": 89
    },
    "awayRating": {
-    "rating": -7.57,
-    "sd": 3.27,
-    "rank": 322
+    "rating": -2.57,
+    "sd": 3.07,
+    "rank": 224
    },
    "homeForm": {
-    "record": "5-3",
-    "avgMargin": 24.0,
+    "record": "7-2",
+    "avgMargin": 11.44,
     "last": "3-2"
    },
    "awayForm": {
-    "record": "4-5",
-    "avgMargin": -7.89,
-    "last": "1-4"
+    "record": "6-5",
+    "avgMargin": 2.0,
+    "last": "4-1"
    },
-   "note": "model +15.7 vs market +10.5: leans LAM by 5.2 pts (threshold 3.0)",
-   "lockedAt": "2026-12-07T16:29:12Z",
+   "note": "model +13.7 vs market +19.5: leans MER by 5.8 pts (threshold 3.0)",
+   "lockedAt": "2026-12-08T05:35:02Z",
    "status": "playable",
    "current": {
-    "checkedAt": "2026-12-07T16:29:16Z",
-    "line": -10.5,
-    "price": -113,
-    "edgePts": 5.2,
-    "lineObservedAt": "2026-12-07T16:16:00Z"
+    "checkedAt": "2026-12-08T05:35:04Z",
+    "line": 19.5,
+    "price": -110,
+    "edgePts": 5.78,
+    "lineObservedAt": "2026-12-08T05:27:09Z"
    },
    "rank": 4
   },
   {
-   "id": "ncaab:401921188",
+   "id": "ncaab:401925924",
    "sport": "ncaab",
    "sportLabel": "NCAAB",
-   "gameId": "401921188",
-   "home": "LAF",
-   "away": "PENN",
-   "startsAt": "2026-12-08T00:00:00Z",
+   "gameId": "401925924",
+   "home": "WASH",
+   "away": "SUU",
+   "startsAt": "2026-12-09T03:00:00Z",
    "quoteIdentityVersion": 1,
    "neutral": 0,
    "market": "spread",
-   "pick": "LAF",
-   "opponent": "PENN",
-   "side": "home",
-   "line": 4.5,
-   "price": -116,
-   "homeSpread": 4.5,
+   "pick": "SUU",
+   "opponent": "WASH",
+   "side": "away",
+   "line": 19.5,
+   "price": -105,
+   "homeSpread": -19.5,
    "book": "ESPN multi-book median",
-   "lineObservedAt": "2026-12-07T16:16:00Z",
-   "modelHomeMargin": -0.21,
-   "edgePts": 4.29,
+   "lineObservedAt": "2026-12-08T05:27:09Z",
+   "modelHomeMargin": 11.51,
+   "edgePts": 7.99,
    "threshold": 3.0,
-   "edgeRatio": 1.43,
+   "edgeRatio": 2.663,
    "marketAwareAgrees": true,
    "marketAwareEdgePts": 0.34,
-   "uncalibratedModelCoverProb": 0.6283,
+   "uncalibratedModelCoverProb": 0.754,
    "empiricalCover": {
-    "minRatio": 1,
-    "maxRatio": 2,
-    "games": 8286,
-    "n": 8286,
-    "wins": 4177,
-    "losses": 4038,
-    "pushes": 71,
-    "sample": 8215,
-    "coverRate": 0.5084601339013999,
-    "priced": 8286,
-    "roi": -0.03029998685463681
+    "minRatio": 2,
+    "maxRatio": 3,
+    "games": 1685,
+    "n": 1685,
+    "wins": 872,
+    "losses": 792,
+    "pushes": 21,
+    "sample": 1664,
+    "coverRate": 0.5240384615384616,
+    "priced": 1685,
+    "roi": -0.0007895692065174703
    },
    "stakingGate": {
     "passed": false,
@@ -634,14 +836,14 @@
     "requiredLower": 0.524,
     "minimumLiveGames": 100,
     "liveClv": {
-     "count": 564,
-     "meanPts": 0.22163120567375885,
-     "totalPts": 125.0,
-     "positiveRate": 0.26063829787234044
+     "count": 572,
+     "meanPts": 0.2202797202797203,
+     "totalPts": 126.0,
+     "positiveRate": 0.26223776223776224
     }
    },
    "stakingStatus": "unstaked",
-   "breakEvenProb": 0.537,
+   "breakEvenProb": 0.5122,
    "stakeUnits": 0.0,
    "record": {
     "rule": "stk headline: 3.0 <= abs(model + spread) < 12.0",
@@ -656,137 +858,36 @@
     ]
    },
    "homeRating": {
-    "rating": -5.74,
+    "rating": 4.24,
+    "sd": 3.14,
+    "rank": 107
+   },
+   "awayRating": {
+    "rating": -3.48,
     "sd": 3.07,
-    "rank": 282
-   },
-   "awayRating": {
-    "rating": -1.87,
-    "sd": 3.05,
-    "rank": 213
+    "rank": 245
    },
    "homeForm": {
-    "record": "5-6",
-    "avgMargin": 4.45,
+    "record": "6-4",
+    "avgMargin": 6.5,
     "last": "2-3"
    },
    "awayForm": {
-    "record": "7-4",
-    "avgMargin": 5.18,
-    "last": "4-1"
+    "record": "3-8",
+    "avgMargin": 7.0,
+    "last": "0-5"
    },
-   "note": "model -0.2 vs market -4.5: leans LAF by 4.3 pts (threshold 3.0)",
-   "lockedAt": "2026-12-07T16:29:12Z",
+   "note": "model +11.5 vs market +19.5: leans SUU by 8.0 pts (threshold 3.0)",
+   "lockedAt": "2026-12-08T05:35:02Z",
    "status": "playable",
    "current": {
-    "checkedAt": "2026-12-07T16:29:16Z",
-    "line": 4.5,
-    "price": -116,
-    "edgePts": 4.29,
-    "lineObservedAt": "2026-12-07T16:16:00Z"
+    "checkedAt": "2026-12-08T05:35:04Z",
+    "line": 19.5,
+    "price": -105,
+    "edgePts": 7.99,
+    "lineObservedAt": "2026-12-08T05:27:09Z"
    },
-   "rank": 6
-  },
-  {
-   "id": "ncaab:401925052",
-   "sport": "ncaab",
-   "sportLabel": "NCAAB",
-   "gameId": "401925052",
-   "home": "NOLA",
-   "away": "AMCC",
-   "startsAt": "2026-12-08T00:30:00Z",
-   "quoteIdentityVersion": 1,
-   "neutral": 0,
-   "market": "spread",
-   "pick": "AMCC",
-   "opponent": "NOLA",
-   "side": "away",
-   "line": -3.5,
-   "price": -111,
-   "homeSpread": 3.5,
-   "book": "ESPN multi-book median",
-   "lineObservedAt": "2026-12-07T16:16:00Z",
-   "modelHomeMargin": -8.05,
-   "edgePts": 4.55,
-   "threshold": 3.0,
-   "edgeRatio": 1.517,
-   "marketAwareAgrees": true,
-   "marketAwareEdgePts": 0.35,
-   "uncalibratedModelCoverProb": 0.6731,
-   "empiricalCover": {
-    "minRatio": 1,
-    "maxRatio": 2,
-    "games": 8286,
-    "n": 8286,
-    "wins": 4177,
-    "losses": 4038,
-    "pushes": 71,
-    "sample": 8215,
-    "coverRate": 0.5084601339013999,
-    "priced": 8286,
-    "roi": -0.03029998685463681
-   },
-   "stakingGate": {
-    "passed": false,
-    "backtestWins": 5231,
-    "backtestLosses": 5001,
-    "coverRate": 0.5112392494136043,
-    "lower95": 0.5015512135114458,
-    "requiredLower": 0.524,
-    "minimumLiveGames": 100,
-    "liveClv": {
-     "count": 564,
-     "meanPts": 0.22163120567375885,
-     "totalPts": 125.0,
-     "positiveRate": 0.26063829787234044
-    }
-   },
-   "stakingStatus": "unstaked",
-   "breakEvenProb": 0.5261,
-   "stakeUnits": 0.0,
-   "record": {
-    "rule": "stk headline: 3.0 <= abs(model + spread) < 12.0",
-    "picks": 10326,
-    "wins": 5231,
-    "losses": 5001,
-    "winRate": 0.5112,
-    "roi": -0.02502134330216075,
-    "seasons": [
-     2019,
-     2027
-    ]
-   },
-   "homeRating": {
-    "rating": -12.56,
-    "sd": 3.48,
-    "rank": 370
-   },
-   "awayRating": {
-    "rating": -0.12,
-    "sd": 3.26,
-    "rank": 166
-   },
-   "homeForm": {
-    "record": "3-6",
-    "avgMargin": -10.11,
-    "last": "1-4"
-   },
-   "awayForm": {
-    "record": "4-5",
-    "avgMargin": 5.44,
-    "last": "2-3"
-   },
-   "note": "model -8.1 vs market -3.5: leans AMCC by 4.6 pts (threshold 3.0)",
-   "lockedAt": "2026-12-07T16:29:12Z",
-   "status": "playable",
-   "current": {
-    "checkedAt": "2026-12-07T16:29:16Z",
-    "line": -3.5,
-    "price": -111,
-    "edgePts": 4.55,
-    "lineObservedAt": "2026-12-07T16:16:00Z"
-   },
-   "rank": 5
+   "rank": 1
   }
  ]
 }
