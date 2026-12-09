@@ -2,6 +2,7 @@ import { AvailabilitySummary } from "@/components/availability/summary";
 import { LogCardBets } from "@/components/bets/log-card-bets";
 import { RefreshNotice } from "@/components/refresh-notice";
 import { InlineLogBet, InlineBetRow } from "@/components/bets/inline-log-bet";
+import Link from "next/link";
 import { connection } from "next/server";
 
 import { CopyBrief } from "@/components/card/copy-brief";
@@ -16,6 +17,7 @@ export const dynamic = "force-dynamic";
 export const metadata = { title: "Today’s card", description: "The day’s ranked spread shortlist, with evidence determining stakes and quotes checked against the current line." };
 
 const startTime = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", hour: "numeric", minute: "2-digit" });
+const todayInEastern = () => new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
 
 function status(pick: CardPickView): { label: string; tone: Tone; detail: string } {
   if (pick.quoteWithdrawn) return { label: "Withdrawn", tone: "bad", detail: `Original quote assigned to the wrong team. ${pick.live ? `Current ${pick.pickName ?? pick.pick} ${spread(pick.live.line)} (${american(pick.live.price)}).` : "Confirm the current team price at your book."} Excluded from Log all.` };
@@ -48,8 +50,10 @@ export default async function CardPage({searchParams}:{searchParams:Promise<{dat
   await connection();
   const params=await searchParams;
   const requested=typeof params.date==='string'?params.date:undefined;
-  const card = await buildCardView(requested);
-  const dates = listCardDates();
+  const today = todayInEastern();
+  const savedDates = listCardDates();
+  const card = await buildCardView(requested ?? today);
+  const dates = [...new Set([today, ...savedDates])].sort().reverse();
 
   if (!card) {
     return (
@@ -57,8 +61,9 @@ export default async function CardPage({searchParams}:{searchParams:Promise<{dat
         <Nav />
         <main className="mx-auto max-w-7xl space-y-3 px-3 py-3 sm:space-y-5 sm:px-6 sm:py-6 [&>header]:gap-3 [&>header]:pb-3 [&_.stat]:!p-2.5 [&_.stat-value]:!text-2xl [&_.stat-detail]:!text-[11px]">
           <RefreshNotice />
-          <PageHeader kicker="Card" title="Today’s card" />
-          <EmptyState title={requested?"No saved card for this date":"No card yet"} detail={requested?"Choose an available date on today’s card, or log a historical bet from My bets.":"The card is built by the hourly sports refresh."} href="/card" linkLabel="Today’s card" command="python3 -m dirtiq_model card build" />
+          <form method="get" className="flex flex-wrap items-center gap-2 text-sm"><label className="flex items-center gap-2">Card date<select name="date" defaultValue={requested ?? today} className="input !w-auto !py-1.5">{dates.map(date=><option key={date} value={date}>{date}</option>)}</select></label><button className="text-xs font-bold text-[var(--accent)]" type="submit">View card</button></form>
+          <PageHeader kicker="Card" title={requested && requested !== today ? "Card unavailable" : "Today’s card"} />
+          <EmptyState title={requested && requested !== today ? `No saved card for ${requested}` : "No card yet for today"} detail={requested && requested !== today ? "Choose another date with a saved card, or check today’s injury reports while that date is unavailable." : "The hourly refresh has not published today’s card yet. Check injury reports and matchup news in the meantime."} href="/injuries" linkLabel="Open injury lookup" />
         </main>
       </div>
     );
@@ -79,7 +84,7 @@ export default async function CardPage({searchParams}:{searchParams:Promise<{dat
     <div className="min-h-screen">
       <Nav />
       <main className="mx-auto max-w-7xl space-y-3 px-3 py-3 sm:space-y-5 sm:px-6 sm:py-6 [&>header]:gap-3 [&>header]:pb-3 [&_.stat]:!p-2.5 [&_.stat-value]:!text-2xl [&_.stat-detail]:!text-[11px]">
-        {current?<RefreshNotice />:null}
+        <RefreshNotice />
         <form method="get" className="flex flex-wrap items-center gap-2 text-sm"><label className="flex items-center gap-2">Card date<select name="date" defaultValue={card.date} className="input !w-auto !py-1.5">{dates.map(date=><option key={date} value={date}>{date}</option>)}</select></label><button className="text-xs font-bold text-[var(--accent)]" type="submit">View card</button></form>
         <LogCardBets key={card.date} date={card.date} count={card.picks.filter(p => !p.quoteWithdrawn).length} unstaked={card.picks.filter(p => !p.quoteWithdrawn && p.stakeUnits === 0).length} events={sorted.filter(p => !p.quoteWithdrawn).map(eventFor)} />
         <PageHeader
@@ -95,7 +100,7 @@ export default async function CardPage({searchParams}:{searchParams:Promise<{dat
           }
         />
 
-        {!current ? <Note><strong>Saved card for {card.date}.</strong> You can log a past bet below; enter the line and price you actually took.</Note> : null}
+        {!current ? <Note tone={savedDates.includes(today) ? "neutral" : "warn"}>{savedDates.includes(today) ? <><strong>Saved card for {card.date}.</strong> You’re viewing a past date.</> : <><strong>No card has been published for today ({today}).</strong> Showing the latest saved card from {card.date}. <Link className="font-bold underline" href={`/card?date=${today}`}>Open today’s card status</Link> · </>}<Link className="font-bold underline" href="/injuries">Open injury lookup</Link>.</Note> : null}
         {stale ? <Note tone="warn"><strong>Forecasts were last refreshed {relativeAge(card.forecastsRefreshedAt, now)}.</strong> The hourly refresh has stalled; rely only on rows with a live quote.</Note> : null}
         {card.totalUnits === 0 ? <Note><strong>All picks are unstaked.</strong> Picks remain listed and graded for tracking; no money is assigned to them.</Note> : null}
         <div className="note note-warn"><strong>Evidence determines stakes.</strong> Zero-stake picks are tracked for research.<details className="mt-1"><summary>Evidence and stakes</summary>{card.evidence} {card.unit}.</details></div>
