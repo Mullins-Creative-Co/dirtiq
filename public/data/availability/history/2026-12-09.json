@@ -7,24 +7,24 @@
    "home": "CHA",
    "away": "NY",
    "startsAt": "2026-12-11T00:00:00Z",
-   "asOf": "2026-12-09T03:10:38Z",
-   "baselineHomeMargin": -5.28,
-   "baselineTotal": 211.6,
-   "marketTotal": null,
+   "asOf": "2026-12-09T16:55:45Z",
+   "baselineHomeMargin": -5.31,
+   "baselineTotal": 211.5,
+   "marketTotal": 206.5,
    "totalChange": {
     "min": -0.048,
-    "max": 0.006,
+    "max": -0.005,
     "listedOut": -0.048
    },
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-09T02:55:06Z",
-   "marketHomeMargin": null,
-   "marketObservedAt": "2026-12-09T02:55:05Z",
+   "baselineForecastAt": "2026-12-09T16:43:38Z",
+   "marketHomeMargin": -5.5,
+   "marketObservedAt": "2026-12-09T16:43:30Z",
    "book": "ESPN multi-book median",
    "homeMarginChange": {
-    "min": -0.004,
-    "max": 0.017,
-    "listedOut": 0.017
+    "min": -0.005,
+    "max": 0.016,
+    "listedOut": 0.016
    },
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries?limit=1000",
    "contexts": {
@@ -76,16 +76,16 @@
      "outMinutes": 1.4,
      "uncertainMinutes": 20.8,
      "points": {
-      "listedOut": -0.017,
-      "allUncertainOut": 0.004,
-      "min": -0.017,
-      "max": 0.004,
+      "listedOut": -0.016,
+      "allUncertainOut": 0.005,
+      "min": -0.016,
+      "max": 0.005,
       "scenarios": 2
      },
      "totalPoints": {
       "listedOut": -0.048,
       "min": -0.048,
-      "max": 0.006,
+      "max": -0.005,
       "scenarios": 2
      },
      "players": [
@@ -100,7 +100,7 @@
        "note": "Right / Foot / Plantar Fasciitis",
        "sourceUrl": "https://www.espn.com/nba/player/_/id/2528426/jordan-clarkson",
        "baselineMinutes": 1.4,
-       "impactPointsIfOut": -0.017,
+       "impactPointsIfOut": -0.016,
        "contradictedByAppearance": false
       },
       {
@@ -142,31 +142,31 @@
    "injuryAdjustedProjection": {
     "status": "applied",
     "experimental": true,
-    "homeMargin": -5.26,
-    "homeSpread": 5.26,
-    "total": 211.55,
-    "marginChange": 0.017,
+    "homeMargin": -5.29,
+    "homeSpread": 5.29,
+    "total": 211.45,
+    "marginChange": 0.016,
     "totalChange": -0.048,
     "homeMarginRange": [
-     -5.28,
-     -5.26
+     -5.31,
+     -5.29
     ],
     "totalRange": [
-     211.55,
-     211.61
+     211.45,
+     211.5
     ],
-    "baselineHomeMargin": -5.28,
-    "baselineHomeSpread": 5.28,
-    "baselineTotal": 211.6,
-    "asOf": "2026-12-09T03:10:38Z",
+    "baselineHomeMargin": -5.31,
+    "baselineHomeSpread": 5.31,
+    "baselineTotal": 211.5,
+    "asOf": "2026-12-09T16:55:45Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "Listed-out replacement scenario applied; unresolved players retain reference minutes in the point estimate. Ranges include their play/out scenarios. Not a validated betting probability."
    },
    "modelVersion": "nba-minute-ridge-v1",
-   "modelSourceHash": "185ec2c1eaf6d5e829bd5503486362885f6f5f950c58c2d395fd9ff5f600f68d",
-   "modelTrainedThrough": "2026-12-08T09:00:00+00:00",
-   "feedSourceHash": "c9c93f11bc451511fb48e124bf02922104a366be3e87fd31de7d9e9795dbda78"
+   "modelSourceHash": "c632e67941e3d6760778ba7fd61aa2f688264fbe98986edc65b16fe86c58d011",
+   "modelTrainedThrough": "2026-12-09T10:30:00+00:00",
+   "feedSourceHash": "f566b24e0b00d6b4caba799ace4f011f0a1a60e0c209ce3035e7995645b8c3d1"
   },
   {
    "id": "nba:401937108",
@@ -175,23 +175,23 @@
    "home": "ORL",
    "away": "CHI",
    "startsAt": "2026-12-11T00:00:00Z",
-   "asOf": "2026-12-09T03:10:38Z",
-   "baselineHomeMargin": 8.1,
-   "baselineTotal": 225.9,
+   "asOf": "2026-12-09T16:55:45Z",
+   "baselineHomeMargin": 8.09,
+   "baselineTotal": 225.8,
    "marketTotal": null,
    "totalChange": {
-    "min": -1.103,
+    "min": -1.102,
     "max": 0,
     "listedOut": 0
    },
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-09T02:55:06Z",
+   "baselineForecastAt": "2026-12-09T16:43:38Z",
    "marketHomeMargin": null,
-   "marketObservedAt": "2026-12-09T02:55:05Z",
+   "marketObservedAt": "2026-12-09T16:43:30Z",
    "book": "ESPN multi-book median",
    "homeMarginChange": {
     "min": 0,
-    "max": 0.287,
+    "max": 0.284,
     "listedOut": 0
    },
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries?limit=1000",
@@ -287,14 +287,14 @@
      "uncertainMinutes": 18.2,
      "points": {
       "listedOut": 0,
-      "allUncertainOut": -0.287,
-      "min": -0.287,
+      "allUncertainOut": -0.284,
+      "min": -0.284,
       "max": 0,
       "scenarios": 2
      },
      "totalPoints": {
       "listedOut": 0,
-      "min": -1.103,
+      "min": -1.102,
       "max": 0,
       "scenarios": 2
      },
@@ -338,7 +338,7 @@
        "note": "Hamstring",
        "sourceUrl": "https://www.espn.com/nba/player/_/id/4871145/josh-giddey",
        "baselineMinutes": 18.2,
-       "impactPointsIfOut": -0.287,
+       "impactPointsIfOut": -0.284,
        "contradictedByAppearance": false
       }
      ],
@@ -352,31 +352,31 @@
    "injuryAdjustedProjection": {
     "status": "applied",
     "experimental": true,
-    "homeMargin": 8.1,
-    "homeSpread": -8.1,
-    "total": 225.9,
+    "homeMargin": 8.09,
+    "homeSpread": -8.09,
+    "total": 225.8,
     "marginChange": 0,
     "totalChange": 0,
     "homeMarginRange": [
-     8.1,
-     8.39
+     8.09,
+     8.37
     ],
     "totalRange": [
-     224.8,
-     225.9
+     224.7,
+     225.8
     ],
-    "baselineHomeMargin": 8.1,
-    "baselineHomeSpread": -8.1,
-    "baselineTotal": 225.9,
-    "asOf": "2026-12-09T03:10:38Z",
+    "baselineHomeMargin": 8.09,
+    "baselineHomeSpread": -8.09,
+    "baselineTotal": 225.8,
+    "asOf": "2026-12-09T16:55:45Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "Listed-out replacement scenario applied; unresolved players retain reference minutes in the point estimate. Ranges include their play/out scenarios. Not a validated betting probability."
    },
    "modelVersion": "nba-minute-ridge-v1",
-   "modelSourceHash": "185ec2c1eaf6d5e829bd5503486362885f6f5f950c58c2d395fd9ff5f600f68d",
-   "modelTrainedThrough": "2026-12-08T09:00:00+00:00",
-   "feedSourceHash": "c9c93f11bc451511fb48e124bf02922104a366be3e87fd31de7d9e9795dbda78"
+   "modelSourceHash": "c632e67941e3d6760778ba7fd61aa2f688264fbe98986edc65b16fe86c58d011",
+   "modelTrainedThrough": "2026-12-09T10:30:00+00:00",
+   "feedSourceHash": "f566b24e0b00d6b4caba799ace4f011f0a1a60e0c209ce3035e7995645b8c3d1"
   },
   {
    "id": "nba:401937109",
@@ -385,22 +385,22 @@
    "home": "WSH",
    "away": "IND",
    "startsAt": "2026-12-11T00:00:00Z",
-   "asOf": "2026-12-09T03:10:38Z",
+   "asOf": "2026-12-09T16:55:45Z",
    "baselineHomeMargin": -2.19,
-   "baselineTotal": 229.3,
-   "marketTotal": null,
+   "baselineTotal": 229.2,
+   "marketTotal": 233.5,
    "totalChange": {
-    "min": -0.032,
-    "max": 0.215,
-    "listedOut": -0.032
+    "min": -0.031,
+    "max": 0.217,
+    "listedOut": -0.031
    },
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-09T02:55:06Z",
-   "marketHomeMargin": null,
-   "marketObservedAt": "2026-12-09T02:55:05Z",
+   "baselineForecastAt": "2026-12-09T16:43:38Z",
+   "marketHomeMargin": -5.5,
+   "marketObservedAt": "2026-12-09T16:43:30Z",
    "book": "ESPN multi-book median",
    "homeMarginChange": {
-    "min": -0.288,
+    "min": -0.287,
     "max": -0.212,
     "listedOut": -0.212
    },
@@ -415,15 +415,15 @@
      "uncertainMinutes": 9.2,
      "points": {
       "listedOut": 0,
-      "allUncertainOut": -0.076,
-      "min": -0.076,
+      "allUncertainOut": -0.075,
+      "min": -0.075,
       "max": 0,
       "scenarios": 2
      },
      "totalPoints": {
       "listedOut": 0,
       "min": 0,
-      "max": 0.247,
+      "max": 0.248,
       "scenarios": 2
      },
      "players": [
@@ -494,7 +494,7 @@
        "note": "Illness",
        "sourceUrl": "https://www.espn.com/nba/player/_/id/4278129/deandre-ayton",
        "baselineMinutes": 9.2,
-       "impactPointsIfOut": -0.076,
+       "impactPointsIfOut": -0.075,
        "contradictedByAppearance": false
       }
      ],
@@ -517,9 +517,9 @@
       "scenarios": 1
      },
      "totalPoints": {
-      "listedOut": -0.032,
-      "min": -0.032,
-      "max": -0.032,
+      "listedOut": -0.031,
+      "min": -0.031,
+      "max": -0.031,
       "scenarios": 1
      },
      "players": [
@@ -578,29 +578,29 @@
     "experimental": true,
     "homeMargin": -2.4,
     "homeSpread": 2.4,
-    "total": 229.27,
+    "total": 229.17,
     "marginChange": -0.212,
-    "totalChange": -0.032,
+    "totalChange": -0.031,
     "homeMarginRange": [
      -2.48,
      -2.4
     ],
     "totalRange": [
-     229.27,
-     229.52
+     229.17,
+     229.42
     ],
     "baselineHomeMargin": -2.19,
     "baselineHomeSpread": 2.19,
-    "baselineTotal": 229.3,
-    "asOf": "2026-12-09T03:10:38Z",
+    "baselineTotal": 229.2,
+    "asOf": "2026-12-09T16:55:45Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "Listed-out replacement scenario applied; unresolved players retain reference minutes in the point estimate. Ranges include their play/out scenarios. Not a validated betting probability."
    },
    "modelVersion": "nba-minute-ridge-v1",
-   "modelSourceHash": "185ec2c1eaf6d5e829bd5503486362885f6f5f950c58c2d395fd9ff5f600f68d",
-   "modelTrainedThrough": "2026-12-08T09:00:00+00:00",
-   "feedSourceHash": "c9c93f11bc451511fb48e124bf02922104a366be3e87fd31de7d9e9795dbda78"
+   "modelSourceHash": "c632e67941e3d6760778ba7fd61aa2f688264fbe98986edc65b16fe86c58d011",
+   "modelTrainedThrough": "2026-12-09T10:30:00+00:00",
+   "feedSourceHash": "f566b24e0b00d6b4caba799ace4f011f0a1a60e0c209ce3035e7995645b8c3d1"
   },
   {
    "id": "nba:401938680",
@@ -609,23 +609,23 @@
    "home": "PHI",
    "away": "DET",
    "startsAt": "2026-12-11T00:00:00Z",
-   "asOf": "2026-12-09T03:10:38Z",
-   "baselineHomeMargin": -0.94,
+   "asOf": "2026-12-09T16:55:45Z",
+   "baselineHomeMargin": -0.95,
    "baselineTotal": 217.6,
    "marketTotal": null,
    "totalChange": {
     "min": 0,
-    "max": 0.28,
+    "max": 0.286,
     "listedOut": 0
    },
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-09T02:55:06Z",
+   "baselineForecastAt": "2026-12-09T16:43:38Z",
    "marketHomeMargin": null,
-   "marketObservedAt": "2026-12-09T02:55:05Z",
+   "marketObservedAt": "2026-12-09T16:43:30Z",
    "book": "ESPN multi-book median",
    "homeMarginChange": {
     "min": 0,
-    "max": 0.29,
+    "max": 0.284,
     "listedOut": 0
    },
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries?limit=1000",
@@ -707,15 +707,15 @@
      "uncertainMinutes": 33.0,
      "points": {
       "listedOut": 0,
-      "allUncertainOut": -0.29,
-      "min": -0.29,
+      "allUncertainOut": -0.284,
+      "min": -0.284,
       "max": 0,
       "scenarios": 4
      },
      "totalPoints": {
       "listedOut": 0,
       "min": 0,
-      "max": 0.28,
+      "max": 0.286,
       "scenarios": 4
      },
      "players": [
@@ -772,7 +772,7 @@
        "note": "Left / Groin",
        "sourceUrl": "https://www.espn.com/nba/player/_/id/2596112/javonte-green",
        "baselineMinutes": 15.4,
-       "impactPointsIfOut": -0.241,
+       "impactPointsIfOut": -0.24,
        "contradictedByAppearance": false
       },
       {
@@ -786,7 +786,7 @@
        "note": "Right / Ankle",
        "sourceUrl": "https://www.espn.com/nba/player/_/id/4278562/paul-reed",
        "baselineMinutes": 17.6,
-       "impactPointsIfOut": -0.015,
+       "impactPointsIfOut": -0.01,
        "contradictedByAppearance": false
       }
      ],
@@ -800,31 +800,31 @@
    "injuryAdjustedProjection": {
     "status": "applied",
     "experimental": true,
-    "homeMargin": -0.94,
-    "homeSpread": 0.94,
+    "homeMargin": -0.95,
+    "homeSpread": 0.95,
     "total": 217.6,
     "marginChange": 0,
     "totalChange": 0,
     "homeMarginRange": [
-     -0.94,
-     -0.65
+     -0.95,
+     -0.67
     ],
     "totalRange": [
      217.6,
-     217.88
+     217.89
     ],
-    "baselineHomeMargin": -0.94,
-    "baselineHomeSpread": 0.94,
+    "baselineHomeMargin": -0.95,
+    "baselineHomeSpread": 0.95,
     "baselineTotal": 217.6,
-    "asOf": "2026-12-09T03:10:38Z",
+    "asOf": "2026-12-09T16:55:45Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "Listed-out replacement scenario applied; unresolved players retain reference minutes in the point estimate. Ranges include their play/out scenarios. Not a validated betting probability."
    },
    "modelVersion": "nba-minute-ridge-v1",
-   "modelSourceHash": "185ec2c1eaf6d5e829bd5503486362885f6f5f950c58c2d395fd9ff5f600f68d",
-   "modelTrainedThrough": "2026-12-08T09:00:00+00:00",
-   "feedSourceHash": "c9c93f11bc451511fb48e124bf02922104a366be3e87fd31de7d9e9795dbda78"
+   "modelSourceHash": "c632e67941e3d6760778ba7fd61aa2f688264fbe98986edc65b16fe86c58d011",
+   "modelTrainedThrough": "2026-12-09T10:30:00+00:00",
+   "feedSourceHash": "f566b24e0b00d6b4caba799ace4f011f0a1a60e0c209ce3035e7995645b8c3d1"
   },
   {
    "id": "nba:401937110",
@@ -833,19 +833,19 @@
    "home": "BKN",
    "away": "NO",
    "startsAt": "2026-12-11T00:30:00Z",
-   "asOf": "2026-12-09T03:10:38Z",
-   "baselineHomeMargin": 1.48,
-   "baselineTotal": 227.6,
-   "marketTotal": null,
+   "asOf": "2026-12-09T16:55:45Z",
+   "baselineHomeMargin": 1.47,
+   "baselineTotal": 227.5,
+   "marketTotal": 231.5,
    "totalChange": {
     "min": -0.018,
-    "max": 0.007,
+    "max": 0.006,
     "listedOut": 0
    },
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-09T02:55:06Z",
-   "marketHomeMargin": null,
-   "marketObservedAt": "2026-12-09T02:55:05Z",
+   "baselineForecastAt": "2026-12-09T16:43:38Z",
+   "marketHomeMargin": 1.5,
+   "marketObservedAt": "2026-12-09T16:43:30Z",
    "book": "ESPN multi-book median",
    "homeMarginChange": {
     "min": -0.023,
@@ -925,7 +925,7 @@
      "totalPoints": {
       "listedOut": 0,
       "min": -0.018,
-      "max": 0.007,
+      "max": 0.006,
       "scenarios": 4
      },
      "players": [
@@ -982,31 +982,31 @@
    "injuryAdjustedProjection": {
     "status": "applied",
     "experimental": true,
-    "homeMargin": 1.48,
-    "homeSpread": -1.48,
-    "total": 227.6,
+    "homeMargin": 1.47,
+    "homeSpread": -1.47,
+    "total": 227.5,
     "marginChange": 0,
     "totalChange": 0,
     "homeMarginRange": [
-     1.46,
-     1.49
+     1.45,
+     1.48
     ],
     "totalRange": [
-     227.58,
-     227.61
+     227.48,
+     227.51
     ],
-    "baselineHomeMargin": 1.48,
-    "baselineHomeSpread": -1.48,
-    "baselineTotal": 227.6,
-    "asOf": "2026-12-09T03:10:38Z",
+    "baselineHomeMargin": 1.47,
+    "baselineHomeSpread": -1.47,
+    "baselineTotal": 227.5,
+    "asOf": "2026-12-09T16:55:45Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "Listed-out replacement scenario applied; unresolved players retain reference minutes in the point estimate. Ranges include their play/out scenarios. Not a validated betting probability."
    },
    "modelVersion": "nba-minute-ridge-v1",
-   "modelSourceHash": "185ec2c1eaf6d5e829bd5503486362885f6f5f950c58c2d395fd9ff5f600f68d",
-   "modelTrainedThrough": "2026-12-08T09:00:00+00:00",
-   "feedSourceHash": "c9c93f11bc451511fb48e124bf02922104a366be3e87fd31de7d9e9795dbda78"
+   "modelSourceHash": "c632e67941e3d6760778ba7fd61aa2f688264fbe98986edc65b16fe86c58d011",
+   "modelTrainedThrough": "2026-12-09T10:30:00+00:00",
+   "feedSourceHash": "f566b24e0b00d6b4caba799ace4f011f0a1a60e0c209ce3035e7995645b8c3d1"
   },
   {
    "id": "nba:401937111",
@@ -1015,23 +1015,23 @@
    "home": "MIA",
    "away": "CLE",
    "startsAt": "2026-12-11T00:30:00Z",
-   "asOf": "2026-12-09T03:10:38Z",
+   "asOf": "2026-12-09T16:55:45Z",
    "baselineHomeMargin": 2.76,
-   "baselineTotal": 234.5,
+   "baselineTotal": 234.4,
    "marketTotal": null,
    "totalChange": {
-    "min": -0.043,
-    "max": 0.366,
+    "min": -0.041,
+    "max": 0.37,
     "listedOut": 0
    },
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-09T02:55:06Z",
+   "baselineForecastAt": "2026-12-09T16:43:38Z",
    "marketHomeMargin": null,
-   "marketObservedAt": "2026-12-09T02:55:05Z",
+   "marketObservedAt": "2026-12-09T16:43:30Z",
    "book": "ESPN multi-book median",
    "homeMarginChange": {
-    "min": -0.414,
-    "max": 0.517,
+    "min": -0.41,
+    "max": 0.521,
     "listedOut": 0
    },
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries?limit=1000",
@@ -1045,15 +1045,15 @@
      "uncertainMinutes": 51.5,
      "points": {
       "listedOut": 0,
-      "allUncertainOut": 0.105,
-      "min": -0.414,
-      "max": 0.511,
+      "allUncertainOut": 0.111,
+      "min": -0.41,
+      "max": 0.513,
       "scenarios": 4
      },
      "totalPoints": {
       "listedOut": 0,
-      "min": -0.019,
-      "max": 0.366,
+      "min": -0.018,
+      "max": 0.37,
       "scenarios": 4
      },
      "players": [
@@ -1068,7 +1068,7 @@
        "note": "Left / Toe / Soreness",
        "sourceUrl": "https://www.espn.com/nba/player/_/id/3032977/giannis-antetokounmpo",
        "baselineMinutes": 26.1,
-       "impactPointsIfOut": -0.414,
+       "impactPointsIfOut": -0.41,
        "contradictedByAppearance": false
       },
       {
@@ -1082,7 +1082,7 @@
        "note": "Left / Ankle",
        "sourceUrl": "https://www.espn.com/nba/player/_/id/6475/klay-thompson",
        "baselineMinutes": 25.4,
-       "impactPointsIfOut": 0.511,
+       "impactPointsIfOut": 0.513,
        "contradictedByAppearance": false
       }
      ],
@@ -1099,14 +1099,14 @@
      "uncertainMinutes": 16.4,
      "points": {
       "listedOut": 0,
-      "allUncertainOut": -0.006,
-      "min": -0.006,
+      "allUncertainOut": -0.008,
+      "min": -0.008,
       "max": 0,
       "scenarios": 2
      },
      "totalPoints": {
       "listedOut": 0,
-      "min": -0.024,
+      "min": -0.023,
       "max": 0,
       "scenarios": 2
      },
@@ -1164,7 +1164,7 @@
        "note": "Illness",
        "sourceUrl": "https://www.espn.com/nba/player/_/id/5041951/meleek-thomas",
        "baselineMinutes": 16.4,
-       "impactPointsIfOut": -0.006,
+       "impactPointsIfOut": -0.008,
        "contradictedByAppearance": false
       }
      ],
@@ -1180,7 +1180,7 @@
     "experimental": true,
     "homeMargin": 2.76,
     "homeSpread": -2.76,
-    "total": 234.5,
+    "total": 234.4,
     "marginChange": 0,
     "totalChange": 0,
     "homeMarginRange": [
@@ -1188,21 +1188,21 @@
      3.28
     ],
     "totalRange": [
-     234.46,
-     234.87
+     234.36,
+     234.77
     ],
     "baselineHomeMargin": 2.76,
     "baselineHomeSpread": -2.76,
-    "baselineTotal": 234.5,
-    "asOf": "2026-12-09T03:10:38Z",
+    "baselineTotal": 234.4,
+    "asOf": "2026-12-09T16:55:45Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "Listed-out replacement scenario applied; unresolved players retain reference minutes in the point estimate. Ranges include their play/out scenarios. Not a validated betting probability."
    },
    "modelVersion": "nba-minute-ridge-v1",
-   "modelSourceHash": "185ec2c1eaf6d5e829bd5503486362885f6f5f950c58c2d395fd9ff5f600f68d",
-   "modelTrainedThrough": "2026-12-08T09:00:00+00:00",
-   "feedSourceHash": "c9c93f11bc451511fb48e124bf02922104a366be3e87fd31de7d9e9795dbda78"
+   "modelSourceHash": "c632e67941e3d6760778ba7fd61aa2f688264fbe98986edc65b16fe86c58d011",
+   "modelTrainedThrough": "2026-12-09T10:30:00+00:00",
+   "feedSourceHash": "f566b24e0b00d6b4caba799ace4f011f0a1a60e0c209ce3035e7995645b8c3d1"
   },
   {
    "id": "nba:401937112",
@@ -1211,15 +1211,15 @@
    "home": "MIL",
    "away": "TOR",
    "startsAt": "2026-12-11T01:00:00Z",
-   "asOf": "2026-12-09T03:10:38Z",
+   "asOf": "2026-12-09T16:55:45Z",
    "baselineHomeMargin": -5.18,
-   "baselineTotal": 224.1,
+   "baselineTotal": 224.0,
    "marketTotal": null,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-09T02:55:06Z",
+   "baselineForecastAt": "2026-12-09T16:43:38Z",
    "marketHomeMargin": null,
-   "marketObservedAt": "2026-12-09T02:55:05Z",
+   "marketObservedAt": "2026-12-09T16:43:30Z",
    "book": "ESPN multi-book median",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries?limit=1000",
@@ -1261,16 +1261,16 @@
      "outMinutes": 5.2,
      "uncertainMinutes": 0,
      "points": {
-      "listedOut": -0.078,
-      "allUncertainOut": -0.078,
-      "min": -0.078,
-      "max": -0.078,
+      "listedOut": -0.077,
+      "allUncertainOut": -0.077,
+      "min": -0.077,
+      "max": -0.077,
       "scenarios": 1
      },
      "totalPoints": {
-      "listedOut": 0.026,
-      "min": 0.026,
-      "max": 0.026,
+      "listedOut": 0.027,
+      "min": 0.027,
+      "max": 0.027,
       "scenarios": 1
      },
      "players": [
@@ -1313,7 +1313,7 @@
        "note": "Left / Ankle / Sprain",
        "sourceUrl": "https://www.espn.com/nba/player/_/id/4431684/trayce-jackson-davis",
        "baselineMinutes": 5.2,
-       "impactPointsIfOut": -0.078,
+       "impactPointsIfOut": -0.077,
        "contradictedByAppearance": false
       }
      ],
@@ -1336,16 +1336,16 @@
     "totalRange": null,
     "baselineHomeMargin": -5.18,
     "baselineHomeSpread": 5.18,
-    "baselineTotal": 224.1,
-    "asOf": "2026-12-09T03:10:38Z",
+    "baselineTotal": 224.0,
+    "asOf": "2026-12-09T16:55:45Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "Both teams need complete current status and replacement evidence."
    },
    "modelVersion": "nba-minute-ridge-v1",
-   "modelSourceHash": "185ec2c1eaf6d5e829bd5503486362885f6f5f950c58c2d395fd9ff5f600f68d",
-   "modelTrainedThrough": "2026-12-08T09:00:00+00:00",
-   "feedSourceHash": "c9c93f11bc451511fb48e124bf02922104a366be3e87fd31de7d9e9795dbda78"
+   "modelSourceHash": "c632e67941e3d6760778ba7fd61aa2f688264fbe98986edc65b16fe86c58d011",
+   "modelTrainedThrough": "2026-12-09T10:30:00+00:00",
+   "feedSourceHash": "f566b24e0b00d6b4caba799ace4f011f0a1a60e0c209ce3035e7995645b8c3d1"
   },
   {
    "id": "nba:401938765",
@@ -1354,24 +1354,24 @@
    "home": "DAL",
    "away": "POR",
    "startsAt": "2026-12-11T01:00:00Z",
-   "asOf": "2026-12-09T03:10:38Z",
-   "baselineHomeMargin": -2.25,
+   "asOf": "2026-12-09T16:55:45Z",
+   "baselineHomeMargin": -2.22,
    "baselineTotal": 223.5,
    "marketTotal": null,
    "totalChange": {
-    "min": -0.056,
-    "max": 0.14,
-    "listedOut": 0.135
+    "min": -0.037,
+    "max": 0.146,
+    "listedOut": 0.14
    },
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-09T02:55:06Z",
+   "baselineForecastAt": "2026-12-09T16:43:38Z",
    "marketHomeMargin": null,
-   "marketObservedAt": "2026-12-09T02:55:05Z",
+   "marketObservedAt": "2026-12-09T16:43:30Z",
    "book": "ESPN multi-book median",
    "homeMarginChange": {
-    "min": -0.041,
-    "max": 0.387,
-    "listedOut": -0.041
+    "min": -0.038,
+    "max": 0.394,
+    "listedOut": -0.038
    },
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries?limit=1000",
    "contexts": {
@@ -1383,16 +1383,16 @@
      "outMinutes": 8.8,
      "uncertainMinutes": 0.2,
      "points": {
-      "listedOut": -0.041,
-      "allUncertainOut": -0.041,
-      "min": -0.041,
-      "max": -0.041,
+      "listedOut": -0.038,
+      "allUncertainOut": -0.037,
+      "min": -0.038,
+      "max": -0.037,
       "scenarios": 2
      },
      "totalPoints": {
-      "listedOut": 0.135,
-      "min": 0.135,
-      "max": 0.14,
+      "listedOut": 0.14,
+      "min": 0.14,
+      "max": 0.146,
       "scenarios": 2
      },
      "players": [
@@ -1407,7 +1407,7 @@
        "note": "Left / Ankle / Sprain",
        "sourceUrl": "https://www.espn.com/nba/player/_/id/3138160/caleb-martin",
        "baselineMinutes": 8.8,
-       "impactPointsIfOut": -0.041,
+       "impactPointsIfOut": -0.038,
        "contradictedByAppearance": false
       },
       {
@@ -1480,14 +1480,14 @@
      "uncertainMinutes": 24.9,
      "points": {
       "listedOut": 0,
-      "allUncertainOut": -0.428,
-      "min": -0.428,
+      "allUncertainOut": -0.431,
+      "min": -0.431,
       "max": 0,
       "scenarios": 2
      },
      "totalPoints": {
       "listedOut": 0,
-      "min": -0.191,
+      "min": -0.177,
       "max": 0,
       "scenarios": 2
      },
@@ -1559,7 +1559,7 @@
        "note": "Left / Shoulder / Soreness",
        "sourceUrl": "https://www.espn.com/nba/player/_/id/3995/jrue-holiday",
        "baselineMinutes": 24.9,
-       "impactPointsIfOut": -0.428,
+       "impactPointsIfOut": -0.431,
        "contradictedByAppearance": false
       }
      ],
@@ -1573,31 +1573,31 @@
    "injuryAdjustedProjection": {
     "status": "applied",
     "experimental": true,
-    "homeMargin": -2.29,
-    "homeSpread": 2.29,
-    "total": 223.63,
-    "marginChange": -0.041,
-    "totalChange": 0.135,
+    "homeMargin": -2.26,
+    "homeSpread": 2.26,
+    "total": 223.64,
+    "marginChange": -0.038,
+    "totalChange": 0.14,
     "homeMarginRange": [
-     -2.29,
-     -1.86
+     -2.26,
+     -1.83
     ],
     "totalRange": [
-     223.44,
-     223.64
+     223.46,
+     223.65
     ],
-    "baselineHomeMargin": -2.25,
-    "baselineHomeSpread": 2.25,
+    "baselineHomeMargin": -2.22,
+    "baselineHomeSpread": 2.22,
     "baselineTotal": 223.5,
-    "asOf": "2026-12-09T03:10:38Z",
+    "asOf": "2026-12-09T16:55:45Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "Listed-out replacement scenario applied; unresolved players retain reference minutes in the point estimate. Ranges include their play/out scenarios. Not a validated betting probability."
    },
    "modelVersion": "nba-minute-ridge-v1",
-   "modelSourceHash": "185ec2c1eaf6d5e829bd5503486362885f6f5f950c58c2d395fd9ff5f600f68d",
-   "modelTrainedThrough": "2026-12-08T09:00:00+00:00",
-   "feedSourceHash": "c9c93f11bc451511fb48e124bf02922104a366be3e87fd31de7d9e9795dbda78"
+   "modelSourceHash": "c632e67941e3d6760778ba7fd61aa2f688264fbe98986edc65b16fe86c58d011",
+   "modelTrainedThrough": "2026-12-09T10:30:00+00:00",
+   "feedSourceHash": "f566b24e0b00d6b4caba799ace4f011f0a1a60e0c209ce3035e7995645b8c3d1"
   },
   {
    "id": "nba:401937113",
@@ -1606,19 +1606,19 @@
    "home": "PHX",
    "away": "OKC",
    "startsAt": "2026-12-11T02:00:00Z",
-   "asOf": "2026-12-09T03:10:38Z",
+   "asOf": "2026-12-09T16:55:45Z",
    "baselineHomeMargin": -1.53,
-   "baselineTotal": 220.7,
-   "marketTotal": null,
+   "baselineTotal": 220.6,
+   "marketTotal": 220.5,
    "totalChange": {
     "min": 0,
     "max": 0,
     "listedOut": 0
    },
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-09T02:55:06Z",
-   "marketHomeMargin": null,
-   "marketObservedAt": "2026-12-09T02:55:05Z",
+   "baselineForecastAt": "2026-12-09T16:43:38Z",
+   "marketHomeMargin": -2.5,
+   "marketObservedAt": "2026-12-09T16:43:30Z",
    "book": "ESPN multi-book median",
    "homeMarginChange": {
     "min": 0,
@@ -1785,7 +1785,7 @@
     "experimental": true,
     "homeMargin": -1.53,
     "homeSpread": 1.53,
-    "total": 220.7,
+    "total": 220.6,
     "marginChange": 0,
     "totalChange": 0,
     "homeMarginRange": [
@@ -1793,21 +1793,21 @@
      -1.53
     ],
     "totalRange": [
-     220.7,
-     220.7
+     220.6,
+     220.6
     ],
     "baselineHomeMargin": -1.53,
     "baselineHomeSpread": 1.53,
-    "baselineTotal": 220.7,
-    "asOf": "2026-12-09T03:10:38Z",
+    "baselineTotal": 220.6,
+    "asOf": "2026-12-09T16:55:45Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "Listed-out replacement scenario applied; unresolved players retain reference minutes in the point estimate. Ranges include their play/out scenarios. Not a validated betting probability."
    },
    "modelVersion": "nba-minute-ridge-v1",
-   "modelSourceHash": "185ec2c1eaf6d5e829bd5503486362885f6f5f950c58c2d395fd9ff5f600f68d",
-   "modelTrainedThrough": "2026-12-08T09:00:00+00:00",
-   "feedSourceHash": "c9c93f11bc451511fb48e124bf02922104a366be3e87fd31de7d9e9795dbda78"
+   "modelSourceHash": "c632e67941e3d6760778ba7fd61aa2f688264fbe98986edc65b16fe86c58d011",
+   "modelTrainedThrough": "2026-12-09T10:30:00+00:00",
+   "feedSourceHash": "f566b24e0b00d6b4caba799ace4f011f0a1a60e0c209ce3035e7995645b8c3d1"
   },
   {
    "id": "nba:401937114",
@@ -1816,19 +1816,19 @@
    "home": "GS",
    "away": "DEN",
    "startsAt": "2026-12-11T03:00:00Z",
-   "asOf": "2026-12-09T03:10:38Z",
-   "baselineHomeMargin": -0.29,
+   "asOf": "2026-12-09T16:55:45Z",
+   "baselineHomeMargin": -0.3,
    "baselineTotal": 225.7,
    "marketTotal": null,
    "totalChange": {
-    "min": -0.744,
-    "max": -0.026,
-    "listedOut": -0.026
+    "min": -0.746,
+    "max": -0.027,
+    "listedOut": -0.027
    },
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-09T02:55:06Z",
+   "baselineForecastAt": "2026-12-09T16:43:38Z",
    "marketHomeMargin": null,
-   "marketObservedAt": "2026-12-09T02:55:05Z",
+   "marketObservedAt": "2026-12-09T16:43:30Z",
    "book": "ESPN multi-book median",
    "homeMarginChange": {
     "min": 0.046,
@@ -1853,7 +1853,7 @@
      },
      "totalPoints": {
       "listedOut": 0,
-      "min": -0.03,
+      "min": -0.032,
       "max": 0,
       "scenarios": 2
      },
@@ -1934,9 +1934,9 @@
       "scenarios": 2
      },
      "totalPoints": {
-      "listedOut": -0.026,
+      "listedOut": -0.027,
       "min": -0.714,
-      "max": -0.026,
+      "max": -0.027,
       "scenarios": 2
      },
      "players": [
@@ -1979,31 +1979,31 @@
    "injuryAdjustedProjection": {
     "status": "applied",
     "experimental": true,
-    "homeMargin": -0.24,
-    "homeSpread": 0.24,
+    "homeMargin": -0.25,
+    "homeSpread": 0.25,
     "total": 225.67,
     "marginChange": 0.046,
-    "totalChange": -0.026,
+    "totalChange": -0.027,
     "homeMarginRange": [
-     -0.24,
-     0.01
+     -0.25,
+     -0.0
     ],
     "totalRange": [
-     224.96,
+     224.95,
      225.67
     ],
-    "baselineHomeMargin": -0.29,
-    "baselineHomeSpread": 0.29,
+    "baselineHomeMargin": -0.3,
+    "baselineHomeSpread": 0.3,
     "baselineTotal": 225.7,
-    "asOf": "2026-12-09T03:10:38Z",
+    "asOf": "2026-12-09T16:55:45Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "Listed-out replacement scenario applied; unresolved players retain reference minutes in the point estimate. Ranges include their play/out scenarios. Not a validated betting probability."
    },
    "modelVersion": "nba-minute-ridge-v1",
-   "modelSourceHash": "185ec2c1eaf6d5e829bd5503486362885f6f5f950c58c2d395fd9ff5f600f68d",
-   "modelTrainedThrough": "2026-12-08T09:00:00+00:00",
-   "feedSourceHash": "c9c93f11bc451511fb48e124bf02922104a366be3e87fd31de7d9e9795dbda78"
+   "modelSourceHash": "c632e67941e3d6760778ba7fd61aa2f688264fbe98986edc65b16fe86c58d011",
+   "modelTrainedThrough": "2026-12-09T10:30:00+00:00",
+   "feedSourceHash": "f566b24e0b00d6b4caba799ace4f011f0a1a60e0c209ce3035e7995645b8c3d1"
   },
   {
    "id": "nba:401937115",
@@ -2012,22 +2012,22 @@
    "home": "LAL",
    "away": "UTAH",
    "startsAt": "2026-12-11T03:00:00Z",
-   "asOf": "2026-12-09T03:10:38Z",
-   "baselineHomeMargin": 10.21,
-   "baselineTotal": 226.5,
+   "asOf": "2026-12-09T16:55:45Z",
+   "baselineHomeMargin": 10.2,
+   "baselineTotal": 226.4,
    "marketTotal": null,
    "totalChange": {
-    "min": -1.771,
-    "max": 0.469,
-    "listedOut": 0.469
+    "min": -1.775,
+    "max": 0.467,
+    "listedOut": 0.467
    },
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-09T02:55:06Z",
+   "baselineForecastAt": "2026-12-09T16:43:38Z",
    "marketHomeMargin": null,
-   "marketObservedAt": "2026-12-09T02:55:05Z",
+   "marketObservedAt": "2026-12-09T16:43:30Z",
    "book": "ESPN multi-book median",
    "homeMarginChange": {
-    "min": -0.473,
+    "min": -0.474,
     "max": 0.308,
     "listedOut": 0.251
    },
@@ -2043,13 +2043,13 @@
      "points": {
       "listedOut": 0,
       "allUncertainOut": -0.692,
-      "min": -0.724,
+      "min": -0.725,
       "max": 0.057,
       "scenarios": 4
      },
      "totalPoints": {
       "listedOut": 0,
-      "min": -2.24,
+      "min": -2.242,
       "max": 0,
       "scenarios": 4
      },
@@ -2065,7 +2065,7 @@
        "note": "Heel",
        "sourceUrl": "https://www.espn.com/nba/player/_/id/4066457/austin-reaves",
        "baselineMinutes": 37.9,
-       "impactPointsIfOut": -0.724,
+       "impactPointsIfOut": -0.725,
        "contradictedByAppearance": false
       },
       {
@@ -2102,9 +2102,9 @@
       "scenarios": 1
      },
      "totalPoints": {
-      "listedOut": 0.469,
-      "min": 0.469,
-      "max": 0.469,
+      "listedOut": 0.467,
+      "min": 0.467,
+      "max": 0.467,
       "scenarios": 1
      },
      "players": [
@@ -2133,7 +2133,7 @@
        "note": "Right / Ankle / Sprain",
        "sourceUrl": "https://www.espn.com/nba/player/_/id/4432811/josh-green",
        "baselineMinutes": 11.2,
-       "impactPointsIfOut": -0.26,
+       "impactPointsIfOut": -0.261,
        "contradictedByAppearance": false
       },
       {
@@ -2175,31 +2175,31 @@
    "injuryAdjustedProjection": {
     "status": "applied",
     "experimental": true,
-    "homeMargin": 10.46,
-    "homeSpread": -10.46,
-    "total": 226.97,
+    "homeMargin": 10.45,
+    "homeSpread": -10.45,
+    "total": 226.87,
     "marginChange": 0.251,
-    "totalChange": 0.469,
+    "totalChange": 0.467,
     "homeMarginRange": [
-     9.74,
-     10.52
+     9.73,
+     10.51
     ],
     "totalRange": [
-     224.73,
-     226.97
+     224.62,
+     226.87
     ],
-    "baselineHomeMargin": 10.21,
-    "baselineHomeSpread": -10.21,
-    "baselineTotal": 226.5,
-    "asOf": "2026-12-09T03:10:38Z",
+    "baselineHomeMargin": 10.2,
+    "baselineHomeSpread": -10.2,
+    "baselineTotal": 226.4,
+    "asOf": "2026-12-09T16:55:45Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "Listed-out replacement scenario applied; unresolved players retain reference minutes in the point estimate. Ranges include their play/out scenarios. Not a validated betting probability."
    },
    "modelVersion": "nba-minute-ridge-v1",
-   "modelSourceHash": "185ec2c1eaf6d5e829bd5503486362885f6f5f950c58c2d395fd9ff5f600f68d",
-   "modelTrainedThrough": "2026-12-08T09:00:00+00:00",
-   "feedSourceHash": "c9c93f11bc451511fb48e124bf02922104a366be3e87fd31de7d9e9795dbda78"
+   "modelSourceHash": "c632e67941e3d6760778ba7fd61aa2f688264fbe98986edc65b16fe86c58d011",
+   "modelTrainedThrough": "2026-12-09T10:30:00+00:00",
+   "feedSourceHash": "f566b24e0b00d6b4caba799ace4f011f0a1a60e0c209ce3035e7995645b8c3d1"
   },
   {
    "id": "nba:401937116",
@@ -2208,23 +2208,23 @@
    "home": "SAC",
    "away": "MIN",
    "startsAt": "2026-12-11T03:00:00Z",
-   "asOf": "2026-12-09T03:10:38Z",
-   "baselineHomeMargin": -12.61,
+   "asOf": "2026-12-09T16:55:45Z",
+   "baselineHomeMargin": -12.59,
    "baselineTotal": 222.0,
    "marketTotal": null,
    "totalChange": {
-    "min": -0.126,
+    "min": -0.134,
     "max": 0,
     "listedOut": 0
    },
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-09T02:55:06Z",
+   "baselineForecastAt": "2026-12-09T16:43:38Z",
    "marketHomeMargin": null,
-   "marketObservedAt": "2026-12-09T02:55:05Z",
+   "marketObservedAt": "2026-12-09T16:43:30Z",
    "book": "ESPN multi-book median",
    "homeMarginChange": {
     "min": 0,
-    "max": 0.281,
+    "max": 0.282,
     "listedOut": 0
    },
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries?limit=1000",
@@ -2292,14 +2292,14 @@
      "uncertainMinutes": 25.0,
      "points": {
       "listedOut": 0,
-      "allUncertainOut": -0.281,
-      "min": -0.281,
+      "allUncertainOut": -0.282,
+      "min": -0.282,
       "max": 0,
       "scenarios": 2
      },
      "totalPoints": {
       "listedOut": 0,
-      "min": -0.126,
+      "min": -0.134,
       "max": 0,
       "scenarios": 2
      },
@@ -2371,7 +2371,7 @@
        "note": "Illness",
        "sourceUrl": "https://www.espn.com/nba/player/_/id/4431671/jaden-mcdaniels",
        "baselineMinutes": 25.0,
-       "impactPointsIfOut": -0.281,
+       "impactPointsIfOut": -0.282,
        "contradictedByAppearance": false
       }
      ],
@@ -2385,41 +2385,166 @@
    "injuryAdjustedProjection": {
     "status": "applied",
     "experimental": true,
-    "homeMargin": -12.61,
-    "homeSpread": 12.61,
+    "homeMargin": -12.59,
+    "homeSpread": 12.59,
     "total": 222.0,
     "marginChange": 0,
     "totalChange": 0,
     "homeMarginRange": [
-     -12.61,
-     -12.33
+     -12.59,
+     -12.31
     ],
     "totalRange": [
      221.87,
      222.0
     ],
-    "baselineHomeMargin": -12.61,
-    "baselineHomeSpread": 12.61,
+    "baselineHomeMargin": -12.59,
+    "baselineHomeSpread": 12.59,
     "baselineTotal": 222.0,
-    "asOf": "2026-12-09T03:10:38Z",
+    "asOf": "2026-12-09T16:55:45Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "Listed-out replacement scenario applied; unresolved players retain reference minutes in the point estimate. Ranges include their play/out scenarios. Not a validated betting probability."
    },
    "modelVersion": "nba-minute-ridge-v1",
-   "modelSourceHash": "185ec2c1eaf6d5e829bd5503486362885f6f5f950c58c2d395fd9ff5f600f68d",
-   "modelTrainedThrough": "2026-12-08T09:00:00+00:00",
-   "feedSourceHash": "c9c93f11bc451511fb48e124bf02922104a366be3e87fd31de7d9e9795dbda78"
+   "modelSourceHash": "c632e67941e3d6760778ba7fd61aa2f688264fbe98986edc65b16fe86c58d011",
+   "modelTrainedThrough": "2026-12-09T10:30:00+00:00",
+   "feedSourceHash": "f566b24e0b00d6b4caba799ace4f011f0a1a60e0c209ce3035e7995645b8c3d1"
+  },
+  {
+   "id": "nba:401937117",
+   "sport": "nba",
+   "gameId": "401937117",
+   "home": "LAC",
+   "away": "HOU",
+   "startsAt": "2026-12-11T03:30:00Z",
+   "asOf": "2026-12-09T16:55:45Z",
+   "baselineHomeMargin": -6.73,
+   "baselineTotal": 220.7,
+   "marketTotal": 220.5,
+   "totalChange": null,
+   "totalModelVersion": "nba-total-minute-ridge-v1",
+   "baselineForecastAt": "2026-12-09T16:43:38Z",
+   "marketHomeMargin": -9.5,
+   "marketObservedAt": "2026-12-09T16:43:30Z",
+   "book": "ESPN multi-book median",
+   "homeMarginChange": null,
+   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries?limit=1000",
+   "contexts": {
+    "home": {
+     "coverage": "scenario",
+     "reason": null,
+     "baselineGames": 5,
+     "baselineThrough": "2026-12-07T08:00:00+00:00",
+     "outMinutes": 2.0,
+     "uncertainMinutes": 0,
+     "points": {
+      "listedOut": -0.005,
+      "allUncertainOut": -0.005,
+      "min": -0.005,
+      "max": -0.005,
+      "scenarios": 1
+     },
+     "totalPoints": {
+      "listedOut": 0.03,
+      "min": 0.03,
+      "max": 0.03,
+      "scenarios": 1
+     },
+     "players": [
+      {
+       "athleteId": "6580",
+       "name": "Bradley Beal",
+       "position": "G",
+       "status": "Out",
+       "category": "out",
+       "publishedAt": "2026-10-15T01:03:00Z",
+       "stale": true,
+       "note": "Right / Knee / Inflammation",
+       "sourceUrl": "https://www.espn.com/nba/player/_/id/6580/bradley-beal",
+       "baselineMinutes": 0.0,
+       "impactPointsIfOut": null,
+       "contradictedByAppearance": false
+      },
+      {
+       "athleteId": "4396818",
+       "name": "Jordan Miller",
+       "position": "G",
+       "status": "Out",
+       "category": "out",
+       "publishedAt": "2026-08-26T20:04:00Z",
+       "stale": true,
+       "note": "Left / Shoulder / Surgery",
+       "sourceUrl": "https://www.espn.com/nba/player/_/id/4396818/jordan-miller",
+       "baselineMinutes": 0.0,
+       "impactPointsIfOut": null,
+       "contradictedByAppearance": false
+      },
+      {
+       "athleteId": "5108024",
+       "name": "Yanic Konan Niederhauser",
+       "position": "C",
+       "status": "Out",
+       "category": "out",
+       "publishedAt": "2026-12-04T20:51:00Z",
+       "stale": false,
+       "note": "Right / Toe / Soreness",
+       "sourceUrl": "https://www.espn.com/nba/player/_/id/5108024/yanic-konan-niederhauser",
+       "baselineMinutes": 2.0,
+       "impactPointsIfOut": -0.005,
+       "contradictedByAppearance": false
+      }
+     ],
+     "team": "LAC",
+     "name": "LA Clippers",
+     "qbFlag": false
+    },
+    "away": {
+     "team": "HOU",
+     "name": "HOU",
+     "coverage": "unknown",
+     "reason": "No report for this team/game; do not assume healthy.",
+     "players": [],
+     "points": null,
+     "outMinutes": null,
+     "uncertainMinutes": null,
+     "qbFlag": false
+    }
+   },
+   "appliedToBaselineForecast": false,
+   "appliedToForecast": false,
+   "injuryAdjustedProjection": {
+    "status": "unavailable",
+    "experimental": true,
+    "homeMargin": null,
+    "homeSpread": null,
+    "total": null,
+    "marginChange": null,
+    "totalChange": null,
+    "homeMarginRange": null,
+    "totalRange": null,
+    "baselineHomeMargin": -6.73,
+    "baselineHomeSpread": 6.73,
+    "baselineTotal": 220.7,
+    "asOf": "2026-12-09T16:55:45Z",
+    "method": "nba-minute-ridge-v1",
+    "totalMethod": "nba-total-minute-ridge-v1",
+    "reason": "Both teams need complete current status and replacement evidence."
+   },
+   "modelVersion": "nba-minute-ridge-v1",
+   "modelSourceHash": "c632e67941e3d6760778ba7fd61aa2f688264fbe98986edc65b16fe86c58d011",
+   "modelTrainedThrough": "2026-12-09T10:30:00+00:00",
+   "feedSourceHash": "f566b24e0b00d6b4caba799ace4f011f0a1a60e0c209ce3035e7995645b8c3d1"
   }
  ],
  "feeds": [
   {
-   "asOf": "2026-12-09T03:10:38Z",
+   "asOf": "2026-12-09T16:55:45Z",
    "sports": {
     "nba": {
      "coverage": "partial",
-     "sourceHash": "c9c93f11bc451511fb48e124bf02922104a366be3e87fd31de7d9e9795dbda78",
-     "sourcePublishedAt": "2026-12-09T03:09:53Z",
+     "sourceHash": "f566b24e0b00d6b4caba799ace4f011f0a1a60e0c209ce3035e7995645b8c3d1",
+     "sourcePublishedAt": "2026-12-09T16:55:30Z",
      "players": [
       {
        "teamId": "1",
@@ -2900,9 +3025,9 @@
        "athleteId": "4065733",
        "name": "Ty Jerome",
        "position": "G",
-       "category": "out",
-       "status": "Out",
-       "publishedAt": "2026-12-08T17:55:00Z",
+       "category": "uncertain",
+       "status": "Day-To-Day",
+       "publishedAt": "2026-12-09T05:33:00Z",
        "stale": false
       },
       {
@@ -3304,23 +3429,45 @@
       {
        "teamId": "24",
        "team": "SA",
-       "athleteId": "3064560",
-       "name": "Luke Kornet",
-       "position": "C",
-       "category": "out",
-       "status": "Out",
-       "publishedAt": "2026-12-08T18:19:00Z",
-       "stale": false
-      },
-      {
-       "teamId": "24",
-       "team": "SA",
        "athleteId": "6440",
        "name": "Tobias Harris",
        "position": "F",
        "category": "out",
        "status": "Out",
        "publishedAt": "2026-12-07T22:59:00Z",
+       "stale": false
+      },
+      {
+       "teamId": "24",
+       "team": "SA",
+       "athleteId": "5037871",
+       "name": "Dylan Harper",
+       "position": "G",
+       "category": "uncertain",
+       "status": "Day-To-Day",
+       "publishedAt": "2026-12-09T03:43:00Z",
+       "stale": false
+      },
+      {
+       "teamId": "24",
+       "team": "SA",
+       "athleteId": "4395723",
+       "name": "Keldon Johnson",
+       "position": "F",
+       "category": "uncertain",
+       "status": "Day-To-Day",
+       "publishedAt": "2026-12-09T05:03:00Z",
+       "stale": false
+      },
+      {
+       "teamId": "24",
+       "team": "SA",
+       "athleteId": "3064560",
+       "name": "Luke Kornet",
+       "position": "C",
+       "category": "uncertain",
+       "status": "Day-To-Day",
+       "publishedAt": "2026-12-09T05:33:00Z",
        "stale": false
       },
       {
@@ -3459,8 +3606,8 @@
     },
     "nfl": {
      "coverage": "partial",
-     "sourceHash": "0cc38abd84020de08317da4364b250a39c6be4f2b0e494f12e9c4098e606cca4",
-     "sourcePublishedAt": "2026-12-09T03:10:04Z",
+     "sourceHash": "f96d4854c556a0d639f6f59b91c608f9226cd2e95feee1129e1c9c6fedfc4511",
+     "sourcePublishedAt": "2026-12-09T16:55:30Z",
      "players": [
       {
        "teamId": "22",
@@ -3557,8 +3704,8 @@
        "name": "Michael Penix Jr.",
        "position": "QB",
        "category": "out",
-       "status": "Out",
-       "publishedAt": "2026-12-07T17:50:00Z",
+       "status": "Injured Reserve",
+       "publishedAt": "2026-12-09T16:40:00Z",
        "stale": false
       },
       {
@@ -4218,7 +4365,7 @@
        "position": "RB",
        "category": "uncertain",
        "status": "Questionable",
-       "publishedAt": "2026-12-08T12:17:00Z",
+       "publishedAt": "2026-12-09T16:49:00Z",
        "stale": false
       },
       {
@@ -4329,17 +4476,6 @@
        "category": "uncertain",
        "status": "Questionable",
        "publishedAt": "2026-12-08T12:17:00Z",
-       "stale": false
-      },
-      {
-       "teamId": "12",
-       "team": "KC",
-       "athleteId": "5082630",
-       "name": "Jalen Royals",
-       "position": "WR",
-       "category": "out",
-       "status": "Injured Reserve",
-       "publishedAt": "2026-12-03T01:23:00Z",
        "stale": false
       },
       {
@@ -4702,7 +4838,7 @@
        "position": "QB",
        "category": "out",
        "status": "Injured Reserve",
-       "publishedAt": "2026-12-07T19:20:00Z",
+       "publishedAt": "2026-12-09T16:42:00Z",
        "stale": false
       },
       {
@@ -4779,7 +4915,7 @@
        "position": "RB",
        "category": "uncertain",
        "status": "Questionable",
-       "publishedAt": "2026-12-07T19:39:00Z",
+       "publishedAt": "2026-12-09T16:34:00Z",
        "stale": false
       },
       {
@@ -5346,17 +5482,6 @@
       {
        "teamId": "27",
        "team": "TB",
-       "athleteId": "4816107",
-       "name": "Benjamin Morrison",
-       "position": "CB",
-       "category": "out",
-       "status": "Injured Reserve",
-       "publishedAt": "2026-11-29T00:07:00Z",
-       "stale": true
-      },
-      {
-       "teamId": "27",
-       "team": "TB",
        "athleteId": "4371733",
        "name": "Kenny Gainwell",
        "position": "RB",
@@ -5523,14 +5648,14 @@
     },
     "ncaab": {
      "coverage": "unavailable",
-     "sourceHash": "825b6f6caec4532d5874cf8ff31d3d8ff69c335b41d0ce3c4c91d941d489312f",
-     "sourcePublishedAt": "2026-12-09T03:09:33Z",
+     "sourceHash": "6c0f660c5d4fbe8e473c738f27b9b26c2576858f14c905bf1fa1c785fc103540",
+     "sourcePublishedAt": "2026-12-09T16:55:30Z",
      "players": []
     },
     "ncaaf": {
      "coverage": "unavailable",
-     "sourceHash": "3f098de25a5d22e4482e46d6d45707bf31d4ddf902d8eab76add53d0921de99e",
-     "sourcePublishedAt": "2026-12-09T03:09:35Z",
+     "sourceHash": "d9f481a25192173460f36282838f9306ab8f23b3e9fd867912aefa1335ffe118",
+     "sourcePublishedAt": "2026-12-09T16:55:30Z",
      "players": []
     }
    }
