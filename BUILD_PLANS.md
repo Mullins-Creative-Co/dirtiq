@@ -130,6 +130,12 @@ alone shrinks to nothing, so this is the only route to starter value.
 
 ## Shipped (most recent first)
 
+- 2026-12-09: Card page fallback and injury lookup visibility. `/card` now opens the current
+  Eastern date and gives an explicit no-card-yet state rather than silently showing the
+  previous day. Past cards say when today’s artifact is missing; injury-report and current
+  injury-news links are visible on each pick without opening a disclosure. No forecast,
+  stake or injury valuation logic changed.
+
 - 2026-11-20: `feat/injury-adjusted-projections` implements the owner's explicit request
   to apply injuries to displayed predictions. NBA listed-out replacement changes feed
   a separate spread and total variant; total coefficients use their own total-points

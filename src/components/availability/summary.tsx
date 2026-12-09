@@ -32,9 +32,9 @@ export function AvailabilitySummary({ game, now, matchup }: { game?: Availabilit
           : <p>{team.coverage === "unknown" || team.coverage === "unavailable" ? "Availability not verified." : "No issues listed; roster health is not verified."}</p>}
       </div>;
     })}<p>Report collected {new Date(game.asOf).toLocaleString("en-US", { timeZone:"America/New_York", month:"short", day:"numeric", hour:"numeric", minute:"2-digit" })} ET.</p></div> : null}
-    <details className="mt-2"><summary className="cursor-pointer underline">Sources and injury checks</summary>
-      <Link className="mt-1 inline-block underline" href={href}>Full injury report</Link>
-      {check ? <a className="ml-3 inline-block underline" href={injuryNewsHref(check.label, check.sport, check.startsAt)} target="_blank" rel="noopener noreferrer">Search matchup injury news ↗</a> : null}
-    </details>
+    <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2 border-t border-[var(--border)] pt-2 font-semibold text-[var(--foreground)]">
+      <Link className="btn-accent inline-flex items-center px-2.5 py-1.5 text-[10px] font-bold uppercase tracking-wide" href={href}>Open injury report</Link>
+      {check ? <a className="inline-flex items-center underline" href={injuryNewsHref(check.label, check.sport, check.startsAt)} target="_blank" rel="noopener noreferrer">Search matchup injury news ↗</a> : null}
+    </div>
   </div>;
 }
