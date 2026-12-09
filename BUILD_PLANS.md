@@ -133,7 +133,8 @@ alone shrinks to nothing, so this is the only route to starter value.
 - 2026-12-09: Card page fallback and injury lookup visibility. `/card` now opens the current
   Eastern date and gives an explicit no-card-yet state rather than silently showing the
   previous day. Past cards say when today’s artifact is missing; injury-report and current
-  injury-news links are visible on each pick without opening a disclosure. No forecast,
+  injury-news links are visible on each pick without opening a disclosure. Archivo and Inter
+  are bundled locally so a Google Fonts response cannot block the Vercel build. No forecast,
   stake or injury valuation logic changed.
 
 - 2026-11-20: `feat/injury-adjusted-projections` implements the owner's explicit request
