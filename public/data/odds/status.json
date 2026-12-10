@@ -1,21 +1,31 @@
 {
  "configured": true,
- "checkedAt": "2026-12-09T16:55:35Z",
+ "checkedAt": "2026-12-10T07:21:03Z",
  "source": "The Odds API",
  "quota": {
-  "x-requests-remaining": "440",
-  "x-requests-used": "60",
+  "x-requests-remaining": "434",
+  "x-requests-used": "66",
   "x-requests-last": "2"
  },
  "error": null,
  "sports": {
   "nfl": {
-   "snapshotAt": "2026-12-09T16:55:34Z",
-   "skipped": "no nfl games in the next 30 hours"
+   "snapshotAt": "2026-12-10T07:20:54Z",
+   "events": 31,
+   "unresolved": 0,
+   "openRows": 72,
+   "matchedEvents": 18,
+   "linesFilled": 0,
+   "closesUpdated": 72
   },
   "nba": {
-   "snapshotAt": "2026-12-09T16:55:34Z",
-   "skipped": "no nba games in the next 30 hours"
+   "snapshotAt": "2026-12-10T07:21:01Z",
+   "events": 14,
+   "unresolved": 0,
+   "openRows": 56,
+   "matchedEvents": 14,
+   "linesFilled": 0,
+   "closesUpdated": 56
   },
   "nhl": {
    "snapshotAt": "2026-11-11T16:29:02Z",
@@ -27,17 +37,17 @@
    "closesUpdated": 24
   },
   "ncaaf": {
-   "snapshotAt": "2026-12-09T16:55:34Z",
+   "snapshotAt": "2026-12-10T07:20:54Z",
    "skipped": "no ncaaf games in the next 30 hours"
   },
   "ncaab": {
-   "snapshotAt": "2026-12-09T16:55:35Z",
-   "events": 11,
-   "unresolved": 32,
-   "openRows": 150,
-   "matchedEvents": 2,
+   "snapshotAt": "2026-12-10T07:21:03Z",
+   "events": 6,
+   "unresolved": 13,
+   "openRows": 60,
+   "matchedEvents": 3,
    "linesFilled": 0,
-   "closesUpdated": 8
+   "closesUpdated": 10
   }
  },
  "setup": "Set ODDS_API_KEY in the environment (and as a GitHub Actions secret) and run: npm run odds:snapshot -- --sport nfl"
