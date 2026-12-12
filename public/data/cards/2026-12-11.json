@@ -172,7 +172,7 @@
    },
    "note": "model -1.5 vs market +2.5: leans DEN by 4.0 pts (threshold 3.0)",
    "lockedAt": "2026-12-11T14:29:26Z",
-   "status": "started",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-12-11T18:53:33Z"
    },
@@ -181,6 +181,12 @@
     "points": 0.5,
     "closeLine": 2.0,
     "source": "last available pre-start ledger snapshot"
+   },
+   "result": {
+    "outcome": "win",
+    "homeScore": 73,
+    "awayScore": 81,
+    "units": 0.0
    }
   },
   {
@@ -274,7 +280,7 @@
    },
    "note": "model +10.4 vs market +17.5: leans NCCU by 7.1 pts (threshold 3.0)",
    "lockedAt": "2026-12-11T14:29:26Z",
-   "status": "playable",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-12-11T18:53:33Z",
     "line": 16.5,
@@ -283,7 +289,18 @@
     "lineObservedAt": "2026-12-11T18:42:18Z"
    },
    "rank": 1,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "result": {
+    "outcome": "loss",
+    "homeScore": 85,
+    "awayScore": 67,
+    "units": -0.0
+   },
+   "clv": {
+    "points": 1.0,
+    "closeLine": 16.5,
+    "source": "last available pre-start ledger snapshot"
+   }
   },
   {
    "id": "ncaab:401909803",
@@ -376,7 +393,7 @@
    },
    "note": "model -9.9 vs market -6.5: leans WICH by 3.4 pts (threshold 3.0)",
    "lockedAt": "2026-12-11T14:29:26Z",
-   "status": "playable",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-12-11T18:53:33Z",
     "line": -6.5,
@@ -385,7 +402,18 @@
     "lineObservedAt": "2026-12-11T18:42:18Z"
    },
    "rank": 5,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "result": {
+    "outcome": "loss",
+    "homeScore": 75,
+    "awayScore": 69,
+    "units": -0.0
+   },
+   "clv": {
+    "points": 0.0,
+    "closeLine": -6.5,
+    "source": "last available pre-start ledger snapshot"
+   }
   },
   {
    "id": "ncaab:401917566",
@@ -478,7 +506,7 @@
    },
    "note": "model +13.7 vs market +18.5: leans PV by 4.8 pts (threshold 3.0)",
    "lockedAt": "2026-12-11T14:29:26Z",
-   "status": "playable",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-12-11T18:53:33Z",
     "line": 18.5,
@@ -487,7 +515,18 @@
     "lineObservedAt": "2026-12-11T18:42:18Z"
    },
    "rank": 2,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "result": {
+    "outcome": "loss",
+    "homeScore": 87,
+    "awayScore": 66,
+    "units": -0.0
+   },
+   "clv": {
+    "points": 0.0,
+    "closeLine": 18.5,
+    "source": "last available pre-start ledger snapshot"
+   }
   },
   {
    "id": "ncaab:401925016",
@@ -580,7 +619,7 @@
    },
    "note": "model +9.1 vs market +13.5: leans LAM by 4.4 pts (threshold 3.0)",
    "lockedAt": "2026-12-11T14:29:26Z",
-   "status": "playable",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-12-11T18:53:33Z",
     "line": 14.5,
@@ -589,7 +628,18 @@
     "lineObservedAt": "2026-12-11T18:42:18Z"
    },
    "rank": 3,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "result": {
+    "outcome": "loss",
+    "homeScore": 117,
+    "awayScore": 90,
+    "units": -0.0
+   },
+   "clv": {
+    "points": -2.0,
+    "closeLine": 15.5,
+    "source": "last available pre-start ledger snapshot"
+   }
   }
  ]
 }
