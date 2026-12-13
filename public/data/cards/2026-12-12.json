@@ -732,7 +732,7 @@
    },
    "note": "model +0.5 vs market +3.5: leans GS by 3.0 pts (threshold 3.0)",
    "lockedAt": "2026-12-12T10:12:36Z",
-   "status": "started",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-12-13T02:30:59Z"
    },
@@ -741,6 +741,12 @@
     "points": 0.5,
     "closeLine": 3.0,
     "source": "last available pre-start ledger snapshot"
+   },
+   "result": {
+    "outcome": "win",
+    "homeScore": 106,
+    "awayScore": 116,
+    "units": 0.0
    }
   },
   {
@@ -834,11 +840,22 @@
    },
    "note": "model +6.7 vs market +13.5: leans SUU by 6.8 pts (threshold 3.0)",
    "lockedAt": "2026-12-12T10:12:36Z",
-   "status": "started",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-12-13T02:30:59Z"
    },
-   "rank": 4
+   "rank": 4,
+   "result": {
+    "outcome": "win",
+    "homeScore": 82,
+    "awayScore": 71,
+    "units": 0.0
+   },
+   "clv": {
+    "points": 1.0,
+    "closeLine": 12.5,
+    "source": "last available pre-start ledger snapshot"
+   }
   },
   {
    "id": "nba:401910096",
@@ -931,11 +948,22 @@
    },
    "note": "model -1.3 vs market -5.5: leans UTAH by 4.2 pts (threshold 3.0)",
    "lockedAt": "2026-12-12T10:12:36Z",
-   "status": "started",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-12-13T02:30:59Z"
    },
-   "rank": 8
+   "rank": 8,
+   "result": {
+    "outcome": "loss",
+    "homeScore": 123,
+    "awayScore": 137,
+    "units": -0.0
+   },
+   "clv": {
+    "points": 0.0,
+    "closeLine": 5.5,
+    "source": "last available pre-start ledger snapshot"
+   }
   }
  ]
 }
