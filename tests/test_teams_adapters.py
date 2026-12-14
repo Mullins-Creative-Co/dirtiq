@@ -1,7 +1,11 @@
 """Adapter parsing tests for NCAAB, MLB and NHL plus their sport configs. No network: tiny synthetic payloads."""
 from __future__ import annotations
 
+import json
+import tempfile
 import unittest
+from pathlib import Path
+from unittest.mock import patch
 
 import numpy as np
 import pandas as pd
@@ -156,6 +160,26 @@ class NhlAdapterTests(unittest.TestCase):
         self.assertEqual(out.loc["2026020001", "neutral"], 0)
         self.assertTrue(out["spread_line"].isna().all())
         self.assertEqual(out.loc["2026020001", "game_type"], "regular")
+
+    def test_refresh_reuses_completed_seasons_and_refreshes_active_season(self):
+        calls = []
+
+        def fake_download(url, dest, refresh=False, timeout=120):
+            calls.append((url, refresh))
+            dest = Path(dest)
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            if url == nhl.TEAMS_URL:
+                payload = self.TEAMS
+            else:
+                payload = {"data": [nhl_game(2026020001, 2, "2026-10-07T19:00:00", 10, 8, 4, 1)]} if "20262027" in url else {"data": []}
+            dest.write_text(json.dumps(payload))
+            return {"url": url, "path": str(dest), "sha256": "test", "retrievedAt": "2026-12-13T00:00:00Z"}
+
+        with tempfile.TemporaryDirectory() as temp, patch.object(nhl, "download", side_effect=fake_download):
+            nhl.load_games(cache_dir=Path(temp), refresh=True, last_season=2027, lines=False)
+
+        season_refresh = [refresh for url, refresh in calls if "/game?" in url]
+        self.assertEqual(season_refresh, [False] * (2027 - nhl.FIRST_SEASON) + [True])
 
     def test_overtime_margin_clamped_when_feed_shows_more(self):
         payload = {"data": [nhl_game(2026030001, 3, "2027-04-20T19:00:00", 10, 8, 5, 2, period=4)]}

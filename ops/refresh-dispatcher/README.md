@@ -2,7 +2,8 @@
 
 Cloudflare Workers Cron calls GitHub workflow_dispatch for sports-refresh.yml and
 world100-refresh.yml at minute 17 of every hour, UTC, with ref main. No machine must
-stay on. Existing GitHub cron entries remain fallback triggers. GitHub scheduling is
+stay on. Existing GitHub cron entries remain fallback triggers, including a dedicated
+12:30 UTC morning run for the sports and racing workflows. GitHub scheduling is
 best-effort; on November 12 its active workflows showed missing hourly runs with no
 queued or running job to explain them. The API does not expose the root cause.
 
