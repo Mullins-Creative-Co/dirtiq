@@ -135,7 +135,10 @@ def load_games(cache_dir: Optional[Path] = None, refresh: bool = False, last_sea
         sid = season_id(season)
         dest = cache / f"games_{sid}.json"
         try:
-            meta = download(GAMES_URL.format(season_id=sid), dest, refresh=refresh, timeout=DOWNLOAD_TIMEOUT)
+            # Completed historical seasons do not change. Refresh only the active season;
+            # re-requesting old seasons makes the NHL stats API reject some archived queries
+            # and can fail the otherwise-current sports refresh.
+            meta = download(GAMES_URL.format(season_id=sid), dest, refresh=refresh and season == last, timeout=DOWNLOAD_TIMEOUT)
             payload = json.loads(dest.read_text())
         except Exception as exc:
             if season >= last:

@@ -97,6 +97,17 @@ class CardTest(unittest.TestCase):
         self.assertLessEqual(card["totalUnits"], build.MAX_UNITS)
         self.assertLessEqual(len(card["picks"]), build.MAX_PICKS)
 
+    def test_top_ten_basketball_then_top_ten_other_card_sports(self):
+        for sport, prefix in (("nba", "nba"), ("ncaab", "college"), ("nfl", "football")):
+            self.write(sport, [game("%s-%02d" % (prefix, i), 7.0 + i * 0.5, -3.5, aware=5.0) for i in range(12)])
+        card = self.card()
+        ranked = sorted(card["picks"], key=lambda p: p["rank"])
+        basketball = [p for p in ranked if p["sport"] in build.BASKETBALL_SPORTS]
+        other = [p for p in ranked if p["sport"] not in build.BASKETBALL_SPORTS]
+        self.assertEqual((len(basketball), len(other), len(ranked)), (10, 10, 20))
+        self.assertTrue(all(p["sport"] in build.BASKETBALL_SPORTS for p in ranked[:10]))
+        self.assertTrue(all(p["sport"] not in build.BASKETBALL_SPORTS for p in ranked[10:]))
+
     def test_pick_is_locked_then_graded_at_its_line(self):
         self.write("nfl", [game("1", 8.0, -3.5, aware=4.5)])
         self.card()

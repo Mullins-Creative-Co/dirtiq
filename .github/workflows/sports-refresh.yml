@@ -4,6 +4,9 @@ on:
     # Hourly from about 5 AM to 1 AM Eastern (10:41-05:41 UTC), plus one overnight run to settle
     # late games. GitHub cron is UTC only, so the window shifts an hour with daylight time.
     - cron: '41 0-5,8,10-23 * * *'
+    # Dedicated morning run even if GitHub skips one of the hourly schedule events.
+    # 12:30 UTC is 7:30 AM Eastern in standard time and 8:30 AM during daylight time.
+    - cron: '30 12 * * *'
   workflow_dispatch:
   push:
     branches: [main]

@@ -38,8 +38,11 @@ CARD_SPORTS = ("nfl", "nba", "ncaab")
 # every size and side of pick in the backtest, and it shows no positive closing-line value live. It is
 # still forecast, shown on Tonight and recorded in the ledger, and its past card picks are still graded.
 GRADED_SPORTS = CARD_SPORTS + ("ncaaf",)
-MAX_PICKS = 15
-MAX_PER_SPORT = 6
+BASKETBALL_SPORTS = ("nba", "ncaab")
+MAX_BASKETBALL_PICKS = 10
+MAX_OTHER_PICKS = 10
+MAX_PICKS = MAX_BASKETBALL_PICKS + MAX_OTHER_PICKS
+MAX_PER_SPORT = MAX_PICKS
 # Every new pick in a passing sport carries the same stake; other picks carry zero. Over the backtests, picks the market-aware model agreed with
 # covered no more often than the rest (NCAAB 51.1% v 53.7%, NFL 49.3% v 49.8%), and no edge size
 # covered more often than another, so there is nothing to justify staking one pick above the next.
@@ -59,7 +62,8 @@ RULES = [
     "A game qualifies when the model margin disagrees with the spread by at least the sport's fixed backtest threshold.",
     "A game is left off when the disagreement is %.0f thresholds or more: a gap that wide is a rating or data error, not value." % MAX_EDGE_RATIO,
     "Ranked by whether the market-aware model takes the same side, then by the size of the disagreement in threshold units.",
-    "At most %d picks a day, %d per sport, %.1f units in total." % (MAX_PICKS, MAX_PER_SPORT, MAX_UNITS),
+    "Rank up to %d NBA and college basketball picks combined, then up to %d picks from other card sports (%d total); each group is ranked by market-aware agreement and model gap." % (MAX_BASKETBALL_PICKS, MAX_OTHER_PICKS, MAX_PICKS),
+    "At most %.1f units in total; each pick stakes %.1f unit only when its sport passes the evidence gate." % (MAX_UNITS, STAKE),
     "New picks in passing sports stake %.1f unit; all other new picks stake zero and are still graded. A failing gate also zeros unstarted picks on the current card; past stakes/results are preserved. One unit is 1%% of bankroll." % STAKE,
     "A pick is locked at the line it was first listed with and graded at that line.",
 ]
@@ -164,25 +168,36 @@ def rank_key(pick: Dict[str, Any]) -> Tuple[int, float, str]:
     return (0 if pick["marketAwareAgrees"] else 1, -pick["edgeRatio"], pick["id"])
 
 
+def pick_group(sport: str) -> str:
+    return "basketball" if sport in BASKETBALL_SPORTS else "other"
+
+
+def group_rank_key(pick: Dict[str, Any]) -> Tuple[int, int, float, str]:
+    return (0 if pick_group(pick["sport"]) == "basketball" else 1,) + rank_key(pick)
+
+
 def select(locked: List[Dict[str, Any]], candidates: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
-    """Keep every locked pick and add ranked candidates inside the caps."""
+    """Keep every locked pick and fill the two ranked card groups up to their caps."""
     picks = list(locked)
     taken = {p["id"] for p in picks}
     per_sport: Dict[str, int] = {}
+    per_group = {"basketball": 0, "other": 0}
     units = 0.0
     for p in picks:
         per_sport[p["sport"]] = per_sport.get(p["sport"], 0) + 1
+        per_group[pick_group(p["sport"])] += 1
         units += p["stakeUnits"]
     for cand in sorted(candidates, key=rank_key):
-        if len(picks) >= MAX_PICKS:
-            break
-        if cand["id"] in taken or per_sport.get(cand["sport"], 0) >= MAX_PER_SPORT:
+        group = pick_group(cand["sport"])
+        group_cap = MAX_BASKETBALL_PICKS if group == "basketball" else MAX_OTHER_PICKS
+        if cand["id"] in taken or per_group[group] >= group_cap or per_sport.get(cand["sport"], 0) >= MAX_PER_SPORT:
             continue
         if units + cand["stakeUnits"] > MAX_UNITS + 1e-9:
             continue
         picks.append(cand)
         taken.add(cand["id"])
         per_sport[cand["sport"]] = per_sport.get(cand["sport"], 0) + 1
+        per_group[group] += 1
         units += cand["stakeUnits"]
     return picks
 
@@ -363,7 +378,7 @@ def build_card(now: Optional[datetime] = None, sports_dir: Path = SPORTS_DIR, ar
         if not pick.get("result"):
             refresh_status(pick, games, now)
     picks.sort(key=lambda p: (p["startsAt"], p["id"]))
-    for index, pick in enumerate(sorted(picks, key=rank_key), start=1):
+    for index, pick in enumerate(sorted(picks, key=group_rank_key), start=1):
         pick["rank"] = index
 
     card = {
