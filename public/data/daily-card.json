@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
- "generatedAt": "2026-12-18T07:24:06Z",
- "forecastsRefreshedAt": "2026-12-18T07:14:20Z",
+ "generatedAt": "2026-12-18T15:29:25Z",
+ "forecastsRefreshedAt": "2026-12-18T15:21:53Z",
  "unit": "1 unit = 1% of bankroll",
  "rules": [
   "Spread picks in NFL, NBA and college basketball; one pick per game, including unstaked tracking picks. College football is off the card: forecast and tracked in the ledger only.",
@@ -82,6 +82,107 @@
   }
  },
  "picks": [
+  {
+   "id": "ncaab:401911353",
+   "sport": "ncaab",
+   "sportLabel": "NCAAB",
+   "gameId": "401911353",
+   "home": "FLA",
+   "away": "GCU",
+   "startsAt": "2026-12-18T23:00:00Z",
+   "quoteIdentityVersion": 1,
+   "neutral": 1,
+   "market": "spread",
+   "pick": "GCU",
+   "opponent": "FLA",
+   "side": "away",
+   "line": 11.5,
+   "price": -116,
+   "homeSpread": -11.5,
+   "book": "ESPN multi-book median",
+   "lineObservedAt": "2026-12-18T15:21:36Z",
+   "modelHomeMargin": 8.48,
+   "edgePts": 3.02,
+   "threshold": 3.0,
+   "edgeRatio": 1.007,
+   "marketAwareAgrees": true,
+   "marketAwareEdgePts": 0.15,
+   "uncalibratedModelCoverProb": 0.596,
+   "empiricalCover": {
+    "minRatio": 1,
+    "maxRatio": 2,
+    "games": 8286,
+    "n": 8286,
+    "wins": 4177,
+    "losses": 4038,
+    "pushes": 71,
+    "sample": 8215,
+    "coverRate": 0.5084601339013999,
+    "priced": 8286,
+    "roi": -0.03029998685463681
+   },
+   "stakingGate": {
+    "passed": false,
+    "backtestWins": 5231,
+    "backtestLosses": 5001,
+    "coverRate": 0.5112392494136043,
+    "lower95": 0.5015512135114458,
+    "requiredLower": 0.524,
+    "minimumLiveGames": 100,
+    "liveClv": {
+     "count": 701,
+     "meanPts": 0.20542082738944364,
+     "totalPts": 144.0,
+     "positiveRate": 0.275320970042796
+    }
+   },
+   "stakingStatus": "unstaked",
+   "breakEvenProb": 0.537,
+   "stakeUnits": 0.0,
+   "record": {
+    "rule": "stk headline: 3.0 <= abs(model + spread) < 12.0",
+    "picks": 10326,
+    "wins": 5231,
+    "losses": 5001,
+    "winRate": 0.5112,
+    "roi": -0.02502134330216075,
+    "seasons": [
+     2019,
+     2027
+    ]
+   },
+   "homeRating": {
+    "rating": 18.72,
+    "sd": 3.13,
+    "rank": 16
+   },
+   "awayRating": {
+    "rating": 10.06,
+    "sd": 3.11,
+    "rank": 67
+   },
+   "homeForm": {
+    "record": "9-2",
+    "avgMargin": 13.0,
+    "last": "4-1"
+   },
+   "awayForm": {
+    "record": "10-1",
+    "avgMargin": 13.0,
+    "last": "4-1"
+   },
+   "note": "model +8.5 vs market +11.5: leans GCU by 3.0 pts (threshold 3.0)",
+   "lockedAt": "2026-12-18T15:29:25Z",
+   "status": "playable",
+   "current": {
+    "checkedAt": "2026-12-18T15:29:27Z",
+    "line": 11.5,
+    "price": -116,
+    "edgePts": 3.02,
+    "lineObservedAt": "2026-12-18T15:21:36Z"
+   },
+   "rank": 5
+  },
   {
    "id": "ncaab:401911246",
    "sport": "ncaab",
@@ -175,13 +276,14 @@
    "lockedAt": "2026-12-18T07:24:06Z",
    "status": "playable",
    "current": {
-    "checkedAt": "2026-12-18T07:24:09Z",
+    "checkedAt": "2026-12-18T15:29:27Z",
     "line": -6.5,
     "price": -107,
-    "edgePts": 4.42,
-    "lineObservedAt": "2026-12-18T07:14:15Z"
+    "edgePts": 4.35,
+    "lineObservedAt": "2026-12-18T15:21:36Z"
    },
-   "rank": 1
+   "rank": 1,
+   "originallyListedStakeUnits": 0.0
   },
   {
    "id": "ncaab:401925777",
@@ -276,13 +378,14 @@
    "lockedAt": "2026-12-18T07:24:06Z",
    "status": "playable",
    "current": {
-    "checkedAt": "2026-12-18T07:24:09Z",
+    "checkedAt": "2026-12-18T15:29:27Z",
     "line": -3.5,
     "price": -115,
     "edgePts": 3.25,
-    "lineObservedAt": "2026-12-18T07:14:15Z"
+    "lineObservedAt": "2026-12-18T15:21:36Z"
    },
-   "rank": 6
+   "rank": 7,
+   "originallyListedStakeUnits": 0.0
   },
   {
    "id": "nba:401910138",
@@ -377,13 +480,14 @@
    "lockedAt": "2026-12-18T07:24:06Z",
    "status": "playable",
    "current": {
-    "checkedAt": "2026-12-18T07:24:09Z",
+    "checkedAt": "2026-12-18T15:29:27Z",
     "line": -1.5,
-    "price": -105,
+    "price": 100,
     "edgePts": 5.11,
-    "lineObservedAt": "2026-12-18T07:11:08Z"
+    "lineObservedAt": "2026-12-18T15:19:14Z"
    },
-   "rank": 5
+   "rank": 6,
+   "originallyListedStakeUnits": 0.0
   },
   {
    "id": "ncaab:401919037",
@@ -476,15 +580,16 @@
    },
    "note": "model +23.2 vs market +26.5: leans SCST by 3.3 pts (threshold 3.0)",
    "lockedAt": "2026-12-18T07:24:06Z",
-   "status": "playable",
+   "status": "edge-gone",
    "current": {
-    "checkedAt": "2026-12-18T07:24:09Z",
-    "line": 26.5,
-    "price": -109,
-    "edgePts": 3.31,
-    "lineObservedAt": "2026-12-18T07:14:15Z"
+    "checkedAt": "2026-12-18T15:29:27Z",
+    "line": 25.5,
+    "price": -107,
+    "edgePts": 2.31,
+    "lineObservedAt": "2026-12-18T15:21:36Z"
    },
-   "rank": 4
+   "rank": 4,
+   "originallyListedStakeUnits": 0.0
   },
   {
    "id": "nba:401910134",
@@ -579,13 +684,14 @@
    "lockedAt": "2026-12-18T07:24:06Z",
    "status": "playable",
    "current": {
-    "checkedAt": "2026-12-18T07:24:09Z",
-    "line": 10.5,
-    "price": -107,
-    "edgePts": 3.64,
-    "lineObservedAt": "2026-12-18T07:11:08Z"
+    "checkedAt": "2026-12-18T15:29:27Z",
+    "line": 11.5,
+    "price": -112,
+    "edgePts": 4.64,
+    "lineObservedAt": "2026-12-18T15:19:14Z"
    },
-   "rank": 3
+   "rank": 3,
+   "originallyListedStakeUnits": 0.0
   },
   {
    "id": "nba:401910140",
@@ -680,13 +786,14 @@
    "lockedAt": "2026-12-18T07:24:06Z",
    "status": "playable",
    "current": {
-    "checkedAt": "2026-12-18T07:24:09Z",
+    "checkedAt": "2026-12-18T15:29:27Z",
     "line": 4.5,
-    "price": -116,
+    "price": -112,
     "edgePts": 3.74,
-    "lineObservedAt": "2026-12-18T07:11:08Z"
+    "lineObservedAt": "2026-12-18T15:19:14Z"
    },
-   "rank": 2
+   "rank": 2,
+   "originallyListedStakeUnits": 0.0
   }
  ]
 }
