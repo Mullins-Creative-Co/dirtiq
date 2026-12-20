@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-20T01:35:15Z",
+ "generatedAt": "2026-12-20T07:18:21Z",
  "models": [
   {
    "sport": "nba",
    "modelId": "nba-kalman",
    "market": "moneyline",
    "modelVersion": "1.1",
-   "forecasts": 526,
-   "open": 16,
-   "settled": 510,
-   "wins": 255,
-   "losses": 255,
+   "forecasts": 538,
+   "open": 20,
+   "settled": 518,
+   "wins": 259,
+   "losses": 259,
    "pushes": 0,
-   "brier": 0.2376,
-   "logLoss": 0.6718,
-   "ece": 0.0583,
+   "brier": 0.2361,
+   "logLoss": 0.6685,
+   "ece": 0.0532,
    "calibration": [
     {
      "lo": 0.0,
@@ -40,44 +40,44 @@
     {
      "lo": 0.2,
      "hi": 0.3,
-     "n": 59,
-     "predicted": 0.2601,
-     "observed": 0.3898
+     "n": 60,
+     "predicted": 0.2606,
+     "observed": 0.3833
     },
     {
      "lo": 0.3,
      "hi": 0.4,
-     "n": 74,
-     "predicted": 0.3571,
-     "observed": 0.3919
+     "n": 76,
+     "predicted": 0.3568,
+     "observed": 0.3816
     },
     {
      "lo": 0.4,
      "hi": 0.5,
-     "n": 73,
-     "predicted": 0.4482,
-     "observed": 0.4521
+     "n": 74,
+     "predicted": 0.4484,
+     "observed": 0.4459
     },
     {
      "lo": 0.5,
      "hi": 0.6,
-     "n": 73,
-     "predicted": 0.5518,
-     "observed": 0.5479
+     "n": 74,
+     "predicted": 0.5516,
+     "observed": 0.5541
     },
     {
      "lo": 0.6,
      "hi": 0.7,
-     "n": 74,
-     "predicted": 0.6429,
-     "observed": 0.6081
+     "n": 76,
+     "predicted": 0.6432,
+     "observed": 0.6184
     },
     {
      "lo": 0.7,
      "hi": 0.8,
-     "n": 59,
-     "predicted": 0.7399,
-     "observed": 0.6102
+     "n": 60,
+     "predicted": 0.7394,
+     "observed": 0.6167
     },
     {
      "lo": 0.8,
@@ -94,29 +94,29 @@
      "observed": 0.5
     }
    ],
-   "mae": 10.983,
-   "pricedForecasts": 510,
-   "units": -0.124,
-   "roi": -0.0002,
-   "clvCount": 510,
+   "mae": 10.928,
+   "pricedForecasts": 518,
+   "units": -0.361,
+   "roi": -0.0007,
+   "clvCount": 518,
    "clvAvg": -0.0,
    "firstForecastAt": "2026-11-11T01:59:53Z",
-   "lastForecastAt": "2026-12-20T01:25:43Z"
+   "lastForecastAt": "2026-12-20T07:04:54Z"
   },
   {
    "sport": "nba",
    "modelId": "nba-kalman",
    "market": "spread",
    "modelVersion": "1.1",
-   "forecasts": 528,
-   "open": 18,
-   "settled": 510,
-   "wins": 255,
-   "losses": 255,
+   "forecasts": 540,
+   "open": 22,
+   "settled": 518,
+   "wins": 259,
+   "losses": 259,
    "pushes": 0,
-   "brier": 0.2648,
-   "logLoss": 0.7234,
-   "ece": 0.1338,
+   "brier": 0.2635,
+   "logLoss": 0.7207,
+   "ece": 0.1273,
    "calibration": [
     {
      "lo": 0.0,
@@ -142,8 +142,8 @@
     {
      "lo": 0.2,
      "hi": 0.3,
-     "n": 3,
-     "predicted": 0.2668,
+     "n": 4,
+     "predicted": 0.2658,
      "observed": 0.0
     },
     {
@@ -156,16 +156,16 @@
     {
      "lo": 0.4,
      "hi": 0.5,
-     "n": 183,
-     "predicted": 0.4574,
-     "observed": 0.541
+     "n": 186,
+     "predicted": 0.4576,
+     "observed": 0.5323
     },
     {
      "lo": 0.5,
      "hi": 0.6,
-     "n": 183,
-     "predicted": 0.5426,
-     "observed": 0.459
+     "n": 186,
+     "predicted": 0.5424,
+     "observed": 0.4677
     },
     {
      "lo": 0.6,
@@ -177,8 +177,8 @@
     {
      "lo": 0.7,
      "hi": 0.8,
-     "n": 3,
-     "predicted": 0.7332,
+     "n": 4,
+     "predicted": 0.7342,
      "observed": 1.0
     },
     {
@@ -196,29 +196,29 @@
      "observed": null
     }
    ],
-   "mae": 10.983,
-   "pricedForecasts": 510,
-   "units": -23.691,
-   "roi": -0.0465,
-   "clvCount": 510,
+   "mae": 10.928,
+   "pricedForecasts": 518,
+   "units": -24.012,
+   "roi": -0.0464,
+   "clvCount": 518,
    "clvAvg": -0.0,
    "firstForecastAt": "2026-11-11T01:59:53Z",
-   "lastForecastAt": "2026-12-20T01:25:43Z"
+   "lastForecastAt": "2026-12-20T07:04:54Z"
   },
   {
    "sport": "ncaab",
    "modelId": "ncaab-kalman",
    "market": "moneyline",
    "modelVersion": "1.1",
-   "forecasts": 3048,
-   "open": 72,
-   "settled": 2976,
-   "wins": 1488,
-   "losses": 1488,
+   "forecasts": 3064,
+   "open": 58,
+   "settled": 3006,
+   "wins": 1503,
+   "losses": 1503,
    "pushes": 0,
-   "brier": 0.1856,
-   "logLoss": 0.5427,
-   "ece": 0.0377,
+   "brier": 0.1852,
+   "logLoss": 0.5419,
+   "ece": 0.0367,
    "calibration": [
     {
      "lo": 0.0,
@@ -237,58 +237,58 @@
     {
      "lo": 0.1,
      "hi": 0.2,
-     "n": 306,
-     "predicted": 0.1492,
-     "observed": 0.2059
+     "n": 309,
+     "predicted": 0.1491,
+     "observed": 0.2039
     },
     {
      "lo": 0.2,
      "hi": 0.3,
-     "n": 282,
-     "predicted": 0.2506,
-     "observed": 0.3156
+     "n": 288,
+     "predicted": 0.2508,
+     "observed": 0.3125
     },
     {
      "lo": 0.3,
      "hi": 0.4,
-     "n": 313,
-     "predicted": 0.3488,
-     "observed": 0.3802
+     "n": 318,
+     "predicted": 0.3483,
+     "observed": 0.3774
     },
     {
      "lo": 0.4,
      "hi": 0.5,
-     "n": 315,
+     "n": 316,
      "predicted": 0.4488,
-     "observed": 0.4698
+     "observed": 0.4715
     },
     {
      "lo": 0.5,
      "hi": 0.6,
-     "n": 315,
+     "n": 316,
      "predicted": 0.5512,
-     "observed": 0.5302
+     "observed": 0.5285
     },
     {
      "lo": 0.6,
      "hi": 0.7,
-     "n": 313,
-     "predicted": 0.6512,
-     "observed": 0.6198
+     "n": 318,
+     "predicted": 0.6517,
+     "observed": 0.6226
     },
     {
      "lo": 0.7,
      "hi": 0.8,
-     "n": 282,
-     "predicted": 0.7494,
-     "observed": 0.6844
+     "n": 288,
+     "predicted": 0.7492,
+     "observed": 0.6875
     },
     {
      "lo": 0.8,
      "hi": 0.9,
-     "n": 306,
-     "predicted": 0.8508,
-     "observed": 0.7941
+     "n": 309,
+     "predicted": 0.8509,
+     "observed": 0.7961
     },
     {
      "lo": 0.9,
@@ -298,14 +298,14 @@
      "observed": 0.9596
     }
    ],
-   "mae": 9.907,
-   "pricedForecasts": 2976,
-   "units": -286.211,
-   "roi": -0.0962,
-   "clvCount": 2976,
+   "mae": 9.887,
+   "pricedForecasts": 3006,
+   "units": -290.863,
+   "roi": -0.0968,
+   "clvCount": 3006,
    "clvAvg": -0.0,
    "firstForecastAt": "2026-11-11T02:00:10Z",
-   "lastForecastAt": "2026-12-20T01:28:03Z"
+   "lastForecastAt": "2026-12-20T07:08:16Z"
   },
   {
    "sport": "ncaab",
@@ -313,14 +313,14 @@
    "market": "spread",
    "modelVersion": "1.1",
    "forecasts": 3360,
-   "open": 100,
-   "settled": 3260,
-   "wins": 1630,
-   "losses": 1630,
+   "open": 70,
+   "settled": 3290,
+   "wins": 1645,
+   "losses": 1645,
    "pushes": 0,
-   "brier": 0.2721,
-   "logLoss": 0.743,
-   "ece": 0.1099,
+   "brier": 0.2718,
+   "logLoss": 0.7423,
+   "ece": 0.1091,
    "calibration": [
     {
      "lo": 0.0,
@@ -353,30 +353,30 @@
     {
      "lo": 0.3,
      "hi": 0.4,
-     "n": 492,
-     "predicted": 0.3572,
-     "observed": 0.5203
+     "n": 497,
+     "predicted": 0.3575,
+     "observed": 0.5171
     },
     {
      "lo": 0.4,
      "hi": 0.5,
-     "n": 894,
-     "predicted": 0.4524,
-     "observed": 0.4855
+     "n": 904,
+     "predicted": 0.4527,
+     "observed": 0.4867
     },
     {
      "lo": 0.5,
      "hi": 0.6,
-     "n": 894,
-     "predicted": 0.5476,
-     "observed": 0.5145
+     "n": 904,
+     "predicted": 0.5473,
+     "observed": 0.5133
     },
     {
      "lo": 0.6,
      "hi": 0.7,
-     "n": 492,
-     "predicted": 0.6428,
-     "observed": 0.4797
+     "n": 497,
+     "predicted": 0.6425,
+     "observed": 0.4829
     },
     {
      "lo": 0.7,
@@ -400,29 +400,29 @@
      "observed": 0.6667
     }
    ],
-   "mae": 10.085,
-   "pricedForecasts": 3257,
-   "units": -147.86,
-   "roi": -0.0454,
-   "clvCount": 3257,
+   "mae": 10.064,
+   "pricedForecasts": 3287,
+   "units": -149.431,
+   "roi": -0.0455,
+   "clvCount": 3287,
    "clvAvg": -0.0,
    "firstForecastAt": "2026-11-11T02:00:10Z",
-   "lastForecastAt": "2026-12-20T01:28:03Z"
+   "lastForecastAt": "2026-12-20T07:08:16Z"
   },
   {
    "sport": "ncaaf",
    "modelId": "ncaaf-kalman",
    "market": "moneyline",
    "modelVersion": "1.1",
-   "forecasts": 486,
+   "forecasts": 488,
    "open": 44,
-   "settled": 442,
-   "wins": 221,
-   "losses": 221,
+   "settled": 444,
+   "wins": 222,
+   "losses": 222,
    "pushes": 0,
-   "brier": 0.1873,
-   "logLoss": 0.5544,
-   "ece": 0.0404,
+   "brier": 0.1865,
+   "logLoss": 0.5524,
+   "ece": 0.0397,
    "calibration": [
     {
      "lo": 0.0,
@@ -441,9 +441,9 @@
     {
      "lo": 0.1,
      "hi": 0.2,
-     "n": 44,
-     "predicted": 0.1518,
-     "observed": 0.2045
+     "n": 45,
+     "predicted": 0.151,
+     "observed": 0.2
     },
     {
      "lo": 0.2,
@@ -490,9 +490,9 @@
     {
      "lo": 0.8,
      "hi": 0.9,
-     "n": 44,
-     "predicted": 0.8482,
-     "observed": 0.7955
+     "n": 45,
+     "predicted": 0.849,
+     "observed": 0.8
     },
     {
      "lo": 0.9,
@@ -502,29 +502,29 @@
      "observed": 0.9474
     }
    ],
-   "mae": 11.869,
-   "pricedForecasts": 442,
-   "units": -22.196,
-   "roi": -0.0502,
-   "clvCount": 442,
+   "mae": 11.847,
+   "pricedForecasts": 444,
+   "units": -23.09,
+   "roi": -0.052,
+   "clvCount": 444,
    "clvAvg": -0.0,
    "firstForecastAt": "2026-11-10T22:26:40Z",
-   "lastForecastAt": "2026-12-20T01:34:51Z"
+   "lastForecastAt": "2026-12-20T07:18:08Z"
   },
   {
    "sport": "ncaaf",
    "modelId": "ncaaf-kalman",
    "market": "spread",
    "modelVersion": "1.1",
-   "forecasts": 492,
+   "forecasts": 494,
    "open": 44,
-   "settled": 442,
-   "wins": 221,
-   "losses": 221,
+   "settled": 444,
+   "wins": 222,
+   "losses": 222,
    "pushes": 6,
-   "brier": 0.2551,
-   "logLoss": 0.704,
-   "ece": 0.0575,
+   "brier": 0.255,
+   "logLoss": 0.7037,
+   "ece": 0.0551,
    "calibration": [
     {
      "lo": 0.0,
@@ -564,16 +564,16 @@
     {
      "lo": 0.4,
      "hi": 0.5,
-     "n": 172,
-     "predicted": 0.4515,
-     "observed": 0.4826
+     "n": 173,
+     "predicted": 0.4516,
+     "observed": 0.4798
     },
     {
      "lo": 0.5,
      "hi": 0.6,
-     "n": 172,
-     "predicted": 0.5485,
-     "observed": 0.5174
+     "n": 173,
+     "predicted": 0.5484,
+     "observed": 0.5202
     },
     {
      "lo": 0.6,
@@ -604,14 +604,14 @@
      "observed": null
     }
    ],
-   "mae": 11.865,
-   "pricedForecasts": 448,
-   "units": -20.011,
-   "roi": -0.0447,
-   "clvCount": 448,
+   "mae": 11.844,
+   "pricedForecasts": 450,
+   "units": -20.059,
+   "roi": -0.0446,
+   "clvCount": 450,
    "clvAvg": -0.0,
    "firstForecastAt": "2026-11-10T22:26:40Z",
-   "lastForecastAt": "2026-12-20T01:34:51Z"
+   "lastForecastAt": "2026-12-20T07:18:08Z"
   },
   {
    "sport": "nfl",
@@ -619,14 +619,14 @@
    "market": "moneyline",
    "modelVersion": "1.1",
    "forecasts": 208,
-   "open": 60,
-   "settled": 148,
-   "wins": 74,
-   "losses": 74,
+   "open": 58,
+   "settled": 150,
+   "wins": 75,
+   "losses": 75,
    "pushes": 0,
-   "brier": 0.201,
-   "logLoss": 0.5813,
-   "ece": 0.1576,
+   "brier": 0.2002,
+   "logLoss": 0.5799,
+   "ece": 0.1505,
    "calibration": [
     {
      "lo": 0.0,
@@ -659,9 +659,9 @@
     {
      "lo": 0.3,
      "hi": 0.4,
-     "n": 31,
-     "predicted": 0.3618,
-     "observed": 0.5161
+     "n": 32,
+     "predicted": 0.3623,
+     "observed": 0.5
     },
     {
      "lo": 0.4,
@@ -680,9 +680,9 @@
     {
      "lo": 0.6,
      "hi": 0.7,
-     "n": 31,
-     "predicted": 0.6382,
-     "observed": 0.4839
+     "n": 32,
+     "predicted": 0.6377,
+     "observed": 0.5
     },
     {
      "lo": 0.7,
@@ -706,14 +706,14 @@
      "observed": 1.0
     }
    ],
-   "mae": 9.403,
-   "pricedForecasts": 148,
-   "units": -12.762,
-   "roi": -0.0862,
-   "clvCount": 148,
+   "mae": 9.308,
+   "pricedForecasts": 150,
+   "units": -13.184,
+   "roi": -0.0879,
+   "clvCount": 150,
    "clvAvg": 0.0002,
    "firstForecastAt": "2026-11-12T20:25:11Z",
-   "lastForecastAt": "2026-12-20T01:25:32Z"
+   "lastForecastAt": "2026-12-20T07:04:36Z"
   },
   {
    "sport": "nfl",
@@ -721,14 +721,14 @@
    "market": "spread",
    "modelVersion": "1.1",
    "forecasts": 208,
-   "open": 60,
-   "settled": 146,
-   "wins": 73,
-   "losses": 73,
+   "open": 58,
+   "settled": 148,
+   "wins": 74,
+   "losses": 74,
    "pushes": 2,
-   "brier": 0.2654,
-   "logLoss": 0.7267,
-   "ece": 0.0836,
+   "brier": 0.265,
+   "logLoss": 0.7257,
+   "ece": 0.089,
    "calibration": [
     {
      "lo": 0.0,
@@ -768,16 +768,16 @@
     {
      "lo": 0.4,
      "hi": 0.5,
-     "n": 54,
-     "predicted": 0.457,
-     "observed": 0.4259
+     "n": 55,
+     "predicted": 0.4574,
+     "observed": 0.4182
     },
     {
      "lo": 0.5,
      "hi": 0.6,
-     "n": 54,
-     "predicted": 0.543,
-     "observed": 0.5741
+     "n": 55,
+     "predicted": 0.5426,
+     "observed": 0.5818
     },
     {
      "lo": 0.6,
@@ -808,14 +808,14 @@
      "observed": null
     }
    ],
-   "mae": 9.403,
-   "pricedForecasts": 148,
-   "units": -6.139,
-   "roi": -0.0415,
-   "clvCount": 148,
+   "mae": 9.308,
+   "pricedForecasts": 150,
+   "units": -6.298,
+   "roi": -0.042,
+   "clvCount": 150,
    "clvAvg": -0.0001,
    "firstForecastAt": "2026-11-12T20:25:11Z",
-   "lastForecastAt": "2026-12-20T01:25:32Z"
+   "lastForecastAt": "2026-12-20T07:04:36Z"
   },
   {
    "sport": "nhl",
@@ -917,7 +917,7 @@
    "clvCount": 306,
    "clvAvg": -0.0001,
    "firstForecastAt": "2026-11-11T02:00:00Z",
-   "lastForecastAt": "2026-12-20T01:27:27Z"
+   "lastForecastAt": "2026-12-20T07:07:32Z"
   },
   {
    "sport": "nhl",
@@ -1019,7 +1019,7 @@
    "clvCount": 306,
    "clvAvg": -0.0001,
    "firstForecastAt": "2026-11-11T02:00:00Z",
-   "lastForecastAt": "2026-12-20T01:27:27Z"
+   "lastForecastAt": "2026-12-20T07:07:32Z"
   },
   {
    "sport": "racing",
