@@ -1,7 +1,7 @@
 {
  "date": "2026-12-22",
- "generatedAt": "2026-12-22T19:47:24Z",
- "forecastsRefreshedAt": "2026-12-22T19:38:16Z",
+ "generatedAt": "2026-12-22T22:45:31Z",
+ "forecastsRefreshedAt": "2026-12-22T22:33:01Z",
  "unit": "1 unit = 1% of bankroll",
  "rules": [
   "Spread picks in NFL, NBA and college basketball; one pick per game, including unstaked tracking picks. College football is off the card: forecast and tracked in the ledger only.",
@@ -15,8 +15,8 @@
   "A pick is locked at the line it was first listed with and graded at that line."
  ],
  "evidence": "Stakes require both documented evidence conditions; each pick shows its sport's backtest record and gate. Unstaked picks remain tracked. Historical bucket frequencies are not per-game probabilities.",
- "priced": 68,
- "qualified": 19,
+ "priced": 55,
+ "qualified": 17,
  "stakingGates": {
   "nfl": {
    "passed": false,
@@ -57,28 +57,28 @@
    "requiredLower": 0.524,
    "minimumLiveGames": 100,
    "liveClv": {
-    "count": 761,
-    "meanPts": 0.202365308804205,
-    "totalPts": 154.0,
-    "positiveRate": 0.2706964520367937
+    "count": 766,
+    "meanPts": 0.19843342036553524,
+    "totalPts": 152.0,
+    "positiveRate": 0.27023498694516973
    }
   }
  },
  "totalUnits": 0.0,
  "record": {
-  "days": 40,
-  "wins": 181,
-  "losses": 194,
+  "days": 41,
+  "wins": 182,
+  "losses": 196,
   "pushes": 0,
   "units": -9.564,
   "staked": 32.5,
   "roi": -0.2943,
-  "unstakedGraded": 319,
+  "unstakedGraded": 322,
   "clv": {
-   "count": 376,
-   "meanPts": 0.3497340425531915,
+   "count": 379,
+   "meanPts": 0.3469656992084433,
    "totalPts": 131.5,
-   "positiveRate": 0.3803191489361702
+   "positiveRate": 0.37994722955145116
   }
  },
  "picks": [
@@ -173,12 +173,23 @@
    },
    "note": "model +1.6 vs market -3.5: leans UNH by 5.1 pts (threshold 3.0)",
    "lockedAt": "2026-12-22T09:49:12Z",
-   "status": "started",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-12-22T19:47:27Z"
    },
    "rank": 3,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "clv": {
+    "points": 0.0,
+    "closeLine": 3.5,
+    "source": "last available pre-start ledger snapshot"
+   },
+   "result": {
+    "outcome": "loss",
+    "homeScore": 66,
+    "awayScore": 70,
+    "units": -0.0
+   }
   },
   {
    "id": "ncaab:401918082",
@@ -271,12 +282,23 @@
    },
    "note": "model +9.9 vs market +13.5: leans COLG by 3.6 pts (threshold 3.0)",
    "lockedAt": "2026-12-22T09:49:12Z",
-   "status": "started",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-12-22T19:47:27Z"
    },
    "rank": 8,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "clv": {
+    "points": -1.0,
+    "closeLine": 14.5,
+    "source": "last available pre-start ledger snapshot"
+   },
+   "result": {
+    "outcome": "win",
+    "homeScore": 72,
+    "awayScore": 61,
+    "units": 0.0
+   }
   },
   {
    "id": "ncaab:401925778",
@@ -369,12 +391,23 @@
    },
    "note": "model +6.4 vs market +9.5: leans UTM by 3.1 pts (threshold 3.0)",
    "lockedAt": "2026-12-22T09:49:12Z",
-   "status": "started",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-12-22T19:47:27Z"
    },
    "rank": 9,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "clv": {
+    "points": 1.0,
+    "closeLine": 8.5,
+    "source": "last available pre-start ledger snapshot"
+   },
+   "result": {
+    "outcome": "loss",
+    "homeScore": 98,
+    "awayScore": 79,
+    "units": -0.0
+   }
   },
   {
    "id": "ncaab:401909704",
@@ -424,10 +457,10 @@
     "requiredLower": 0.524,
     "minimumLiveGames": 100,
     "liveClv": {
-     "count": 761,
-     "meanPts": 0.202365308804205,
-     "totalPts": 154.0,
-     "positiveRate": 0.2706964520367937
+     "count": 766,
+     "meanPts": 0.19843342036553524,
+     "totalPts": 152.0,
+     "positiveRate": 0.27023498694516973
     }
    },
    "stakingStatus": "unstaked",
@@ -469,11 +502,11 @@
    "lockedAt": "2026-12-22T09:49:12Z",
    "status": "playable",
    "current": {
-    "checkedAt": "2026-12-22T19:47:27Z",
+    "checkedAt": "2026-12-22T22:45:36Z",
     "line": 21.5,
     "price": -110,
-    "edgePts": 4.02,
-    "lineObservedAt": "2026-12-22T19:38:12Z"
+    "edgePts": 4.05,
+    "lineObservedAt": "2026-12-22T22:32:53Z"
    },
    "rank": 4,
    "originallyListedStakeUnits": 0.0
@@ -526,10 +559,10 @@
     "requiredLower": 0.524,
     "minimumLiveGames": 100,
     "liveClv": {
-     "count": 761,
-     "meanPts": 0.202365308804205,
-     "totalPts": 154.0,
-     "positiveRate": 0.2706964520367937
+     "count": 766,
+     "meanPts": 0.19843342036553524,
+     "totalPts": 152.0,
+     "positiveRate": 0.27023498694516973
     }
    },
    "stakingStatus": "unstaked",
@@ -571,11 +604,11 @@
    "lockedAt": "2026-12-22T09:49:12Z",
    "status": "playable",
    "current": {
-    "checkedAt": "2026-12-22T19:47:27Z",
+    "checkedAt": "2026-12-22T22:45:36Z",
     "line": -7.5,
-    "price": -110,
-    "edgePts": 4.81,
-    "lineObservedAt": "2026-12-22T19:38:12Z"
+    "price": -105,
+    "edgePts": 4.75,
+    "lineObservedAt": "2026-12-22T22:32:53Z"
    },
    "rank": 6,
    "originallyListedStakeUnits": 0.0
@@ -673,11 +706,11 @@
    "lockedAt": "2026-12-22T09:49:12Z",
    "status": "playable",
    "current": {
-    "checkedAt": "2026-12-22T19:47:27Z",
+    "checkedAt": "2026-12-22T22:45:36Z",
     "line": 1.5,
     "price": -113,
     "edgePts": 5.77,
-    "lineObservedAt": "2026-12-22T19:35:13Z"
+    "lineObservedAt": "2026-12-22T22:28:37Z"
    },
    "rank": 2,
    "originallyListedStakeUnits": 0.0
@@ -730,10 +763,10 @@
     "requiredLower": 0.524,
     "minimumLiveGames": 100,
     "liveClv": {
-     "count": 761,
-     "meanPts": 0.202365308804205,
-     "totalPts": 154.0,
-     "positiveRate": 0.2706964520367937
+     "count": 766,
+     "meanPts": 0.19843342036553524,
+     "totalPts": 152.0,
+     "positiveRate": 0.27023498694516973
     }
    },
    "stakingStatus": "unstaked",
@@ -775,11 +808,11 @@
    "lockedAt": "2026-12-22T09:49:12Z",
    "status": "playable",
    "current": {
-    "checkedAt": "2026-12-22T19:47:27Z",
+    "checkedAt": "2026-12-22T22:45:36Z",
     "line": 10.5,
     "price": -110,
-    "edgePts": 4.93,
-    "lineObservedAt": "2026-12-22T19:38:12Z"
+    "edgePts": 4.89,
+    "lineObservedAt": "2026-12-22T22:32:53Z"
    },
    "rank": 5,
    "originallyListedStakeUnits": 0.0
@@ -832,10 +865,10 @@
     "requiredLower": 0.524,
     "minimumLiveGames": 100,
     "liveClv": {
-     "count": 761,
-     "meanPts": 0.202365308804205,
-     "totalPts": 154.0,
-     "positiveRate": 0.2706964520367937
+     "count": 766,
+     "meanPts": 0.19843342036553524,
+     "totalPts": 152.0,
+     "positiveRate": 0.27023498694516973
     }
    },
    "stakingStatus": "unstaked",
@@ -877,11 +910,11 @@
    "lockedAt": "2026-12-22T09:49:12Z",
    "status": "playable",
    "current": {
-    "checkedAt": "2026-12-22T19:47:27Z",
+    "checkedAt": "2026-12-22T22:45:36Z",
     "line": -1.5,
     "price": -101,
-    "edgePts": 3.42,
-    "lineObservedAt": "2026-12-22T19:38:12Z"
+    "edgePts": 3.38,
+    "lineObservedAt": "2026-12-22T22:32:53Z"
    },
    "rank": 1,
    "originallyListedStakeUnits": 0.0
@@ -934,10 +967,10 @@
     "requiredLower": 0.524,
     "minimumLiveGames": 100,
     "liveClv": {
-     "count": 761,
-     "meanPts": 0.202365308804205,
-     "totalPts": 154.0,
-     "positiveRate": 0.2706964520367937
+     "count": 766,
+     "meanPts": 0.19843342036553524,
+     "totalPts": 152.0,
+     "positiveRate": 0.27023498694516973
     }
    },
    "stakingStatus": "unstaked",
@@ -979,11 +1012,11 @@
    "lockedAt": "2026-12-22T09:49:12Z",
    "status": "playable",
    "current": {
-    "checkedAt": "2026-12-22T19:47:27Z",
+    "checkedAt": "2026-12-22T22:45:36Z",
     "line": -3.5,
-    "price": -107,
-    "edgePts": 3.03,
-    "lineObservedAt": "2026-12-22T19:38:12Z"
+    "price": -115,
+    "edgePts": 3.02,
+    "lineObservedAt": "2026-12-22T22:32:53Z"
    },
    "rank": 7,
    "originallyListedStakeUnits": 0.0
@@ -1036,10 +1069,10 @@
     "requiredLower": 0.524,
     "minimumLiveGames": 100,
     "liveClv": {
-     "count": 761,
-     "meanPts": 0.202365308804205,
-     "totalPts": 154.0,
-     "positiveRate": 0.2706964520367937
+     "count": 766,
+     "meanPts": 0.19843342036553524,
+     "totalPts": 152.0,
+     "positiveRate": 0.27023498694516973
     }
    },
    "stakingStatus": "unstaked",
@@ -1081,11 +1114,11 @@
    "lockedAt": "2026-12-22T09:49:12Z",
    "status": "playable",
    "current": {
-    "checkedAt": "2026-12-22T19:47:27Z",
+    "checkedAt": "2026-12-22T22:45:36Z",
     "line": 15.5,
     "price": -118,
-    "edgePts": 8.95,
-    "lineObservedAt": "2026-12-22T19:38:12Z"
+    "edgePts": 9.01,
+    "lineObservedAt": "2026-12-22T22:32:53Z"
    },
    "rank": 10,
    "originallyListedStakeUnits": 0.0
