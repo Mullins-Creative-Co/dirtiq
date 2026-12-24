@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-24T11:14:56Z",
+ "forecastsRefreshedAt": "2026-12-24T11:02:05Z",
+ "unit": "1 unit = 1% of bankroll",
+ "rules": [
+  "Spread picks in NFL, NBA and college basketball; one pick per game, including unstaked tracking picks. College football is off the card: forecast and tracked in the ledger only.",
+  "Staking gate: the lower endpoint of the two-sided 95% Wilson interval for this headline rule (1 to under 4 thresholds, pushes excluded) must exceed 52.4%, AND mean live spread CLV must be positive over at least 100 unique started leaned-side games with closing snapshots. Missing evidence fails closed.",
+  "A game qualifies when the model margin disagrees with the spread by at least the sport's fixed backtest threshold.",
+  "A game is left off when the disagreement is 4 thresholds or more: a gap that wide is a rating or data error, not value.",
+  "Ranked by whether the market-aware model takes the same side, then by the size of the disagreement in threshold units.",
+  "Rank up to 10 NBA and college basketball picks combined, then up to 10 picks from other card sports (20 total); each group is ranked by market-aware agreement and model gap.",
+  "At most 10.0 units in total; each pick stakes 0.5 unit only when its sport passes the evidence gate.",
+  "New picks in passing sports stake 0.5 unit; all other new picks stake zero and are still graded. A failing gate also zeros unstarted picks on the current card; past stakes/results are preserved. One unit is 1% of bankroll.",
+  "A pick is locked at the line it was first listed with and graded at that line."
+ ],
+ "evidence": "Stakes require both documented evidence conditions; each pick shows its sport's backtest record and gate. Unstaked picks remain tracked. Historical bucket frequencies are not per-game probabilities.",
+ "priced": 1,
+ "qualified": 0,
+ "stakingGates": {
+  "nfl": {
+   "passed": false,
+   "backtestWins": 684,
+   "backtestLosses": 704,
+   "coverRate": 0.49279538904899134,
+   "lower95": 0.46655022283339226,
+   "requiredLower": 0.524,
+   "minimumLiveGames": 100,
+   "liveClv": {
+    "count": 39,
+    "meanPts": 0.08974358974358974,
+    "totalPts": 3.5,
+    "positiveRate": 0.10256410256410256
+   }
+  },
+  "nba": {
+   "passed": false,
+   "backtestWins": 1734,
+   "backtestLosses": 1763,
+   "coverRate": 0.49585358879039176,
+   "lower95": 0.4792959793849173,
+   "requiredLower": 0.524,
+   "minimumLiveGames": 100,
+   "liveClv": {
+    "count": 93,
+    "meanPts": 0.0967741935483871,
+    "totalPts": 9.0,
+    "positiveRate": 0.27956989247311825
+   }
+  },
+  "ncaab": {
+   "passed": false,
+   "backtestWins": 5231,
+   "backtestLosses": 5001,
+   "coverRate": 0.5112392494136043,
+   "lower95": 0.5015512135114458,
+   "requiredLower": 0.524,
+   "minimumLiveGames": 100,
+   "liveClv": {
+    "count": 788,
+    "meanPts": 0.20050761421319796,
+    "totalPts": 158.0,
+    "positiveRate": 0.26903553299492383
+   }
+  }
+ },
+ "totalUnits": 0,
+ "record": {
+  "days": 42,
+  "wins": 191,
+  "losses": 203,
+  "pushes": 0,
+  "units": -9.564,
+  "staked": 32.5,
+  "roi": -0.2943,
+  "unstakedGraded": 338,
+  "clv": {
+   "count": 395,
+   "meanPts": 0.3632911392405063,
+   "totalPts": 143.5,
+   "positiveRate": 0.38734177215189874
+  }
+ },
+ "picks": []
+}
