@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-24T11:14:55Z",
+ "generatedAt": "2026-12-24T18:07:12Z",
  "policy": "Experimental player/minute associations, not causal injury values or calibrated betting adjustments. Recent five-game rotation is the reference; existing absences are not charged twice. Uncertain statuses get play/out scenarios, not assigned probabilities. Replacement minutes are redistributed among recent participants up to 48 each; announced starters/minute limits are not verified. Missing reports never mean healthy. A separate experimental injury-adjusted spread/total projection applies listed-out replacement changes when supported. Baseline probabilities, leans, locked cards and stakes stay unchanged.",
  "feeds": {
   "nba": {
    "officialSourceUrl": "https://official.nba.com/nba-injury-report-2026-27-season/",
    "sport": "nba",
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries?limit=1000",
-   "sourcePublishedAt": "2026-12-24T11:14:29Z",
-   "retrievedAt": "2026-12-24T11:14:40Z",
+   "sourcePublishedAt": "2026-12-24T18:06:03Z",
+   "retrievedAt": "2026-12-24T18:07:04Z",
    "coverage": "partial",
    "reason": null,
    "listedPlayers": 108,
@@ -587,6 +587,17 @@
        "stale": false,
        "note": "Left / Groin / Soreness",
        "sourceUrl": "https://www.espn.com/nba/player/_/id/5254165/keaton-wagler"
+      },
+      {
+       "athleteId": "4396907",
+       "name": "Darius Garland",
+       "position": "G",
+       "status": "Day-To-Day",
+       "category": "uncertain",
+       "publishedAt": "2026-12-24T15:59:00Z",
+       "stale": false,
+       "note": "Ankle / Not Specified",
+       "sourceUrl": "https://www.espn.com/nba/player/_/id/4396907/darius-garland"
       }
      ],
      "coverage": "listed",
@@ -766,17 +777,6 @@
        "stale": false,
        "note": "Right / Knee / Surgery",
        "sourceUrl": "https://www.espn.com/nba/player/_/id/4594268/anthony-edwards"
-      },
-      {
-       "athleteId": "3934673",
-       "name": "Donte DiVincenzo",
-       "position": "G",
-       "status": "Out",
-       "category": "out",
-       "publishedAt": "2026-12-20T18:24:00Z",
-       "stale": false,
-       "note": "Right / Achilles / Surgery",
-       "sourceUrl": "https://www.espn.com/nba/player/_/id/3934673/donte-divincenzo"
       },
       {
        "athleteId": "5279133",
@@ -1463,18 +1463,18 @@
      "qbFlag": false
     }
    ],
-   "sourceHash": "84af7927a0eec0582d1dbc6b2e9966d15417c4c375968ea0a8b868b0b65c79ea"
+   "sourceHash": "e2e0bf52a1c429d10191a8cba75a0a6005755de2922983da5c07192f155fc219"
   },
   "nfl": {
    "officialSourceUrl": null,
    "sport": "nfl",
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries?limit=1000",
-   "sourcePublishedAt": "2026-12-24T11:14:35Z",
-   "retrievedAt": "2026-12-24T11:14:40Z",
+   "sourcePublishedAt": "2026-12-24T18:05:57Z",
+   "retrievedAt": "2026-12-24T18:07:04Z",
    "coverage": "partial",
    "reason": null,
    "listedPlayers": 258,
-   "recentPlayers": 248,
+   "recentPlayers": 246,
    "teams": [
     {
      "teamId": "22",
@@ -1617,7 +1617,7 @@
        "position": "RB",
        "status": "Questionable",
        "category": "uncertain",
-       "publishedAt": "2026-12-23T20:09:00Z",
+       "publishedAt": "2026-12-24T17:22:00Z",
        "stale": false,
        "note": "Not Specified / Knee / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4430807/bijan-robinson"
@@ -1749,7 +1749,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T22:49:00Z",
        "stale": false,
-       "note": "Ribs",
+       "note": "Not Specified / Ribs / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/11284/calais-campbell"
       },
       {
@@ -1760,7 +1760,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T22:50:00Z",
        "stale": false,
-       "note": "Wrist",
+       "note": "Not Specified / Wrist / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4908867/ethan-burke"
       },
       {
@@ -1771,7 +1771,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:14:00Z",
        "stale": false,
-       "note": "Concussion",
+       "note": "Not Specified / Concussion / Concussion",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4876132/josh-cuevas"
       },
       {
@@ -1782,7 +1782,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T22:51:00Z",
        "stale": false,
-       "note": "Foot",
+       "note": "Not Specified / Foot / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4878287/keondre-jackson"
       },
       {
@@ -1804,7 +1804,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T22:50:00Z",
        "stale": false,
-       "note": "Groin",
+       "note": "Not Specified / Groin / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4575517/kyle-hamilton"
       },
       {
@@ -1815,7 +1815,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:27:00Z",
        "stale": false,
-       "note": "Concussion",
+       "note": "Not Specified / Concussion / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/3126356/marlon-humphrey"
       },
       {
@@ -1826,7 +1826,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T22:50:00Z",
        "stale": false,
-       "note": "Foot",
+       "note": "Not Specified / Foot / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4683188/mike-green"
       },
       {
@@ -1986,7 +1986,7 @@
        "status": "Injured Reserve",
        "category": "out",
        "publishedAt": "2026-12-17T17:28:00Z",
-       "stale": false,
+       "stale": true,
        "note": "Not Specified / Knee / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4430034/xavier-legette"
       },
@@ -2141,6 +2141,17 @@
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4430065/cedric-johnson"
       },
       {
+       "athleteId": "4401811",
+       "name": "Kyle Dugger",
+       "position": "S",
+       "status": "Out",
+       "category": "out",
+       "publishedAt": "2026-12-24T17:48:00Z",
+       "stale": false,
+       "note": "Not Specified / Ankle / Not Specified",
+       "sourceUrl": "https://www.espn.com/nfl/player/_/id/4401811/kyle-dugger"
+      },
+      {
        "athleteId": "3051746",
        "name": "Oren Burks",
        "position": "LB",
@@ -2170,7 +2181,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-24T00:01:00Z",
        "stale": false,
-       "note": "Heel",
+       "note": "Not Specified / Heel / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4240754/boye-mafe"
       },
       {
@@ -2179,7 +2190,7 @@
        "position": "RB",
        "status": "Questionable",
        "category": "uncertain",
-       "publishedAt": "2026-12-23T20:39:00Z",
+       "publishedAt": "2026-12-24T17:30:00Z",
        "stale": false,
        "note": "Left / Ankle / Sprain",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4362238/chase-brown"
@@ -2205,17 +2216,6 @@
        "stale": false,
        "note": "Not Specified / Ribs / Soreness",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/3915511/joe-burrow"
-      },
-      {
-       "athleteId": "4401811",
-       "name": "Kyle Dugger",
-       "position": "S",
-       "status": "Questionable",
-       "category": "uncertain",
-       "publishedAt": "2026-12-23T22:57:00Z",
-       "stale": false,
-       "note": "Ankle",
-       "sourceUrl": "https://www.espn.com/nfl/player/_/id/4401811/kyle-dugger"
       },
       {
        "athleteId": "3116389",
@@ -2245,7 +2245,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:02:00Z",
        "stale": false,
-       "note": "Knee",
+       "note": "Not Specified / Knee / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/3115485/elgton-jenkins"
       },
       {
@@ -2256,7 +2256,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:02:00Z",
        "stale": false,
-       "note": "Hip",
+       "note": "Not Specified / Hip / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4837186/emmanuel-mcneil-warren"
       },
       {
@@ -2267,7 +2267,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:04:00Z",
        "stale": false,
-       "note": "Knee",
+       "note": "Not Specified / Knee / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4578085/jared-verse"
       },
       {
@@ -2287,9 +2287,9 @@
        "position": "WR",
        "status": "Questionable",
        "category": "uncertain",
-       "publishedAt": "2026-12-23T23:03:00Z",
+       "publishedAt": "2026-12-24T16:22:00Z",
        "stale": false,
-       "note": "Quadriceps",
+       "note": "Not Specified / Quadriceps / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4613104/malachi-corley"
       },
       {
@@ -2300,7 +2300,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:01:00Z",
        "stale": false,
-       "note": "Neck",
+       "note": "Not Specified / Neck / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/3040471/maliek-collins"
       },
       {
@@ -2311,7 +2311,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:03:00Z",
        "stale": false,
-       "note": "Shin",
+       "note": "Not Specified / Shin / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4873232/mason-graham"
       },
       {
@@ -2333,7 +2333,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:03:00Z",
        "stale": false,
-       "note": "Hamstring",
+       "note": "Not Specified / Hamstring / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4695783/myles-harden"
       },
       {
@@ -2366,7 +2366,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:04:00Z",
        "stale": false,
-       "note": "Knee",
+       "note": "Not Specified / Knee / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4567242/sam-williams"
       },
       {
@@ -2501,11 +2501,11 @@
        "athleteId": "2612151",
        "name": "Alex Singleton",
        "position": "LB",
-       "status": "Questionable",
-       "category": "uncertain",
-       "publishedAt": "2026-12-20T23:56:00Z",
+       "status": "Out",
+       "category": "out",
+       "publishedAt": "2026-12-24T17:15:00Z",
        "stale": false,
-       "note": "Not Specified / Ankle / Not Specified",
+       "note": "Not Specified / Ankle / Surgery",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/2612151/alex-singleton"
       },
       {
@@ -2516,7 +2516,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:20:00Z",
        "stale": false,
-       "note": "Illness",
+       "note": "Not Specified / Illness / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/3894915/dj-jones"
       },
       {
@@ -2538,7 +2538,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:20:00Z",
        "stale": false,
-       "note": "Illness",
+       "note": "Not Specified / Illness / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4039064/malcolm-roach"
       },
       {
@@ -2560,7 +2560,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:20:00Z",
        "stale": false,
-       "note": "Illness",
+       "note": "Not Specified / Illness / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4683535/tyler-onyedim"
       }
      ],
@@ -2753,7 +2753,7 @@
        "status": "Injured Reserve",
        "category": "out",
        "publishedAt": "2026-12-17T16:58:00Z",
-       "stale": false,
+       "stale": true,
        "note": "Left / Knee - MCL / Surgery",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4572680/tucker-kraft"
       },
@@ -2963,6 +2963,17 @@
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4058825/grover-stewart"
       },
       {
+       "athleteId": "4682909",
+       "name": "Justin Walley",
+       "position": "CB",
+       "status": "Out",
+       "category": "out",
+       "publishedAt": "2026-12-24T17:49:00Z",
+       "stale": false,
+       "note": "Not Specified / Concussion / Concussion",
+       "sourceUrl": "https://www.espn.com/nfl/player/_/id/4682909/justin-walley"
+      },
+      {
        "athleteId": "4362523",
        "name": "Will Mallory",
        "position": "TE",
@@ -2983,17 +2994,6 @@
        "stale": false,
        "note": "Not Specified / Knee / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4429684/anthony-gould"
-      },
-      {
-       "athleteId": "4682909",
-       "name": "Justin Walley",
-       "position": "CB",
-       "status": "Questionable",
-       "category": "uncertain",
-       "publishedAt": "2026-12-20T19:09:00Z",
-       "stale": false,
-       "note": "Not Specified / Concussion / Concussion",
-       "sourceUrl": "https://www.espn.com/nfl/player/_/id/4682909/justin-walley"
       }
      ],
      "coverage": "listed",
@@ -3023,7 +3023,7 @@
        "category": "out",
        "publishedAt": "2026-12-24T00:43:00Z",
        "stale": false,
-       "note": "Not Specified / Upper Body / Not Specified",
+       "note": "Not Specified / Oblique / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/5121433/zach-durfee"
       },
       {
@@ -3109,7 +3109,7 @@
        "position": "WR",
        "status": "Questionable",
        "category": "uncertain",
-       "publishedAt": "2026-12-23T21:26:00Z",
+       "publishedAt": "2026-12-24T17:35:00Z",
        "stale": false,
        "note": "Not Specified / Thumb / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4685415/travis-hunter"
@@ -3175,7 +3175,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:16:00Z",
        "stale": false,
-       "note": "Knee",
+       "note": "Not Specified / Knee / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4040432/ljarius-sneed"
       },
       {
@@ -3217,7 +3217,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:24:00Z",
        "stale": false,
-       "note": "Knee",
+       "note": "Not Specified / Knee / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/3045172/folorunso-fatukasi"
       },
       {
@@ -3228,7 +3228,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:24:00Z",
        "stale": false,
-       "note": "Back",
+       "note": "Not Specified / Back / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4043169/jeremy-chinn"
       },
       {
@@ -3427,9 +3427,9 @@
        "athleteId": "4241802",
        "name": "Jalen Reagor",
        "position": "WR",
-       "status": "Questionable",
+       "status": "Doubtful",
        "category": "uncertain",
-       "publishedAt": "2026-12-21T19:59:00Z",
+       "publishedAt": "2026-12-24T16:07:00Z",
        "stale": false,
        "note": "Not Specified / Groin / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4241802/jalen-reagor"
@@ -3440,7 +3440,7 @@
        "position": "RB",
        "status": "Questionable",
        "category": "uncertain",
-       "publishedAt": "2026-12-23T16:55:00Z",
+       "publishedAt": "2026-12-24T15:59:00Z",
        "stale": false,
        "note": "Not Specified / Shoulder / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4682745/jaylen-wright"
@@ -3464,7 +3464,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T22:41:00Z",
        "stale": false,
-       "note": "Knee",
+       "note": "Not Specified / Knee / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4360488/juju-brents"
       },
       {
@@ -3473,7 +3473,7 @@
        "position": "RB",
        "status": "Questionable",
        "category": "uncertain",
-       "publishedAt": "2026-12-23T16:46:00Z",
+       "publishedAt": "2026-12-24T15:46:00Z",
        "stale": false,
        "note": "Left / Ankle / Soreness",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4711533/ollie-gordon-ii"
@@ -3486,7 +3486,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T22:41:00Z",
        "stale": false,
-       "note": "Neck",
+       "note": "Not Specified / Neck / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/3932335/zayne-anderson"
       }
      ],
@@ -3870,7 +3870,7 @@
        "position": "LB",
        "status": "Questionable",
        "category": "uncertain",
-       "publishedAt": "2026-12-23T23:44:00Z",
+       "publishedAt": "2026-12-24T15:57:00Z",
        "stale": false,
        "note": "Not Specified / Hamstring / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4685248/david-bailey"
@@ -3881,7 +3881,7 @@
        "position": "G",
        "status": "Questionable",
        "category": "uncertain",
-       "publishedAt": "2026-12-20T21:51:00Z",
+       "publishedAt": "2026-12-24T16:23:00Z",
        "stale": false,
        "note": "Not Specified / Knee / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4243375/dylan-parham"
@@ -3894,7 +3894,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T22:20:00Z",
        "stale": false,
-       "note": "Ankle",
+       "note": "Not Specified / Ankle / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/3117255/harrison-phillips"
       },
       {
@@ -3903,9 +3903,9 @@
        "position": "TE",
        "status": "Questionable",
        "category": "uncertain",
-       "publishedAt": "2026-12-23T01:45:00Z",
+       "publishedAt": "2026-12-24T16:11:00Z",
        "stale": false,
-       "note": "Elbow",
+       "note": "Not Specified / Elbow / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4361372/jeremy-ruckert"
       }
      ],
@@ -4185,7 +4185,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-24T02:27:00Z",
        "stale": false,
-       "note": "Knee",
+       "note": "Not Specified / Knee / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/5092959/dominick-puni"
       },
       {
@@ -4207,7 +4207,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-24T02:26:00Z",
        "stale": false,
-       "note": "Knee",
+       "note": "Not Specified / Knee / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/3057524/siran-neal"
       },
       {
@@ -4218,7 +4218,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-24T02:27:00Z",
        "stale": false,
-       "note": "Shoulder",
+       "note": "Not Specified / Shoulder / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4565200/upton-stout"
       }
      ],
@@ -4355,7 +4355,7 @@
        "position": "RB",
        "status": "Doubtful",
        "category": "uncertain",
-       "publishedAt": "2026-12-23T17:15:00Z",
+       "publishedAt": "2026-12-24T17:07:00Z",
        "stale": false,
        "note": "Not Specified / Personal / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4596448/bucky-irving"
@@ -4467,6 +4467,17 @@
      "name": "Washington Commanders",
      "players": [
       {
+       "athleteId": "3929865",
+       "name": "Charles Omenihu",
+       "position": "DE",
+       "status": "Out",
+       "category": "out",
+       "publishedAt": "2026-12-24T17:39:00Z",
+       "stale": false,
+       "note": "Not Specified / Calf / Not Specified",
+       "sourceUrl": "https://www.espn.com/nfl/player/_/id/3929865/charles-omenihu"
+      },
+      {
        "athleteId": "5081335",
        "name": "Drew Stevens",
        "position": "PK",
@@ -4476,6 +4487,28 @@
        "stale": false,
        "note": "Not Specified / Hamstring / Strain",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/5081335/drew-stevens"
+      },
+      {
+       "athleteId": "4360378",
+       "name": "Quan Martin",
+       "position": "S",
+       "status": "Out",
+       "category": "out",
+       "publishedAt": "2026-12-24T17:39:00Z",
+       "stale": false,
+       "note": "Not Specified / Groin / Not Specified",
+       "sourceUrl": "https://www.espn.com/nfl/player/_/id/4360378/quan-martin"
+      },
+      {
+       "athleteId": "4567156",
+       "name": "Treylon Burks",
+       "position": "WR",
+       "status": "Out",
+       "category": "out",
+       "publishedAt": "2026-12-24T17:44:00Z",
+       "stale": false,
+       "note": "Not Specified / Quadriceps / Not Specified",
+       "sourceUrl": "https://www.espn.com/nfl/player/_/id/4567156/treylon-burks"
       },
       {
        "athleteId": "4239694",
@@ -4498,17 +4531,6 @@
        "stale": false,
        "note": "Right / Knee / Surgery",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/5081432/antonio-williams"
-      },
-      {
-       "athleteId": "3929865",
-       "name": "Charles Omenihu",
-       "position": "DE",
-       "status": "Questionable",
-       "category": "uncertain",
-       "publishedAt": "2026-12-22T12:23:00Z",
-       "stale": false,
-       "note": "Not Specified / Calf / Not Specified",
-       "sourceUrl": "https://www.espn.com/nfl/player/_/id/3929865/charles-omenihu"
       },
       {
        "athleteId": "2980080",
@@ -4555,17 +4577,6 @@
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4242205/klavon-chaisson"
       },
       {
-       "athleteId": "4360378",
-       "name": "Quan Martin",
-       "position": "S",
-       "status": "Doubtful",
-       "category": "uncertain",
-       "publishedAt": "2026-12-22T00:30:00Z",
-       "stale": false,
-       "note": "Not Specified / Groin / Not Specified",
-       "sourceUrl": "https://www.espn.com/nfl/player/_/id/4360378/quan-martin"
-      },
-      {
        "athleteId": "4262199",
        "name": "Sam Cosmi",
        "position": "G",
@@ -4586,60 +4597,49 @@
        "stale": false,
        "note": "Not Specified / Knee / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/2976212/stefon-diggs"
-      },
-      {
-       "athleteId": "4567156",
-       "name": "Treylon Burks",
-       "position": "WR",
-       "status": "Doubtful",
-       "category": "uncertain",
-       "publishedAt": "2026-12-23T17:25:00Z",
-       "stale": false,
-       "note": "Not Specified / Quadriceps / Not Specified",
-       "sourceUrl": "https://www.espn.com/nfl/player/_/id/4567156/treylon-burks"
       }
      ],
      "coverage": "listed",
      "qbFlag": false
     }
    ],
-   "sourceHash": "080c12953de651b5278f1ff615294b7449144a061bffac55621fad671157d2ca"
+   "sourceHash": "d1ed17f05351b8a8593d4d06ac0715dabf1346ed71ca0e0452199478d390a167"
   },
   "ncaab": {
    "officialSourceUrl": null,
    "sport": "ncaab",
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/injuries?limit=1000",
-   "sourcePublishedAt": "2026-12-24T11:14:23Z",
-   "retrievedAt": "2026-12-24T11:14:40Z",
+   "sourcePublishedAt": "2026-12-24T18:04:30Z",
+   "retrievedAt": "2026-12-24T18:07:04Z",
    "coverage": "unavailable",
    "reason": "No current player reports in this feed; absence of entries does not mean healthy.",
    "listedPlayers": 0,
    "recentPlayers": 0,
    "teams": [],
-   "sourceHash": "863abf228c608d9b962e84fc998b886e75250df5fdb144e0f2592e2f2a554c39"
+   "sourceHash": "a34b6c1f4568c2139bf78c7c43f6a5de32db07837315b1142a91f0e6710655b1"
   },
   "ncaaf": {
    "officialSourceUrl": null,
    "sport": "ncaaf",
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/injuries?limit=1000",
-   "sourcePublishedAt": "2026-12-24T11:14:25Z",
-   "retrievedAt": "2026-12-24T11:14:40Z",
+   "sourcePublishedAt": "2026-12-24T17:27:55Z",
+   "retrievedAt": "2026-12-24T18:07:04Z",
    "coverage": "unavailable",
    "reason": "No current player reports in this feed; absence of entries does not mean healthy.",
    "listedPlayers": 1,
    "recentPlayers": 0,
    "teams": [],
-   "sourceHash": "8aa6b065ed00e1c13356dbd60efa0c08c1f9e6a115e8697197003249c79a97fc"
+   "sourceHash": "f5b88c956861434a22a262cddd94043a20a537227d629ea8cb058c96a63d4dcd"
   }
  },
  "model": {
   "totalVersion": "nba-total-minute-ridge-v1",
   "version": "nba-minute-ridge-v1",
-  "trainedThrough": "2026-12-23T11:30:00+00:00",
-  "trainingGames": 2634,
+  "trainedThrough": "2026-12-24T11:30:00+00:00",
+  "trainingGames": 2649,
   "playerPenalty": 100.0,
   "teamPenalty": 10.0,
-  "sourceHash": "4630f51d20a8af538d87fe71d56bf1ae6525a73281dbcc8327f6f92f9ed97509",
+  "sourceHash": "82cbcf489898737304adf23ced9402b99daa70348e2d602db56f5ae4799ce96e",
   "sources": [
    {
     "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2025.parquet",
@@ -4653,8 +4653,8 @@
    },
    {
     "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
-    "sha256": "ad8efea3a9ba14d83dd3b3aeba28d838dde0b393b8b80c5368debd095d2fd31f",
-    "retrievedAt": "2026-12-24T11:14:41Z"
+    "sha256": "80a1c4ec1a216971fc366bdafdb90fa153094742b4228fccfbbfba358e566337",
+    "retrievedAt": "2026-12-24T18:07:05Z"
    }
   ],
   "validation": {
@@ -4671,15 +4671,15 @@
    "home": "NY",
    "away": "SA",
    "startsAt": "2026-12-25T17:00:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": -2.34,
    "baselineTotal": 212.9,
    "marketTotal": 214.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T10:57:49Z",
+   "baselineForecastAt": "2026-12-24T17:56:15Z",
    "marketHomeMargin": -4.5,
-   "marketObservedAt": "2026-12-24T10:57:47Z",
+   "marketObservedAt": "2026-12-24T17:56:09Z",
    "book": "ESPN multi-book median",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries?limit=1000",
@@ -4688,20 +4688,20 @@
      "coverage": "scenario",
      "reason": null,
      "baselineGames": 5,
-     "baselineThrough": "2026-12-22T08:00:00+00:00",
-     "outMinutes": 21.5,
+     "baselineThrough": "2026-12-24T08:30:00+00:00",
+     "outMinutes": 14.2,
      "uncertainMinutes": 0,
      "points": {
-      "listedOut": -0.207,
-      "allUncertainOut": -0.207,
-      "min": -0.207,
-      "max": -0.207,
+      "listedOut": -0.268,
+      "allUncertainOut": -0.268,
+      "min": -0.268,
+      "max": -0.268,
       "scenarios": 1
      },
      "totalPoints": {
-      "listedOut": 0.099,
-      "min": 0.099,
-      "max": 0.099,
+      "listedOut": 0.174,
+      "min": 0.174,
+      "max": 0.174,
       "scenarios": 1
      },
      "players": [
@@ -4729,8 +4729,8 @@
        "stale": false,
        "note": "Right / Calf",
        "sourceUrl": "https://www.espn.com/nba/player/_/id/3914044/landry-shamet",
-       "baselineMinutes": 17.8,
-       "impactPointsIfOut": -0.145,
+       "baselineMinutes": 12.6,
+       "impactPointsIfOut": -0.221,
        "contradictedByAppearance": false
       },
       {
@@ -4757,8 +4757,8 @@
        "stale": false,
        "note": "Left / Calf / Strain",
        "sourceUrl": "https://www.espn.com/nba/player/_/id/5289900/mohamed-diawara",
-       "baselineMinutes": 3.8,
-       "impactPointsIfOut": -0.036,
+       "baselineMinutes": 1.6,
+       "impactPointsIfOut": -0.02,
        "contradictedByAppearance": false
       }
      ],
@@ -4770,7 +4770,7 @@
      "coverage": "partial",
      "reason": "Insufficient player/replacement history or too many unresolved combinations.",
      "baselineGames": 5,
-     "baselineThrough": "2026-12-22T09:00:00+00:00",
+     "baselineThrough": "2026-12-24T08:30:00+00:00",
      "outMinutes": 0,
      "uncertainMinutes": 0.4,
      "points": null,
@@ -4853,7 +4853,7 @@
     "baselineHomeMargin": -2.34,
     "baselineHomeSpread": 2.34,
     "baselineTotal": 212.9,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "Both teams need complete current status and replacement evidence.",
@@ -4872,15 +4872,15 @@
    "home": "BOS",
    "away": "MIA",
    "startsAt": "2026-12-25T19:30:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": 9.02,
    "baselineTotal": 224.8,
    "marketTotal": 227.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T10:57:49Z",
+   "baselineForecastAt": "2026-12-24T17:56:15Z",
    "marketHomeMargin": 6.5,
-   "marketObservedAt": "2026-12-24T10:57:47Z",
+   "marketObservedAt": "2026-12-24T17:56:09Z",
    "book": "ESPN multi-book median",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries?limit=1000",
@@ -4889,20 +4889,20 @@
      "coverage": "scenario",
      "reason": null,
      "baselineGames": 5,
-     "baselineThrough": "2026-12-21T09:00:00+00:00",
-     "outMinutes": 0.6,
+     "baselineThrough": "2026-12-24T08:30:00+00:00",
+     "outMinutes": 0,
      "uncertainMinutes": 0,
      "points": {
-      "listedOut": 0.006,
-      "allUncertainOut": 0.006,
-      "min": 0.006,
-      "max": 0.006,
+      "listedOut": 0,
+      "allUncertainOut": 0,
+      "min": 0,
+      "max": 0,
       "scenarios": 1
      },
      "totalPoints": {
-      "listedOut": -0.002,
-      "min": -0.002,
-      "max": -0.002,
+      "listedOut": 0,
+      "min": 0,
+      "max": 0,
       "scenarios": 1
      },
      "players": [
@@ -4916,8 +4916,8 @@
        "stale": false,
        "note": "Teeth / Surgery",
        "sourceUrl": "https://www.espn.com/nba/player/_/id/4702745/amari-williams",
-       "baselineMinutes": 0.6,
-       "impactPointsIfOut": 0.006,
+       "baselineMinutes": 0.0,
+       "impactPointsIfOut": 0,
        "contradictedByAppearance": false
       }
      ],
@@ -4952,7 +4952,7 @@
     "baselineHomeMargin": 9.02,
     "baselineHomeSpread": -9.02,
     "baselineTotal": 224.8,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "Both teams need complete current status and replacement evidence.",
@@ -4971,24 +4971,24 @@
    "home": "LAL",
    "away": "PHI",
    "startsAt": "2026-12-25T22:00:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": 6.71,
    "baselineTotal": 223.3,
-   "marketTotal": 223.5,
+   "marketTotal": 222.5,
    "totalChange": {
-    "min": 0.581,
-    "max": 1.55,
-    "listedOut": 1.55
+    "min": 0.225,
+    "max": 1.278,
+    "listedOut": 1.278
    },
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T10:57:49Z",
+   "baselineForecastAt": "2026-12-24T17:56:15Z",
    "marketHomeMargin": 3.5,
-   "marketObservedAt": "2026-12-24T10:57:47Z",
+   "marketObservedAt": "2026-12-24T17:56:09Z",
    "book": "ESPN multi-book median",
    "homeMarginChange": {
-    "min": 0.329,
-    "max": 0.429,
-    "listedOut": 0.429
+    "min": 0.627,
+    "max": 0.867,
+    "listedOut": 0.867
    },
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries?limit=1000",
    "contexts": {
@@ -4996,19 +4996,19 @@
      "coverage": "scenario",
      "reason": null,
      "baselineGames": 5,
-     "baselineThrough": "2026-12-22T11:00:00+00:00",
+     "baselineThrough": "2026-12-24T11:00:00+00:00",
      "outMinutes": 0,
-     "uncertainMinutes": 21.5,
+     "uncertainMinutes": 26.3,
      "points": {
       "listedOut": 0,
-      "allUncertainOut": -0.1,
-      "min": -0.1,
+      "allUncertainOut": -0.24,
+      "min": -0.24,
       "max": 0,
       "scenarios": 2
      },
      "totalPoints": {
       "listedOut": 0,
-      "min": -0.969,
+      "min": -1.053,
       "max": 0,
       "scenarios": 2
      },
@@ -5023,8 +5023,8 @@
        "stale": false,
        "note": "Right / Quadriceps / Bruise",
        "sourceUrl": "https://www.espn.com/nba/player/_/id/3945274/luka-doncic",
-       "baselineMinutes": 21.5,
-       "impactPointsIfOut": -0.1,
+       "baselineMinutes": 26.3,
+       "impactPointsIfOut": -0.24,
        "contradictedByAppearance": false
       }
      ],
@@ -5036,20 +5036,20 @@
      "coverage": "scenario",
      "reason": null,
      "baselineGames": 5,
-     "baselineThrough": "2026-12-22T08:00:00+00:00",
-     "outMinutes": 57.4,
+     "baselineThrough": "2026-12-24T08:30:00+00:00",
+     "outMinutes": 45.7,
      "uncertainMinutes": 0,
      "points": {
-      "listedOut": -0.429,
-      "allUncertainOut": -0.429,
-      "min": -0.429,
-      "max": -0.429,
+      "listedOut": -0.867,
+      "allUncertainOut": -0.867,
+      "min": -0.867,
+      "max": -0.867,
       "scenarios": 1
      },
      "totalPoints": {
-      "listedOut": 1.55,
-      "min": 1.55,
-      "max": 1.55,
+      "listedOut": 1.278,
+      "min": 1.278,
+      "max": 1.278,
       "scenarios": 1
      },
      "players": [
@@ -5077,8 +5077,8 @@
        "stale": false,
        "note": "Left / Ankle / Sprain",
        "sourceUrl": "https://www.espn.com/nba/player/_/id/3059318/joel-embiid",
-       "baselineMinutes": 24.3,
-       "impactPointsIfOut": -0.668,
+       "baselineMinutes": 19.0,
+       "impactPointsIfOut": -0.708,
        "contradictedByAppearance": false
       },
       {
@@ -5091,8 +5091,8 @@
        "stale": false,
        "note": "Back",
        "sourceUrl": "https://www.espn.com/nba/player/_/id/1966/lebron-james",
-       "baselineMinutes": 33.1,
-       "impactPointsIfOut": 0.284,
+       "baselineMinutes": 26.7,
+       "impactPointsIfOut": -0.09,
        "contradictedByAppearance": false
       }
      ],
@@ -5106,23 +5106,23 @@
    "injuryAdjustedProjection": {
     "status": "applied",
     "experimental": true,
-    "homeMargin": 7.14,
-    "homeSpread": -7.14,
-    "total": 224.85,
-    "marginChange": 0.429,
-    "totalChange": 1.55,
+    "homeMargin": 7.58,
+    "homeSpread": -7.58,
+    "total": 224.58,
+    "marginChange": 0.867,
+    "totalChange": 1.278,
     "homeMarginRange": [
-     7.04,
-     7.14
+     7.34,
+     7.58
     ],
     "totalRange": [
-     223.88,
-     224.85
+     223.53,
+     224.58
     ],
     "baselineHomeMargin": 6.71,
     "baselineHomeSpread": -6.71,
     "baselineTotal": 223.3,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "Listed-out replacement scenario applied; unresolved players retain reference minutes in the point estimate. Ranges include their play/out scenarios. Not a validated betting probability.",
@@ -5141,15 +5141,15 @@
    "home": "MIN",
    "away": "OKC",
    "startsAt": "2026-12-26T01:00:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": 3.01,
    "baselineTotal": 221.9,
    "marketTotal": 225.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T10:57:49Z",
+   "baselineForecastAt": "2026-12-24T17:56:15Z",
    "marketHomeMargin": 5.5,
-   "marketObservedAt": "2026-12-24T10:57:47Z",
+   "marketObservedAt": "2026-12-24T17:56:09Z",
    "book": "ESPN multi-book median",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries?limit=1000",
@@ -5158,7 +5158,7 @@
      "coverage": "partial",
      "reason": "Unresolved/stale identity or status: Joan Beringer",
      "baselineGames": 5,
-     "baselineThrough": "2026-12-22T09:00:00+00:00",
+     "baselineThrough": "2026-12-24T09:00:00+00:00",
      "outMinutes": 4.8,
      "uncertainMinutes": 0,
      "points": null,
@@ -5174,20 +5174,6 @@
        "stale": false,
        "note": "Right / Knee / Surgery",
        "sourceUrl": "https://www.espn.com/nba/player/_/id/4594268/anthony-edwards",
-       "baselineMinutes": 0.0,
-       "impactPointsIfOut": 0,
-       "contradictedByAppearance": false
-      },
-      {
-       "athleteId": "3934673",
-       "name": "Donte DiVincenzo",
-       "position": "G",
-       "status": "Out",
-       "category": "out",
-       "publishedAt": "2026-12-20T18:24:00Z",
-       "stale": false,
-       "note": "Right / Achilles / Surgery",
-       "sourceUrl": "https://www.espn.com/nba/player/_/id/3934673/donte-divincenzo",
        "baselineMinutes": 0.0,
        "impactPointsIfOut": 0,
        "contradictedByAppearance": false
@@ -5229,20 +5215,20 @@
      "coverage": "scenario",
      "reason": null,
      "baselineGames": 5,
-     "baselineThrough": "2026-12-23T09:00:00+00:00",
-     "outMinutes": 33.3,
+     "baselineThrough": "2026-12-24T09:00:00+00:00",
+     "outMinutes": 17.3,
      "uncertainMinutes": 0,
      "points": {
-      "listedOut": -0.809,
-      "allUncertainOut": -0.809,
-      "min": -0.809,
-      "max": -0.809,
+      "listedOut": -0.38,
+      "allUncertainOut": -0.38,
+      "min": -0.38,
+      "max": -0.38,
       "scenarios": 1
      },
      "totalPoints": {
-      "listedOut": 0.406,
-      "min": 0.406,
-      "max": 0.406,
+      "listedOut": 0.053,
+      "min": 0.053,
+      "max": 0.053,
       "scenarios": 1
      },
      "players": [
@@ -5256,8 +5242,8 @@
        "stale": false,
        "note": "Left / Knee",
        "sourceUrl": "https://www.espn.com/nba/player/_/id/4900671/ajay-mitchell",
-       "baselineMinutes": 15.2,
-       "impactPointsIfOut": -0.355,
+       "baselineMinutes": 8.2,
+       "impactPointsIfOut": -0.18,
        "contradictedByAppearance": false
       },
       {
@@ -5270,8 +5256,8 @@
        "stale": false,
        "note": "Left / Ankle / Sprain",
        "sourceUrl": "https://www.espn.com/nba/player/_/id/2991350/alex-caruso",
-       "baselineMinutes": 7.6,
-       "impactPointsIfOut": -0.173,
+       "baselineMinutes": 1.6,
+       "impactPointsIfOut": -0.034,
        "contradictedByAppearance": false
       },
       {
@@ -5326,8 +5312,8 @@
        "stale": false,
        "note": "Illness",
        "sourceUrl": "https://www.espn.com/nba/player/_/id/4432823/jaylin-williams",
-       "baselineMinutes": 10.6,
-       "impactPointsIfOut": -0.111,
+       "baselineMinutes": 7.6,
+       "impactPointsIfOut": -0.078,
        "contradictedByAppearance": false
       },
       {
@@ -5365,7 +5351,7 @@
     "baselineHomeMargin": 3.01,
     "baselineHomeSpread": -3.01,
     "baselineTotal": 221.9,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "Both teams need complete current status and replacement evidence.",
@@ -5384,24 +5370,24 @@
    "home": "GS",
    "away": "DEN",
    "startsAt": "2026-12-26T03:30:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": -1.22,
    "baselineTotal": 229.1,
    "marketTotal": 235.5,
    "totalChange": {
-    "min": 0.213,
-    "max": 0.213,
-    "listedOut": 0.213
+    "min": 0.115,
+    "max": 0.115,
+    "listedOut": 0.115
    },
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T10:57:49Z",
+   "baselineForecastAt": "2026-12-24T17:56:15Z",
    "marketHomeMargin": -2.5,
-   "marketObservedAt": "2026-12-24T10:57:47Z",
+   "marketObservedAt": "2026-12-24T17:56:09Z",
    "book": "ESPN multi-book median",
    "homeMarginChange": {
-    "min": -0.261,
-    "max": -0.261,
-    "listedOut": -0.261
+    "min": -0.23,
+    "max": -0.23,
+    "listedOut": -0.23
    },
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries?limit=1000",
    "contexts": {
@@ -5409,20 +5395,20 @@
      "coverage": "scenario",
      "reason": null,
      "baselineGames": 5,
-     "baselineThrough": "2026-12-23T11:30:00+00:00",
-     "outMinutes": 5.0,
+     "baselineThrough": "2026-12-24T11:30:00+00:00",
+     "outMinutes": 0,
      "uncertainMinutes": 0,
      "points": {
-      "listedOut": 0.007,
-      "allUncertainOut": 0.007,
-      "min": 0.007,
-      "max": 0.007,
+      "listedOut": 0,
+      "allUncertainOut": 0,
+      "min": 0,
+      "max": 0,
       "scenarios": 1
      },
      "totalPoints": {
-      "listedOut": 0.077,
-      "min": 0.077,
-      "max": 0.077,
+      "listedOut": 0,
+      "min": 0,
+      "max": 0,
       "scenarios": 1
      },
      "players": [
@@ -5436,8 +5422,8 @@
        "stale": false,
        "note": "Left / Knee / Soreness",
        "sourceUrl": "https://www.espn.com/nba/player/_/id/4066436/deanthony-melton",
-       "baselineMinutes": 5.0,
-       "impactPointsIfOut": 0.007,
+       "baselineMinutes": 0.0,
+       "impactPointsIfOut": 0,
        "contradictedByAppearance": false
       },
       {
@@ -5491,20 +5477,20 @@
      "coverage": "scenario",
      "reason": null,
      "baselineGames": 5,
-     "baselineThrough": "2026-12-22T11:30:00+00:00",
-     "outMinutes": 14.6,
+     "baselineThrough": "2026-12-24T11:00:00+00:00",
+     "outMinutes": 10.2,
      "uncertainMinutes": 0,
      "points": {
-      "listedOut": 0.268,
-      "allUncertainOut": 0.268,
-      "min": 0.268,
-      "max": 0.268,
+      "listedOut": 0.23,
+      "allUncertainOut": 0.23,
+      "min": 0.23,
+      "max": 0.23,
       "scenarios": 1
      },
      "totalPoints": {
-      "listedOut": 0.136,
-      "min": 0.136,
-      "max": 0.136,
+      "listedOut": 0.115,
+      "min": 0.115,
+      "max": 0.115,
       "scenarios": 1
      },
      "players": [
@@ -5518,8 +5504,8 @@
        "stale": false,
        "note": "Right / Thumb / Sprain",
        "sourceUrl": "https://www.espn.com/nba/player/_/id/4698719/trevon-brazile",
-       "baselineMinutes": 14.6,
-       "impactPointsIfOut": 0.268,
+       "baselineMinutes": 10.2,
+       "impactPointsIfOut": 0.23,
        "contradictedByAppearance": false
       }
      ],
@@ -5533,23 +5519,249 @@
    "injuryAdjustedProjection": {
     "status": "applied",
     "experimental": true,
-    "homeMargin": -1.48,
-    "homeSpread": 1.48,
-    "total": 229.31,
-    "marginChange": -0.261,
-    "totalChange": 0.213,
+    "homeMargin": -1.45,
+    "homeSpread": 1.45,
+    "total": 229.22,
+    "marginChange": -0.23,
+    "totalChange": 0.115,
     "homeMarginRange": [
-     -1.48,
-     -1.48
+     -1.45,
+     -1.45
     ],
     "totalRange": [
-     229.31,
-     229.31
+     229.22,
+     229.22
     ],
     "baselineHomeMargin": -1.22,
     "baselineHomeSpread": 1.22,
     "baselineTotal": 229.1,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
+    "method": "nba-minute-ridge-v1",
+    "totalMethod": "nba-total-minute-ridge-v1",
+    "reason": "Listed-out replacement scenario applied; unresolved players retain reference minutes in the point estimate. Ranges include their play/out scenarios. Not a validated betting probability.",
+    "validation": {
+     "marginGames": 198,
+     "baselineMae": 10.628131313131313,
+     "adjustedMae": 10.666454545454545,
+     "totalGames": 189
+    }
+   }
+  },
+  {
+   "id": "nba:401910187",
+   "sport": "nba",
+   "gameId": "401910187",
+   "home": "WSH",
+   "away": "POR",
+   "startsAt": "2026-12-26T18:00:00Z",
+   "asOf": "2026-12-24T18:07:12Z",
+   "baselineHomeMargin": -5.27,
+   "baselineTotal": 223.9,
+   "marketTotal": null,
+   "totalChange": {
+    "min": 0.16,
+    "max": 0.16,
+    "listedOut": 0.16
+   },
+   "totalModelVersion": "nba-total-minute-ridge-v1",
+   "baselineForecastAt": "2026-12-24T17:56:15Z",
+   "marketHomeMargin": null,
+   "marketObservedAt": "2026-12-24T17:56:09Z",
+   "book": "ESPN multi-book median",
+   "homeMarginChange": {
+    "min": -1.481,
+    "max": -1.481,
+    "listedOut": -1.481
+   },
+   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries?limit=1000",
+   "contexts": {
+    "home": {
+     "coverage": "scenario",
+     "reason": null,
+     "baselineGames": 5,
+     "baselineThrough": "2026-12-24T08:00:00+00:00",
+     "outMinutes": 21.2,
+     "uncertainMinutes": 0,
+     "points": {
+      "listedOut": -0.85,
+      "allUncertainOut": -0.85,
+      "min": -0.85,
+      "max": -0.85,
+      "scenarios": 1
+     },
+     "totalPoints": {
+      "listedOut": 0.416,
+      "min": 0.416,
+      "max": 0.416,
+      "scenarios": 1
+     },
+     "players": [
+      {
+       "athleteId": "6583",
+       "name": "Anthony Davis",
+       "position": "F",
+       "status": "Out",
+       "category": "out",
+       "publishedAt": "2026-12-23T23:01:00Z",
+       "stale": false,
+       "note": "Back / Soreness",
+       "sourceUrl": "https://www.espn.com/nba/player/_/id/6583/anthony-davis",
+       "baselineMinutes": 21.2,
+       "impactPointsIfOut": -0.85,
+       "contradictedByAppearance": false
+      },
+      {
+       "athleteId": "4606840",
+       "name": "Jamir Watkins",
+       "position": "G",
+       "status": "Out",
+       "category": "out",
+       "publishedAt": "2026-07-30T20:11:00Z",
+       "stale": true,
+       "note": "Left / Knee / Surgery",
+       "sourceUrl": "https://www.espn.com/nba/player/_/id/4606840/jamir-watkins",
+       "baselineMinutes": 0.0,
+       "impactPointsIfOut": null,
+       "contradictedByAppearance": false
+      },
+      {
+       "athleteId": "4432907",
+       "name": "Justin Champagnie",
+       "position": "F",
+       "status": "Out",
+       "category": "out",
+       "publishedAt": "2026-10-28T18:38:00Z",
+       "stale": true,
+       "note": "Right / Foot / Not Specified",
+       "sourceUrl": "https://www.espn.com/nba/player/_/id/4432907/justin-champagnie",
+       "baselineMinutes": 0.0,
+       "impactPointsIfOut": null,
+       "contradictedByAppearance": false
+      },
+      {
+       "athleteId": "4997537",
+       "name": "Tristan Vukcevic",
+       "position": "F",
+       "status": "Out",
+       "category": "out",
+       "publishedAt": "2026-12-02T20:48:00Z",
+       "stale": true,
+       "note": "Left / Hip / Pinched Nerve",
+       "sourceUrl": "https://www.espn.com/nba/player/_/id/4997537/tristan-vukcevic",
+       "baselineMinutes": 0.0,
+       "impactPointsIfOut": null,
+       "contradictedByAppearance": false
+      }
+     ],
+     "team": "WSH",
+     "name": "Washington Wizards",
+     "qbFlag": false
+    },
+    "away": {
+     "coverage": "scenario",
+     "reason": null,
+     "baselineGames": 5,
+     "baselineThrough": "2026-12-24T08:30:00+00:00",
+     "outMinutes": 24.6,
+     "uncertainMinutes": 0,
+     "points": {
+      "listedOut": 0.631,
+      "allUncertainOut": 0.631,
+      "min": 0.631,
+      "max": 0.631,
+      "scenarios": 1
+     },
+     "totalPoints": {
+      "listedOut": -0.256,
+      "min": -0.256,
+      "max": -0.256,
+      "scenarios": 1
+     },
+     "players": [
+      {
+       "athleteId": "6606",
+       "name": "Damian Lillard",
+       "position": "G",
+       "status": "Out",
+       "category": "out",
+       "publishedAt": "2026-12-15T20:08:00Z",
+       "stale": true,
+       "note": "Right / Calf / Soreness",
+       "sourceUrl": "https://www.espn.com/nba/player/_/id/6606/damian-lillard",
+       "baselineMinutes": 0.0,
+       "impactPointsIfOut": null,
+       "contradictedByAppearance": false
+      },
+      {
+       "athleteId": "4279888",
+       "name": "Ja Morant",
+       "position": "G",
+       "status": "Out",
+       "category": "out",
+       "publishedAt": "2026-12-23T18:19:00Z",
+       "stale": false,
+       "note": "Nose / Bruise",
+       "sourceUrl": "https://www.espn.com/nba/player/_/id/4279888/ja-morant",
+       "baselineMinutes": 24.6,
+       "impactPointsIfOut": 0.631,
+       "contradictedByAppearance": false
+      },
+      {
+       "athleteId": "4914336",
+       "name": "Shaedon Sharpe",
+       "position": "G",
+       "status": "Out",
+       "category": "out",
+       "publishedAt": "2026-08-24T20:23:00Z",
+       "stale": true,
+       "note": "Right / Knee / Surgery",
+       "sourceUrl": "https://www.espn.com/nba/player/_/id/4914336/shaedon-sharpe",
+       "baselineMinutes": 0.0,
+       "impactPointsIfOut": null,
+       "contradictedByAppearance": false
+      },
+      {
+       "athleteId": "4578893",
+       "name": "Vit Krejci",
+       "position": "G",
+       "status": "Out",
+       "category": "out",
+       "publishedAt": "2026-11-11T19:56:00Z",
+       "stale": true,
+       "note": "Left / Ankle",
+       "sourceUrl": "https://www.espn.com/nba/player/_/id/4578893/vit-krejci",
+       "baselineMinutes": 0.0,
+       "impactPointsIfOut": null,
+       "contradictedByAppearance": false
+      }
+     ],
+     "team": "POR",
+     "name": "Portland Trail Blazers",
+     "qbFlag": false
+    }
+   },
+   "appliedToBaselineForecast": false,
+   "appliedToForecast": true,
+   "injuryAdjustedProjection": {
+    "status": "applied",
+    "experimental": true,
+    "homeMargin": -6.75,
+    "homeSpread": 6.75,
+    "total": 224.06,
+    "marginChange": -1.481,
+    "totalChange": 0.16,
+    "homeMarginRange": [
+     -6.75,
+     -6.75
+    ],
+    "totalRange": [
+     224.06,
+     224.06
+    ],
+    "baselineHomeMargin": -5.27,
+    "baselineHomeSpread": 5.27,
+    "baselineTotal": 223.9,
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "Listed-out replacement scenario applied; unresolved players retain reference minutes in the point estimate. Ranges include their play/out scenarios. Not a validated betting probability.",
@@ -5568,15 +5780,15 @@
    "home": "PHI",
    "away": "HOU",
    "startsAt": "2026-12-25T01:15:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": -5.6,
    "baselineTotal": 42.6,
    "marketTotal": 35.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T10:57:26Z",
-   "marketHomeMargin": -7.0,
-   "marketObservedAt": "2026-12-24T10:57:24Z",
+   "baselineForecastAt": "2026-12-24T17:56:03Z",
+   "marketHomeMargin": -6.5,
+   "marketObservedAt": "2026-12-24T17:56:02Z",
    "book": "nflverse consensus",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries?limit=1000",
@@ -5797,7 +6009,7 @@
     "baselineHomeMargin": -5.6,
     "baselineHomeSpread": 5.6,
     "baselineTotal": 42.6,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -5816,15 +6028,15 @@
    "home": "CHI",
    "away": "GB",
    "startsAt": "2026-12-25T18:00:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": 4.74,
    "baselineTotal": 48.2,
    "marketTotal": 48.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T10:57:26Z",
+   "baselineForecastAt": "2026-12-24T17:56:03Z",
    "marketHomeMargin": 3.5,
-   "marketObservedAt": "2026-12-24T10:57:24Z",
+   "marketObservedAt": "2026-12-24T17:56:02Z",
    "book": "nflverse consensus",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries?limit=1000",
@@ -5961,7 +6173,7 @@
        "status": "Injured Reserve",
        "category": "out",
        "publishedAt": "2026-12-17T16:58:00Z",
-       "stale": false,
+       "stale": true,
        "note": "Left / Knee - MCL / Surgery",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4572680/tucker-kraft"
       },
@@ -6056,7 +6268,7 @@
     "baselineHomeMargin": 4.74,
     "baselineHomeSpread": -4.74,
     "baselineTotal": 48.2,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -6075,15 +6287,15 @@
    "home": "DEN",
    "away": "BUF",
    "startsAt": "2026-12-25T21:30:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": -2.39,
    "baselineTotal": 49.5,
    "marketTotal": 52.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T10:57:26Z",
+   "baselineForecastAt": "2026-12-24T17:56:03Z",
    "marketHomeMargin": -3.0,
-   "marketObservedAt": "2026-12-24T10:57:24Z",
+   "marketObservedAt": "2026-12-24T17:56:02Z",
    "book": "nflverse consensus",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries?limit=1000",
@@ -6095,11 +6307,11 @@
        "athleteId": "2612151",
        "name": "Alex Singleton",
        "position": "LB",
-       "status": "Questionable",
-       "category": "uncertain",
-       "publishedAt": "2026-12-20T23:56:00Z",
+       "status": "Out",
+       "category": "out",
+       "publishedAt": "2026-12-24T17:15:00Z",
        "stale": false,
-       "note": "Not Specified / Ankle / Not Specified",
+       "note": "Not Specified / Ankle / Surgery",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/2612151/alex-singleton"
       },
       {
@@ -6110,7 +6322,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:20:00Z",
        "stale": false,
-       "note": "Illness",
+       "note": "Not Specified / Illness / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/3894915/dj-jones"
       },
       {
@@ -6132,7 +6344,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:20:00Z",
        "stale": false,
-       "note": "Illness",
+       "note": "Not Specified / Illness / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4039064/malcolm-roach"
       },
       {
@@ -6154,7 +6366,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:20:00Z",
        "stale": false,
-       "note": "Illness",
+       "note": "Not Specified / Illness / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4683535/tyler-onyedim"
       }
      ],
@@ -6271,7 +6483,7 @@
     "baselineHomeMargin": -2.39,
     "baselineHomeSpread": 2.39,
     "baselineTotal": 49.5,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -6290,15 +6502,15 @@
    "home": "SEA",
    "away": "LA",
    "startsAt": "2026-12-26T01:15:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": 5.53,
    "baselineTotal": 42.0,
-   "marketTotal": 40.5,
+   "marketTotal": 38.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T10:57:26Z",
+   "baselineForecastAt": "2026-12-24T17:56:03Z",
    "marketHomeMargin": 3.5,
-   "marketObservedAt": "2026-12-24T10:57:24Z",
+   "marketObservedAt": "2026-12-24T17:56:02Z",
    "book": "nflverse consensus",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries?limit=1000",
@@ -6464,7 +6676,7 @@
     "baselineHomeMargin": 5.53,
     "baselineHomeSpread": -5.53,
     "baselineTotal": 42.0,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -6483,15 +6695,15 @@
    "home": "IND",
    "away": "CIN",
    "startsAt": "2026-12-26T21:30:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": -2.53,
    "baselineTotal": 49.9,
    "marketTotal": 53.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T10:57:26Z",
+   "baselineForecastAt": "2026-12-24T17:56:03Z",
    "marketHomeMargin": -7.5,
-   "marketObservedAt": "2026-12-24T10:57:24Z",
+   "marketObservedAt": "2026-12-24T17:56:02Z",
    "book": "nflverse consensus",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries?limit=1000",
@@ -6544,6 +6756,17 @@
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4058825/grover-stewart"
       },
       {
+       "athleteId": "4682909",
+       "name": "Justin Walley",
+       "position": "CB",
+       "status": "Out",
+       "category": "out",
+       "publishedAt": "2026-12-24T17:49:00Z",
+       "stale": false,
+       "note": "Not Specified / Concussion / Concussion",
+       "sourceUrl": "https://www.espn.com/nfl/player/_/id/4682909/justin-walley"
+      },
+      {
        "athleteId": "4362523",
        "name": "Will Mallory",
        "position": "TE",
@@ -6564,17 +6787,6 @@
        "stale": false,
        "note": "Not Specified / Knee / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4429684/anthony-gould"
-      },
-      {
-       "athleteId": "4682909",
-       "name": "Justin Walley",
-       "position": "CB",
-       "status": "Questionable",
-       "category": "uncertain",
-       "publishedAt": "2026-12-20T19:09:00Z",
-       "stale": false,
-       "note": "Not Specified / Concussion / Concussion",
-       "sourceUrl": "https://www.espn.com/nfl/player/_/id/4682909/justin-walley"
       }
      ],
      "points": null,
@@ -6598,6 +6810,17 @@
        "stale": false,
        "note": "Not Specified / Shoulder / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4430065/cedric-johnson"
+      },
+      {
+       "athleteId": "4401811",
+       "name": "Kyle Dugger",
+       "position": "S",
+       "status": "Out",
+       "category": "out",
+       "publishedAt": "2026-12-24T17:48:00Z",
+       "stale": false,
+       "note": "Not Specified / Ankle / Not Specified",
+       "sourceUrl": "https://www.espn.com/nfl/player/_/id/4401811/kyle-dugger"
       },
       {
        "athleteId": "3051746",
@@ -6629,7 +6852,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-24T00:01:00Z",
        "stale": false,
-       "note": "Heel",
+       "note": "Not Specified / Heel / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4240754/boye-mafe"
       },
       {
@@ -6638,7 +6861,7 @@
        "position": "RB",
        "status": "Questionable",
        "category": "uncertain",
-       "publishedAt": "2026-12-23T20:39:00Z",
+       "publishedAt": "2026-12-24T17:30:00Z",
        "stale": false,
        "note": "Left / Ankle / Sprain",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4362238/chase-brown"
@@ -6664,17 +6887,6 @@
        "stale": false,
        "note": "Not Specified / Ribs / Soreness",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/3915511/joe-burrow"
-      },
-      {
-       "athleteId": "4401811",
-       "name": "Kyle Dugger",
-       "position": "S",
-       "status": "Questionable",
-       "category": "uncertain",
-       "publishedAt": "2026-12-23T22:57:00Z",
-       "stale": false,
-       "note": "Ankle",
-       "sourceUrl": "https://www.espn.com/nfl/player/_/id/4401811/kyle-dugger"
       },
       {
        "athleteId": "3116389",
@@ -6712,7 +6924,7 @@
     "baselineHomeMargin": -2.53,
     "baselineHomeSpread": 2.53,
     "baselineTotal": 49.9,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -6731,15 +6943,15 @@
    "home": "MIN",
    "away": "WAS",
    "startsAt": "2026-12-27T01:00:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": 7.41,
    "baselineTotal": 39.7,
    "marketTotal": 42.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T10:57:26Z",
+   "baselineForecastAt": "2026-12-24T17:56:03Z",
    "marketHomeMargin": 7.0,
-   "marketObservedAt": "2026-12-24T10:57:24Z",
+   "marketObservedAt": "2026-12-24T17:56:02Z",
    "book": "nflverse consensus",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries?limit=1000",
@@ -6826,6 +7038,17 @@
      "coverage": "listed",
      "players": [
       {
+       "athleteId": "3929865",
+       "name": "Charles Omenihu",
+       "position": "DE",
+       "status": "Out",
+       "category": "out",
+       "publishedAt": "2026-12-24T17:39:00Z",
+       "stale": false,
+       "note": "Not Specified / Calf / Not Specified",
+       "sourceUrl": "https://www.espn.com/nfl/player/_/id/3929865/charles-omenihu"
+      },
+      {
        "athleteId": "5081335",
        "name": "Drew Stevens",
        "position": "PK",
@@ -6835,6 +7058,28 @@
        "stale": false,
        "note": "Not Specified / Hamstring / Strain",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/5081335/drew-stevens"
+      },
+      {
+       "athleteId": "4360378",
+       "name": "Quan Martin",
+       "position": "S",
+       "status": "Out",
+       "category": "out",
+       "publishedAt": "2026-12-24T17:39:00Z",
+       "stale": false,
+       "note": "Not Specified / Groin / Not Specified",
+       "sourceUrl": "https://www.espn.com/nfl/player/_/id/4360378/quan-martin"
+      },
+      {
+       "athleteId": "4567156",
+       "name": "Treylon Burks",
+       "position": "WR",
+       "status": "Out",
+       "category": "out",
+       "publishedAt": "2026-12-24T17:44:00Z",
+       "stale": false,
+       "note": "Not Specified / Quadriceps / Not Specified",
+       "sourceUrl": "https://www.espn.com/nfl/player/_/id/4567156/treylon-burks"
       },
       {
        "athleteId": "4239694",
@@ -6857,17 +7102,6 @@
        "stale": false,
        "note": "Right / Knee / Surgery",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/5081432/antonio-williams"
-      },
-      {
-       "athleteId": "3929865",
-       "name": "Charles Omenihu",
-       "position": "DE",
-       "status": "Questionable",
-       "category": "uncertain",
-       "publishedAt": "2026-12-22T12:23:00Z",
-       "stale": false,
-       "note": "Not Specified / Calf / Not Specified",
-       "sourceUrl": "https://www.espn.com/nfl/player/_/id/3929865/charles-omenihu"
       },
       {
        "athleteId": "2980080",
@@ -6914,17 +7148,6 @@
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4242205/klavon-chaisson"
       },
       {
-       "athleteId": "4360378",
-       "name": "Quan Martin",
-       "position": "S",
-       "status": "Doubtful",
-       "category": "uncertain",
-       "publishedAt": "2026-12-22T00:30:00Z",
-       "stale": false,
-       "note": "Not Specified / Groin / Not Specified",
-       "sourceUrl": "https://www.espn.com/nfl/player/_/id/4360378/quan-martin"
-      },
-      {
        "athleteId": "4262199",
        "name": "Sam Cosmi",
        "position": "G",
@@ -6945,17 +7168,6 @@
        "stale": false,
        "note": "Not Specified / Knee / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/2976212/stefon-diggs"
-      },
-      {
-       "athleteId": "4567156",
-       "name": "Treylon Burks",
-       "position": "WR",
-       "status": "Doubtful",
-       "category": "uncertain",
-       "publishedAt": "2026-12-23T17:25:00Z",
-       "stale": false,
-       "note": "Not Specified / Quadriceps / Not Specified",
-       "sourceUrl": "https://www.espn.com/nfl/player/_/id/4567156/treylon-burks"
       }
      ],
      "points": null,
@@ -6982,7 +7194,7 @@
     "baselineHomeMargin": 7.41,
     "baselineHomeSpread": -7.41,
     "baselineTotal": 39.7,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -7001,15 +7213,15 @@
    "home": "NO",
    "away": "ARI",
    "startsAt": "2026-12-27T18:00:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": 7.29,
    "baselineTotal": 48.8,
    "marketTotal": 44.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T10:57:26Z",
+   "baselineForecastAt": "2026-12-24T17:56:03Z",
    "marketHomeMargin": 6.5,
-   "marketObservedAt": "2026-12-24T10:57:24Z",
+   "marketObservedAt": "2026-12-24T17:56:02Z",
    "book": "nflverse consensus",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries?limit=1000",
@@ -7263,7 +7475,7 @@
     "baselineHomeMargin": 7.29,
     "baselineHomeSpread": -7.29,
     "baselineTotal": 48.8,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -7282,15 +7494,15 @@
    "home": "PIT",
    "away": "CAR",
    "startsAt": "2026-12-27T18:00:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": 0.93,
    "baselineTotal": 46.4,
    "marketTotal": 42.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T10:57:26Z",
+   "baselineForecastAt": "2026-12-24T17:56:03Z",
    "marketHomeMargin": -3.0,
-   "marketObservedAt": "2026-12-24T10:57:24Z",
+   "marketObservedAt": "2026-12-24T17:56:02Z",
    "book": "nflverse consensus",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries?limit=1000",
@@ -7449,7 +7661,7 @@
        "status": "Injured Reserve",
        "category": "out",
        "publishedAt": "2026-12-17T17:28:00Z",
-       "stale": false,
+       "stale": true,
        "note": "Not Specified / Knee / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4430034/xavier-legette"
       },
@@ -7522,7 +7734,7 @@
     "baselineHomeMargin": 0.93,
     "baselineHomeSpread": -0.93,
     "baselineTotal": 46.4,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -7541,15 +7753,15 @@
    "home": "BAL",
    "away": "CLE",
    "startsAt": "2026-12-27T18:00:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": 1.69,
    "baselineTotal": 42.8,
    "marketTotal": 41.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T10:57:26Z",
+   "baselineForecastAt": "2026-12-24T17:56:03Z",
    "marketHomeMargin": 3.0,
-   "marketObservedAt": "2026-12-24T10:57:24Z",
+   "marketObservedAt": "2026-12-24T17:56:02Z",
    "book": "nflverse consensus",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries?limit=1000",
@@ -7598,7 +7810,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T22:49:00Z",
        "stale": false,
-       "note": "Ribs",
+       "note": "Not Specified / Ribs / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/11284/calais-campbell"
       },
       {
@@ -7609,7 +7821,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T22:50:00Z",
        "stale": false,
-       "note": "Wrist",
+       "note": "Not Specified / Wrist / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4908867/ethan-burke"
       },
       {
@@ -7620,7 +7832,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:14:00Z",
        "stale": false,
-       "note": "Concussion",
+       "note": "Not Specified / Concussion / Concussion",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4876132/josh-cuevas"
       },
       {
@@ -7631,7 +7843,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T22:51:00Z",
        "stale": false,
-       "note": "Foot",
+       "note": "Not Specified / Foot / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4878287/keondre-jackson"
       },
       {
@@ -7653,7 +7865,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T22:50:00Z",
        "stale": false,
-       "note": "Groin",
+       "note": "Not Specified / Groin / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4575517/kyle-hamilton"
       },
       {
@@ -7664,7 +7876,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:27:00Z",
        "stale": false,
-       "note": "Concussion",
+       "note": "Not Specified / Concussion / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/3126356/marlon-humphrey"
       },
       {
@@ -7675,7 +7887,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T22:50:00Z",
        "stale": false,
-       "note": "Foot",
+       "note": "Not Specified / Foot / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4683188/mike-green"
       },
       {
@@ -7720,7 +7932,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:02:00Z",
        "stale": false,
-       "note": "Knee",
+       "note": "Not Specified / Knee / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/3115485/elgton-jenkins"
       },
       {
@@ -7731,7 +7943,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:02:00Z",
        "stale": false,
-       "note": "Hip",
+       "note": "Not Specified / Hip / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4837186/emmanuel-mcneil-warren"
       },
       {
@@ -7742,7 +7954,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:04:00Z",
        "stale": false,
-       "note": "Knee",
+       "note": "Not Specified / Knee / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4578085/jared-verse"
       },
       {
@@ -7762,9 +7974,9 @@
        "position": "WR",
        "status": "Questionable",
        "category": "uncertain",
-       "publishedAt": "2026-12-23T23:03:00Z",
+       "publishedAt": "2026-12-24T16:22:00Z",
        "stale": false,
-       "note": "Quadriceps",
+       "note": "Not Specified / Quadriceps / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4613104/malachi-corley"
       },
       {
@@ -7775,7 +7987,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:01:00Z",
        "stale": false,
-       "note": "Neck",
+       "note": "Not Specified / Neck / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/3040471/maliek-collins"
       },
       {
@@ -7786,7 +7998,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:03:00Z",
        "stale": false,
-       "note": "Shin",
+       "note": "Not Specified / Shin / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4873232/mason-graham"
       },
       {
@@ -7808,7 +8020,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:03:00Z",
        "stale": false,
-       "note": "Hamstring",
+       "note": "Not Specified / Hamstring / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4695783/myles-harden"
       },
       {
@@ -7841,7 +8053,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:04:00Z",
        "stale": false,
-       "note": "Knee",
+       "note": "Not Specified / Knee / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4567242/sam-williams"
       },
       {
@@ -7891,7 +8103,7 @@
     "baselineHomeMargin": 1.69,
     "baselineHomeSpread": -1.69,
     "baselineTotal": 42.8,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -7910,15 +8122,15 @@
    "home": "MIA",
    "away": "LAC",
    "startsAt": "2026-12-27T18:00:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": -1.29,
    "baselineTotal": 42.2,
-   "marketTotal": 41.5,
+   "marketTotal": 42.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T10:57:26Z",
+   "baselineForecastAt": "2026-12-24T17:56:03Z",
    "marketHomeMargin": -4.5,
-   "marketObservedAt": "2026-12-24T10:57:24Z",
+   "marketObservedAt": "2026-12-24T17:56:02Z",
    "book": "nflverse consensus",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries?limit=1000",
@@ -7952,9 +8164,9 @@
        "athleteId": "4241802",
        "name": "Jalen Reagor",
        "position": "WR",
-       "status": "Questionable",
+       "status": "Doubtful",
        "category": "uncertain",
-       "publishedAt": "2026-12-21T19:59:00Z",
+       "publishedAt": "2026-12-24T16:07:00Z",
        "stale": false,
        "note": "Not Specified / Groin / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4241802/jalen-reagor"
@@ -7965,7 +8177,7 @@
        "position": "RB",
        "status": "Questionable",
        "category": "uncertain",
-       "publishedAt": "2026-12-23T16:55:00Z",
+       "publishedAt": "2026-12-24T15:59:00Z",
        "stale": false,
        "note": "Not Specified / Shoulder / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4682745/jaylen-wright"
@@ -7989,7 +8201,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T22:41:00Z",
        "stale": false,
-       "note": "Knee",
+       "note": "Not Specified / Knee / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4360488/juju-brents"
       },
       {
@@ -7998,7 +8210,7 @@
        "position": "RB",
        "status": "Questionable",
        "category": "uncertain",
-       "publishedAt": "2026-12-23T16:46:00Z",
+       "publishedAt": "2026-12-24T15:46:00Z",
        "stale": false,
        "note": "Left / Ankle / Soreness",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4711533/ollie-gordon-ii"
@@ -8011,7 +8223,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T22:41:00Z",
        "stale": false,
-       "note": "Neck",
+       "note": "Not Specified / Neck / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/3932335/zayne-anderson"
       }
      ],
@@ -8117,7 +8329,7 @@
     "baselineHomeMargin": -1.29,
     "baselineHomeSpread": 1.29,
     "baselineTotal": 42.2,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -8136,15 +8348,15 @@
    "home": "NYJ",
    "away": "NE",
    "startsAt": "2026-12-27T18:00:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": -4.3,
    "baselineTotal": 45.2,
    "marketTotal": 41.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T10:57:26Z",
+   "baselineForecastAt": "2026-12-24T17:56:03Z",
    "marketHomeMargin": 3.0,
-   "marketObservedAt": "2026-12-24T10:57:24Z",
+   "marketObservedAt": "2026-12-24T17:56:02Z",
    "book": "nflverse consensus",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries?limit=1000",
@@ -8169,7 +8381,7 @@
        "position": "LB",
        "status": "Questionable",
        "category": "uncertain",
-       "publishedAt": "2026-12-23T23:44:00Z",
+       "publishedAt": "2026-12-24T15:57:00Z",
        "stale": false,
        "note": "Not Specified / Hamstring / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4685248/david-bailey"
@@ -8180,7 +8392,7 @@
        "position": "G",
        "status": "Questionable",
        "category": "uncertain",
-       "publishedAt": "2026-12-20T21:51:00Z",
+       "publishedAt": "2026-12-24T16:23:00Z",
        "stale": false,
        "note": "Not Specified / Knee / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4243375/dylan-parham"
@@ -8193,7 +8405,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T22:20:00Z",
        "stale": false,
-       "note": "Ankle",
+       "note": "Not Specified / Ankle / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/3117255/harrison-phillips"
       },
       {
@@ -8202,9 +8414,9 @@
        "position": "TE",
        "status": "Questionable",
        "category": "uncertain",
-       "publishedAt": "2026-12-23T01:45:00Z",
+       "publishedAt": "2026-12-24T16:11:00Z",
        "stale": false,
-       "note": "Elbow",
+       "note": "Not Specified / Elbow / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4361372/jeremy-ruckert"
       }
      ],
@@ -8332,7 +8544,7 @@
     "baselineHomeMargin": -4.3,
     "baselineHomeSpread": 4.3,
     "baselineTotal": 45.2,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -8351,15 +8563,15 @@
    "home": "ATL",
    "away": "TB",
    "startsAt": "2026-12-27T18:00:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": -1.04,
    "baselineTotal": 45.1,
    "marketTotal": 42.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T10:57:26Z",
+   "baselineForecastAt": "2026-12-24T17:56:03Z",
    "marketHomeMargin": -3.0,
-   "marketObservedAt": "2026-12-24T10:57:24Z",
+   "marketObservedAt": "2026-12-24T17:56:02Z",
    "book": "nflverse consensus",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries?limit=1000",
@@ -8373,7 +8585,7 @@
        "position": "RB",
        "status": "Questionable",
        "category": "uncertain",
-       "publishedAt": "2026-12-23T20:09:00Z",
+       "publishedAt": "2026-12-24T17:22:00Z",
        "stale": false,
        "note": "Not Specified / Knee / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4430807/bijan-robinson"
@@ -8517,7 +8729,7 @@
        "position": "RB",
        "status": "Doubtful",
        "category": "uncertain",
-       "publishedAt": "2026-12-23T17:15:00Z",
+       "publishedAt": "2026-12-24T17:07:00Z",
        "stale": false,
        "note": "Not Specified / Personal / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4596448/bucky-irving"
@@ -8558,7 +8770,7 @@
     "baselineHomeMargin": -1.04,
     "baselineHomeSpread": 1.04,
     "baselineTotal": 45.1,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -8577,15 +8789,15 @@
    "home": "LV",
    "away": "TEN",
    "startsAt": "2026-12-27T21:05:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": 2.43,
    "baselineTotal": 50.4,
    "marketTotal": 51.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T10:57:26Z",
+   "baselineForecastAt": "2026-12-24T17:56:03Z",
    "marketHomeMargin": 3.0,
-   "marketObservedAt": "2026-12-24T10:57:24Z",
+   "marketObservedAt": "2026-12-24T17:56:02Z",
    "book": "nflverse consensus",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries?limit=1000",
@@ -8612,7 +8824,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:24:00Z",
        "stale": false,
-       "note": "Knee",
+       "note": "Not Specified / Knee / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/3045172/folorunso-fatukasi"
       },
       {
@@ -8623,7 +8835,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:24:00Z",
        "stale": false,
-       "note": "Back",
+       "note": "Not Specified / Back / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4043169/jeremy-chinn"
       },
       {
@@ -8762,7 +8974,7 @@
     "baselineHomeMargin": 2.43,
     "baselineHomeSpread": -2.43,
     "baselineTotal": 50.4,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -8781,15 +8993,15 @@
    "home": "KC",
    "away": "SF",
    "startsAt": "2026-12-27T21:25:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": -1.0,
    "baselineTotal": 45.5,
    "marketTotal": 47.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T10:57:26Z",
+   "baselineForecastAt": "2026-12-24T17:56:03Z",
    "marketHomeMargin": -3.0,
-   "marketObservedAt": "2026-12-24T10:57:24Z",
+   "marketObservedAt": "2026-12-24T17:56:02Z",
    "book": "nflverse consensus",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries?limit=1000",
@@ -8838,7 +9050,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-23T23:16:00Z",
        "stale": false,
-       "note": "Knee",
+       "note": "Not Specified / Knee / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4040432/ljarius-sneed"
       },
       {
@@ -8916,7 +9128,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-24T02:27:00Z",
        "stale": false,
-       "note": "Knee",
+       "note": "Not Specified / Knee / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/5092959/dominick-puni"
       },
       {
@@ -8938,7 +9150,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-24T02:26:00Z",
        "stale": false,
-       "note": "Knee",
+       "note": "Not Specified / Knee / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/3057524/siran-neal"
       },
       {
@@ -8949,7 +9161,7 @@
        "category": "uncertain",
        "publishedAt": "2026-12-24T02:27:00Z",
        "stale": false,
-       "note": "Shoulder",
+       "note": "Not Specified / Shoulder / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4565200/upton-stout"
       }
      ],
@@ -8977,7 +9189,7 @@
     "baselineHomeMargin": -1.0,
     "baselineHomeSpread": 1.0,
     "baselineTotal": 45.5,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -8996,15 +9208,15 @@
    "home": "DAL",
    "away": "JAX",
    "startsAt": "2026-12-28T01:20:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": -7.22,
    "baselineTotal": 53.5,
    "marketTotal": 54.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T10:57:26Z",
+   "baselineForecastAt": "2026-12-24T17:56:03Z",
    "marketHomeMargin": -3.5,
-   "marketObservedAt": "2026-12-24T10:57:24Z",
+   "marketObservedAt": "2026-12-24T17:56:02Z",
    "book": "nflverse consensus",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries?limit=1000",
@@ -9131,7 +9343,7 @@
        "category": "out",
        "publishedAt": "2026-12-24T00:43:00Z",
        "stale": false,
-       "note": "Not Specified / Upper Body / Not Specified",
+       "note": "Not Specified / Oblique / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/5121433/zach-durfee"
       },
       {
@@ -9217,7 +9429,7 @@
        "position": "WR",
        "status": "Questionable",
        "category": "uncertain",
-       "publishedAt": "2026-12-23T21:26:00Z",
+       "publishedAt": "2026-12-24T17:35:00Z",
        "stale": false,
        "note": "Not Specified / Thumb / Not Specified",
        "sourceUrl": "https://www.espn.com/nfl/player/_/id/4685415/travis-hunter"
@@ -9258,7 +9470,7 @@
     "baselineHomeMargin": -7.22,
     "baselineHomeSpread": 7.22,
     "baselineTotal": 53.5,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -9277,15 +9489,15 @@
    "home": "DET",
    "away": "NYG",
    "startsAt": "2026-12-29T01:15:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": 8.0,
    "baselineTotal": 50.2,
    "marketTotal": 50.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T10:57:26Z",
+   "baselineForecastAt": "2026-12-24T17:56:03Z",
    "marketHomeMargin": 6.0,
-   "marketObservedAt": "2026-12-24T10:57:24Z",
+   "marketObservedAt": "2026-12-24T17:56:02Z",
    "book": "nflverse consensus",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries?limit=1000",
@@ -9539,7 +9751,7 @@
     "baselineHomeMargin": 8.0,
     "baselineHomeSpread": -8.0,
     "baselineTotal": 50.2,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -9558,15 +9770,15 @@
    "home": "TULN",
    "away": "WYO",
    "startsAt": "2026-12-24T19:30:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": 2.52,
    "baselineTotal": 42.8,
    "marketTotal": 45.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T11:14:37Z",
+   "baselineForecastAt": "2026-12-24T18:06:45Z",
    "marketHomeMargin": -1.5,
-   "marketObservedAt": "2026-12-24T11:14:27Z",
+   "marketObservedAt": "2026-12-24T18:06:41Z",
    "book": "cfbfastR multi-book median; ESPN multi-book median from 2026",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/injuries?limit=1000",
@@ -9609,7 +9821,7 @@
     "baselineHomeMargin": 2.52,
     "baselineHomeSpread": -2.52,
     "baselineTotal": 42.8,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -9628,15 +9840,15 @@
    "home": "UNLV",
    "away": "SDSU",
    "startsAt": "2026-12-25T00:00:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": 1.71,
    "baselineTotal": 51.9,
    "marketTotal": 50.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T11:14:37Z",
-   "marketHomeMargin": 3.0,
-   "marketObservedAt": "2026-12-24T11:14:27Z",
+   "baselineForecastAt": "2026-12-24T18:06:45Z",
+   "marketHomeMargin": 4.5,
+   "marketObservedAt": "2026-12-24T18:06:41Z",
    "book": "cfbfastR multi-book median; ESPN multi-book median from 2026",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/injuries?limit=1000",
@@ -9679,7 +9891,7 @@
     "baselineHomeMargin": 1.71,
     "baselineHomeSpread": -1.71,
     "baselineTotal": 51.9,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -9698,15 +9910,15 @@
    "home": "NU",
    "away": "UVA",
    "startsAt": "2026-12-26T17:00:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": 2.35,
    "baselineTotal": 46.6,
-   "marketTotal": 43.5,
+   "marketTotal": 42.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T11:14:37Z",
+   "baselineForecastAt": "2026-12-24T18:06:45Z",
    "marketHomeMargin": 2.5,
-   "marketObservedAt": "2026-12-24T11:14:27Z",
+   "marketObservedAt": "2026-12-24T18:06:41Z",
    "book": "cfbfastR multi-book median; ESPN multi-book median from 2026",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/injuries?limit=1000",
@@ -9749,7 +9961,7 @@
     "baselineHomeMargin": 2.35,
     "baselineHomeSpread": -2.35,
     "baselineTotal": 46.6,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -9768,15 +9980,15 @@
    "home": "PITT",
    "away": "JMU",
    "startsAt": "2026-12-26T19:00:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": -8.47,
    "baselineTotal": 56.3,
    "marketTotal": 51.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T11:14:37Z",
-   "marketHomeMargin": -4.5,
-   "marketObservedAt": "2026-12-24T11:14:27Z",
+   "baselineForecastAt": "2026-12-24T18:06:45Z",
+   "marketHomeMargin": -5.5,
+   "marketObservedAt": "2026-12-24T18:06:41Z",
    "book": "cfbfastR multi-book median; ESPN multi-book median from 2026",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/injuries?limit=1000",
@@ -9819,7 +10031,7 @@
     "baselineHomeMargin": -8.47,
     "baselineHomeSpread": 8.47,
     "baselineTotal": 56.3,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -9838,15 +10050,15 @@
    "home": "UNC",
    "away": "ILL",
    "startsAt": "2026-12-26T20:30:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": 0.78,
    "baselineTotal": 47.3,
    "marketTotal": 47.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T11:14:37Z",
+   "baselineForecastAt": "2026-12-24T18:06:45Z",
    "marketHomeMargin": 6.5,
-   "marketObservedAt": "2026-12-24T11:14:27Z",
+   "marketObservedAt": "2026-12-24T18:06:41Z",
    "book": "cfbfastR multi-book median; ESPN multi-book median from 2026",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/injuries?limit=1000",
@@ -9889,7 +10101,7 @@
     "baselineHomeMargin": 0.78,
     "baselineHomeSpread": -0.78,
     "baselineTotal": 47.3,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -9908,15 +10120,15 @@
    "home": "CMU",
    "away": "MRSH",
    "startsAt": "2026-12-26T22:30:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": 0.73,
    "baselineTotal": 47.1,
-   "marketTotal": 46.5,
+   "marketTotal": 45.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T11:14:37Z",
+   "baselineForecastAt": "2026-12-24T18:06:45Z",
    "marketHomeMargin": -3.5,
-   "marketObservedAt": "2026-12-24T11:14:27Z",
+   "marketObservedAt": "2026-12-24T18:06:41Z",
    "book": "cfbfastR multi-book median; ESPN multi-book median from 2026",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/injuries?limit=1000",
@@ -9959,7 +10171,7 @@
     "baselineHomeMargin": 0.73,
     "baselineHomeSpread": -0.73,
     "baselineTotal": 47.1,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -9978,15 +10190,15 @@
    "home": "UCF",
    "away": "MINN",
    "startsAt": "2026-12-27T00:30:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": 2.2,
    "baselineTotal": 49.9,
    "marketTotal": 41.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T11:14:37Z",
+   "baselineForecastAt": "2026-12-24T18:06:45Z",
    "marketHomeMargin": 3.5,
-   "marketObservedAt": "2026-12-24T11:14:27Z",
+   "marketObservedAt": "2026-12-24T18:06:41Z",
    "book": "cfbfastR multi-book median; ESPN multi-book median from 2026",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/injuries?limit=1000",
@@ -10029,7 +10241,7 @@
     "baselineHomeMargin": 2.2,
     "baselineHomeSpread": -2.2,
     "baselineTotal": 49.9,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -10048,15 +10260,15 @@
    "home": "VT",
    "away": "ARMY",
    "startsAt": "2026-12-28T19:00:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": 0.55,
    "baselineTotal": 51.4,
-   "marketTotal": 49.5,
+   "marketTotal": 48.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T11:14:37Z",
+   "baselineForecastAt": "2026-12-24T18:06:45Z",
    "marketHomeMargin": 1.5,
-   "marketObservedAt": "2026-12-24T11:14:27Z",
+   "marketObservedAt": "2026-12-24T18:06:41Z",
    "book": "cfbfastR multi-book median; ESPN multi-book median from 2026",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/injuries?limit=1000",
@@ -10099,7 +10311,7 @@
     "baselineHomeMargin": 0.55,
     "baselineHomeSpread": -0.55,
     "baselineTotal": 51.4,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -10118,15 +10330,15 @@
    "home": "ARIZ",
    "away": "DUKE",
    "startsAt": "2026-12-28T22:00:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": 1.94,
    "baselineTotal": 53.1,
    "marketTotal": 51.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T11:14:37Z",
+   "baselineForecastAt": "2026-12-24T18:06:45Z",
    "marketHomeMargin": 5.5,
-   "marketObservedAt": "2026-12-24T11:14:27Z",
+   "marketObservedAt": "2026-12-24T18:06:41Z",
    "book": "cfbfastR multi-book median; ESPN multi-book median from 2026",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/injuries?limit=1000",
@@ -10169,7 +10381,7 @@
     "baselineHomeMargin": 1.94,
     "baselineHomeSpread": -1.94,
     "baselineTotal": 53.1,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -10188,15 +10400,15 @@
    "home": "SC",
    "away": "ECU",
    "startsAt": "2026-12-29T19:00:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": 13.99,
    "baselineTotal": 45.5,
    "marketTotal": 46.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T11:14:37Z",
+   "baselineForecastAt": "2026-12-24T18:06:45Z",
    "marketHomeMargin": 14.5,
-   "marketObservedAt": "2026-12-24T11:14:27Z",
+   "marketObservedAt": "2026-12-24T18:06:41Z",
    "book": "cfbfastR multi-book median; ESPN multi-book median from 2026",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/injuries?limit=1000",
@@ -10239,7 +10451,7 @@
     "baselineHomeMargin": 13.99,
     "baselineHomeSpread": -13.99,
     "baselineTotal": 45.5,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -10258,15 +10470,15 @@
    "home": "CLEM",
    "away": "OKST",
    "startsAt": "2026-12-29T22:30:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": -3.74,
    "baselineTotal": 54.8,
    "marketTotal": 51.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T11:14:37Z",
+   "baselineForecastAt": "2026-12-24T18:06:45Z",
    "marketHomeMargin": 2.5,
-   "marketObservedAt": "2026-12-24T11:14:27Z",
+   "marketObservedAt": "2026-12-24T18:06:41Z",
    "book": "cfbfastR multi-book median; ESPN multi-book median from 2026",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/injuries?limit=1000",
@@ -10309,7 +10521,7 @@
     "baselineHomeMargin": -3.74,
     "baselineHomeSpread": 3.74,
     "baselineTotal": 54.8,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -10328,15 +10540,15 @@
    "home": "ORE",
    "away": "HOU",
    "startsAt": "2026-12-30T02:00:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": 9.78,
    "baselineTotal": 55.9,
-   "marketTotal": 56.5,
+   "marketTotal": 57.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T11:14:37Z",
-   "marketHomeMargin": 3.5,
-   "marketObservedAt": "2026-12-24T11:14:27Z",
+   "baselineForecastAt": "2026-12-24T18:06:45Z",
+   "marketHomeMargin": 3.0,
+   "marketObservedAt": "2026-12-24T18:06:41Z",
    "book": "cfbfastR multi-book median; ESPN multi-book median from 2026",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/injuries?limit=1000",
@@ -10379,7 +10591,7 @@
     "baselineHomeMargin": 9.78,
     "baselineHomeSpread": -9.78,
     "baselineTotal": 55.9,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -10398,15 +10610,15 @@
    "home": "AUB",
    "away": "LOU",
    "startsAt": "2026-12-30T16:30:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": -3.04,
    "baselineTotal": 53.8,
    "marketTotal": 50.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T11:14:37Z",
+   "baselineForecastAt": "2026-12-24T18:06:45Z",
    "marketHomeMargin": 7.5,
-   "marketObservedAt": "2026-12-24T11:14:27Z",
+   "marketObservedAt": "2026-12-24T18:06:41Z",
    "book": "cfbfastR multi-book median; ESPN multi-book median from 2026",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/injuries?limit=1000",
@@ -10449,7 +10661,7 @@
     "baselineHomeMargin": -3.04,
     "baselineHomeSpread": 3.04,
     "baselineTotal": 53.8,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -10468,15 +10680,15 @@
    "home": "UK",
    "away": "PSU",
    "startsAt": "2026-12-30T20:00:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": -3.8,
    "baselineTotal": 48.5,
    "marketTotal": 45.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T11:14:37Z",
+   "baselineForecastAt": "2026-12-24T18:06:45Z",
    "marketHomeMargin": 3.0,
-   "marketObservedAt": "2026-12-24T11:14:27Z",
+   "marketObservedAt": "2026-12-24T18:06:41Z",
    "book": "cfbfastR multi-book median; ESPN multi-book median from 2026",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/injuries?limit=1000",
@@ -10519,7 +10731,7 @@
     "baselineHomeMargin": -3.8,
     "baselineHomeSpread": 3.8,
     "baselineTotal": 48.5,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
@@ -10538,15 +10750,15 @@
    "home": "UTAH",
    "away": "MIA",
    "startsAt": "2026-12-31T00:30:00Z",
-   "asOf": "2026-12-24T11:14:55Z",
+   "asOf": "2026-12-24T18:07:12Z",
    "baselineHomeMargin": -2.0,
    "baselineTotal": 60.8,
    "marketTotal": 59.5,
    "totalChange": null,
    "totalModelVersion": "nba-total-minute-ridge-v1",
-   "baselineForecastAt": "2026-12-24T11:14:37Z",
+   "baselineForecastAt": "2026-12-24T18:06:45Z",
    "marketHomeMargin": -1.5,
-   "marketObservedAt": "2026-12-24T11:14:27Z",
+   "marketObservedAt": "2026-12-24T18:06:41Z",
    "book": "cfbfastR multi-book median; ESPN multi-book median from 2026",
    "homeMarginChange": null,
    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/injuries?limit=1000",
@@ -10589,7 +10801,77 @@
     "baselineHomeMargin": -2.0,
     "baselineHomeSpread": 2.0,
     "baselineTotal": 60.8,
-    "asOf": "2026-12-24T11:14:55Z",
+    "asOf": "2026-12-24T18:07:12Z",
+    "method": "nba-minute-ridge-v1",
+    "totalMethod": "nba-total-minute-ridge-v1",
+    "reason": "No supported player-value model for this league.",
+    "validation": {
+     "marginGames": 198,
+     "baselineMae": 10.628131313131313,
+     "adjustedMae": 10.666454545454545,
+     "totalGames": 189
+    }
+   }
+  },
+  {
+   "id": "ncaaf:401874429",
+   "sport": "ncaaf",
+   "gameId": "401874429",
+   "home": "NEB",
+   "away": "FLA",
+   "startsAt": "2026-12-31T17:00:00Z",
+   "asOf": "2026-12-24T18:07:12Z",
+   "baselineHomeMargin": 0.21,
+   "baselineTotal": 47.6,
+   "marketTotal": 46.5,
+   "totalChange": null,
+   "totalModelVersion": "nba-total-minute-ridge-v1",
+   "baselineForecastAt": "2026-12-24T18:06:45Z",
+   "marketHomeMargin": -3.0,
+   "marketObservedAt": "2026-12-24T18:06:41Z",
+   "book": "cfbfastR multi-book median; ESPN multi-book median from 2026",
+   "homeMarginChange": null,
+   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/injuries?limit=1000",
+   "contexts": {
+    "home": {
+     "team": "NEB",
+     "name": "NEB",
+     "coverage": "unknown",
+     "reason": "No current player reports in this feed; absence of entries does not mean healthy.",
+     "players": [],
+     "points": null,
+     "outMinutes": null,
+     "uncertainMinutes": null,
+     "qbFlag": false
+    },
+    "away": {
+     "team": "FLA",
+     "name": "FLA",
+     "coverage": "unknown",
+     "reason": "No current player reports in this feed; absence of entries does not mean healthy.",
+     "players": [],
+     "points": null,
+     "outMinutes": null,
+     "uncertainMinutes": null,
+     "qbFlag": false
+    }
+   },
+   "appliedToBaselineForecast": false,
+   "appliedToForecast": false,
+   "injuryAdjustedProjection": {
+    "status": "unavailable",
+    "experimental": true,
+    "homeMargin": null,
+    "homeSpread": null,
+    "total": null,
+    "marginChange": null,
+    "totalChange": null,
+    "homeMarginRange": null,
+    "totalRange": null,
+    "baselineHomeMargin": 0.21,
+    "baselineHomeSpread": -0.21,
+    "baselineTotal": 47.6,
+    "asOf": "2026-12-24T18:07:12Z",
     "method": "nba-minute-ridge-v1",
     "totalMethod": "nba-total-minute-ridge-v1",
     "reason": "No supported player-value model for this league.",
