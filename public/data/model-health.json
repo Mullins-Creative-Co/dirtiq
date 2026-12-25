@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T03:35:02Z",
+ "generatedAt": "2026-12-25T11:13:44Z",
  "models": [
   {
    "sport": "nba",
@@ -101,7 +101,7 @@
    "clvCount": 594,
    "clvAvg": -0.0,
    "firstForecastAt": "2026-11-11T01:59:53Z",
-   "lastForecastAt": "2026-12-25T03:22:34Z"
+   "lastForecastAt": "2026-12-25T11:04:05Z"
   },
   {
    "sport": "nba",
@@ -203,7 +203,7 @@
    "clvCount": 594,
    "clvAvg": 0.0,
    "firstForecastAt": "2026-11-11T01:59:53Z",
-   "lastForecastAt": "2026-12-25T03:22:34Z"
+   "lastForecastAt": "2026-12-25T11:04:05Z"
   },
   {
    "sport": "ncaab",
@@ -305,7 +305,7 @@
    "clvCount": 3282,
    "clvAvg": -0.0,
    "firstForecastAt": "2026-11-11T02:00:10Z",
-   "lastForecastAt": "2026-12-25T03:25:34Z"
+   "lastForecastAt": "2026-12-25T11:06:25Z"
   },
   {
    "sport": "ncaab",
@@ -407,7 +407,7 @@
    "clvCount": 3610,
    "clvAvg": -0.0,
    "firstForecastAt": "2026-11-11T02:00:10Z",
-   "lastForecastAt": "2026-12-25T03:25:34Z"
+   "lastForecastAt": "2026-12-25T11:06:25Z"
   },
   {
    "sport": "ncaaf",
@@ -509,7 +509,7 @@
    "clvCount": 468,
    "clvAvg": -0.0,
    "firstForecastAt": "2026-11-10T22:26:40Z",
-   "lastForecastAt": "2026-12-25T03:34:30Z"
+   "lastForecastAt": "2026-12-25T11:13:34Z"
   },
   {
    "sport": "ncaaf",
@@ -611,22 +611,22 @@
    "clvCount": 474,
    "clvAvg": -0.0,
    "firstForecastAt": "2026-11-10T22:26:40Z",
-   "lastForecastAt": "2026-12-25T03:34:30Z"
+   "lastForecastAt": "2026-12-25T11:13:34Z"
   },
   {
    "sport": "nfl",
    "modelId": "nfl-kalman",
    "market": "moneyline",
    "modelVersion": "1.1",
-   "forecasts": 236,
+   "forecasts": 238,
    "open": 60,
-   "settled": 174,
-   "wins": 87,
-   "losses": 87,
+   "settled": 176,
+   "wins": 88,
+   "losses": 88,
    "pushes": 2,
-   "brier": 0.2079,
-   "logLoss": 0.5967,
-   "ece": 0.1487,
+   "brier": 0.2066,
+   "logLoss": 0.5941,
+   "ece": 0.1435,
    "calibration": [
     {
      "lo": 0.0,
@@ -659,9 +659,9 @@
     {
      "lo": 0.3,
      "hi": 0.4,
-     "n": 34,
-     "predicted": 0.3608,
-     "observed": 0.5294
+     "n": 35,
+     "predicted": 0.3592,
+     "observed": 0.5143
     },
     {
      "lo": 0.4,
@@ -680,9 +680,9 @@
     {
      "lo": 0.6,
      "hi": 0.7,
-     "n": 34,
-     "predicted": 0.6392,
-     "observed": 0.4706
+     "n": 35,
+     "predicted": 0.6408,
+     "observed": 0.4857
     },
     {
      "lo": 0.7,
@@ -706,29 +706,29 @@
      "observed": 1.0
     }
    ],
-   "mae": 9.349,
-   "pricedForecasts": 176,
-   "units": -8.08,
-   "roi": -0.0459,
-   "clvCount": 176,
+   "mae": 9.262,
+   "pricedForecasts": 178,
+   "units": -8.744,
+   "roi": -0.0491,
+   "clvCount": 178,
    "clvAvg": 0.0001,
    "firstForecastAt": "2026-11-12T20:25:11Z",
-   "lastForecastAt": "2026-12-25T03:22:21Z"
+   "lastForecastAt": "2026-12-25T11:03:53Z"
   },
   {
    "sport": "nfl",
    "modelId": "nfl-kalman",
    "market": "spread",
    "modelVersion": "1.1",
-   "forecasts": 236,
+   "forecasts": 238,
    "open": 60,
-   "settled": 174,
-   "wins": 87,
-   "losses": 87,
+   "settled": 176,
+   "wins": 88,
+   "losses": 88,
    "pushes": 2,
-   "brier": 0.2623,
-   "logLoss": 0.7198,
-   "ece": 0.0905,
+   "brier": 0.2619,
+   "logLoss": 0.7189,
+   "ece": 0.0948,
    "calibration": [
     {
      "lo": 0.0,
@@ -768,16 +768,16 @@
     {
      "lo": 0.4,
      "hi": 0.5,
-     "n": 61,
-     "predicted": 0.458,
-     "observed": 0.4262
+     "n": 62,
+     "predicted": 0.4582,
+     "observed": 0.4194
     },
     {
      "lo": 0.5,
      "hi": 0.6,
-     "n": 61,
-     "predicted": 0.542,
-     "observed": 0.5738
+     "n": 62,
+     "predicted": 0.5418,
+     "observed": 0.5806
     },
     {
      "lo": 0.6,
@@ -808,14 +808,14 @@
      "observed": null
     }
    ],
-   "mae": 9.349,
-   "pricedForecasts": 176,
-   "units": -7.381,
-   "roi": -0.0419,
-   "clvCount": 176,
+   "mae": 9.262,
+   "pricedForecasts": 178,
+   "units": -7.48,
+   "roi": -0.042,
+   "clvCount": 178,
    "clvAvg": -0.0001,
    "firstForecastAt": "2026-11-12T20:25:11Z",
-   "lastForecastAt": "2026-12-25T03:22:21Z"
+   "lastForecastAt": "2026-12-25T11:03:53Z"
   },
   {
    "sport": "nhl",
@@ -917,7 +917,7 @@
    "clvCount": 306,
    "clvAvg": -0.0001,
    "firstForecastAt": "2026-11-11T02:00:00Z",
-   "lastForecastAt": "2026-12-25T03:25:00Z"
+   "lastForecastAt": "2026-12-25T11:05:56Z"
   },
   {
    "sport": "nhl",
@@ -1019,7 +1019,7 @@
    "clvCount": 306,
    "clvAvg": -0.0001,
    "firstForecastAt": "2026-11-11T02:00:00Z",
-   "lastForecastAt": "2026-12-25T03:25:00Z"
+   "lastForecastAt": "2026-12-25T11:05:56Z"
   },
   {
    "sport": "racing",
