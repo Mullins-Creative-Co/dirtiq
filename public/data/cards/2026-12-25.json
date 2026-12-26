@@ -1,7 +1,7 @@
 {
  "date": "2026-12-25",
- "generatedAt": "2026-12-25T23:25:15Z",
- "forecastsRefreshedAt": "2026-12-25T23:15:39Z",
+ "generatedAt": "2026-12-26T03:31:39Z",
+ "forecastsRefreshedAt": "2026-12-26T03:24:00Z",
  "unit": "1 unit = 1% of bankroll",
  "rules": [
   "Spread picks in NFL, NBA and college basketball; one pick per game, including unstaked tracking picks. College football is off the card: forecast and tracked in the ledger only.",
@@ -15,8 +15,8 @@
   "A pick is locked at the line it was first listed with and graded at that line."
  ],
  "evidence": "Stakes require both documented evidence conditions; each pick shows its sport's backtest record and gate. Unstaked picks remain tracked. Historical bucket frequencies are not per-game probabilities.",
- "priced": 3,
- "qualified": 2,
+ "priced": 0,
+ "qualified": 0,
  "stakingGates": {
   "nfl": {
    "passed": false,
@@ -42,10 +42,10 @@
    "requiredLower": 0.524,
    "minimumLiveGames": 100,
    "liveClv": {
-    "count": 94,
-    "meanPts": 0.10638297872340426,
-    "totalPts": 10.0,
-    "positiveRate": 0.2872340425531915
+    "count": 95,
+    "meanPts": 0.11578947368421053,
+    "totalPts": 11.0,
+    "positiveRate": 0.29473684210526313
    }
   },
   "ncaab": {
@@ -68,17 +68,17 @@
  "record": {
   "days": 43,
   "wins": 192,
-  "losses": 203,
+  "losses": 204,
   "pushes": 0,
   "units": -9.564,
   "staked": 32.5,
   "roi": -0.2943,
-  "unstakedGraded": 339,
+  "unstakedGraded": 340,
   "clv": {
-   "count": 396,
-   "meanPts": 0.3648989898989899,
-   "totalPts": 144.5,
-   "positiveRate": 0.3888888888888889
+   "count": 397,
+   "meanPts": 0.37405541561712846,
+   "totalPts": 148.5,
+   "positiveRate": 0.3904282115869018
   }
  },
  "picks": [
@@ -281,12 +281,23 @@
    },
    "note": "model +6.7 vs market -1.5: leans LAL by 8.2 pts (threshold 3.0)",
    "lockedAt": "2026-12-25T11:13:44Z",
-   "status": "started",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-12-25T23:25:18Z"
    },
    "rank": 3,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "clv": {
+    "points": 4.0,
+    "closeLine": -2.5,
+    "source": "last available pre-start ledger snapshot"
+   },
+   "result": {
+    "outcome": "loss",
+    "homeScore": 104,
+    "awayScore": 126,
+    "units": -0.0
+   }
   },
   {
    "id": "nfl:2026_16_LA_SEA",
@@ -379,13 +390,9 @@
    },
    "note": "model +5.5 vs market +3.5: leans SEA by 2.0 pts (threshold 2.0)",
    "lockedAt": "2026-12-25T11:13:44Z",
-   "status": "playable",
+   "status": "started",
    "current": {
-    "checkedAt": "2026-12-25T23:25:18Z",
-    "line": -3.5,
-    "price": -117,
-    "edgePts": 2.02,
-    "lineObservedAt": "2026-12-25T23:12:22Z"
+    "checkedAt": "2026-12-26T03:31:41Z"
    },
    "rank": 4,
    "originallyListedStakeUnits": 0.0
@@ -481,13 +488,9 @@
    },
    "note": "model -1.2 vs market -4.5: leans GS by 3.3 pts (threshold 3.0)",
    "lockedAt": "2026-12-25T11:13:44Z",
-   "status": "playable",
+   "status": "started",
    "current": {
-    "checkedAt": "2026-12-25T23:25:18Z",
-    "line": 4.5,
-    "price": -110,
-    "edgePts": 3.27,
-    "lineObservedAt": "2026-12-25T23:12:38Z"
+    "checkedAt": "2026-12-26T03:31:41Z"
    },
    "rank": 1,
    "originallyListedStakeUnits": 0.0
