@@ -173,12 +173,23 @@
    },
    "note": "model -2.5 vs market -8.5: leans IND by 6.0 pts (threshold 2.0)",
    "lockedAt": "2026-12-26T10:48:26Z",
-   "status": "started",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-12-27T00:12:52Z"
    },
    "rank": 2,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "result": {
+    "outcome": "loss",
+    "homeScore": 23,
+    "awayScore": 41,
+    "units": -0.0
+   },
+   "clv": {
+    "points": -1.0,
+    "closeLine": 9.5,
+    "source": "last available pre-start ledger snapshot"
+   }
   },
   {
    "id": "nba:401910194",
@@ -271,7 +282,7 @@
    },
    "note": "model -4.9 vs market -8.5: leans LAC by 3.6 pts (threshold 3.0)",
    "lockedAt": "2026-12-26T10:48:26Z",
-   "status": "playable",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-12-27T00:12:52Z",
     "line": 9.5,
@@ -280,7 +291,18 @@
     "lineObservedAt": "2026-12-27T00:00:54Z"
    },
    "rank": 1,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "result": {
+    "outcome": "loss",
+    "homeScore": 100,
+    "awayScore": 122,
+    "units": -0.0
+   },
+   "clv": {
+    "points": -1.0,
+    "closeLine": 9.5,
+    "source": "last available pre-start ledger snapshot"
+   }
   }
  ]
 }
