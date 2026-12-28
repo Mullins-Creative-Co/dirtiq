@@ -722,12 +722,23 @@
    },
    "note": "model +7.5 vs market +11.5: leans WSH by 4.0 pts (threshold 3.0)",
    "lockedAt": "2026-12-27T06:42:58Z",
-   "status": "started",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-12-28T00:31:57Z"
    },
    "rank": 2,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "result": {
+    "outcome": "loss",
+    "homeScore": 123,
+    "awayScore": 104,
+    "units": -0.0
+   },
+   "clv": {
+    "points": 1.0,
+    "closeLine": 10.5,
+    "source": "last available pre-start ledger snapshot"
+   }
   },
   {
    "id": "nba:401910197",
@@ -820,12 +831,23 @@
    },
    "note": "model +2.5 vs market +9.5: leans CHA by 7.0 pts (threshold 3.0)",
    "lockedAt": "2026-12-27T06:42:58Z",
-   "status": "started",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-12-28T00:31:57Z"
    },
    "rank": 1,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "result": {
+    "outcome": "win",
+    "homeScore": 123,
+    "awayScore": 129,
+    "units": 0.0
+   },
+   "clv": {
+    "points": -1.0,
+    "closeLine": 10.5,
+    "source": "last available pre-start ledger snapshot"
+   }
   },
   {
    "id": "nba:401910203",
@@ -918,7 +940,7 @@
    },
    "note": "model +4.8 vs market +9.5: leans IND by 4.7 pts (threshold 3.0)",
    "lockedAt": "2026-12-27T06:42:58Z",
-   "status": "playable",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-12-28T00:31:57Z",
     "line": 11.5,
@@ -927,7 +949,18 @@
     "lineObservedAt": "2026-12-28T00:14:49Z"
    },
    "rank": 5,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "result": {
+    "outcome": "loss",
+    "homeScore": 125,
+    "awayScore": 102,
+    "units": -0.0
+   },
+   "clv": {
+    "points": -3.0,
+    "closeLine": 12.5,
+    "source": "last available pre-start ledger snapshot"
+   }
   },
   {
    "id": "nfl:2026_16_JAX_DAL",
@@ -1020,7 +1053,7 @@
    },
    "note": "model -7.2 vs market -3.5: leans JAX by 3.7 pts (threshold 2.0)",
    "lockedAt": "2026-12-27T06:42:58Z",
-   "status": "playable",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-12-28T00:31:57Z",
     "line": -3.0,
@@ -1029,7 +1062,18 @@
     "lineObservedAt": "2026-12-28T00:14:25Z"
    },
    "rank": 10,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "result": {
+    "outcome": "win",
+    "homeScore": 24,
+    "awayScore": 30,
+    "units": 0.0
+   },
+   "clv": {
+    "points": -0.5,
+    "closeLine": -3.0,
+    "source": "last available pre-start ledger snapshot"
+   }
   },
   {
    "id": "nba:401910204",
@@ -1122,7 +1166,7 @@
    },
    "note": "model -2.5 vs market +1.5: leans MIN by 4.0 pts (threshold 3.0)",
    "lockedAt": "2026-12-28T00:31:52Z",
-   "status": "playable",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-12-28T00:31:57Z",
     "line": 1.5,
@@ -1130,7 +1174,18 @@
     "edgePts": 3.98,
     "lineObservedAt": "2026-12-28T00:14:49Z"
    },
-   "rank": 3
+   "rank": 3,
+   "result": {
+    "outcome": "win",
+    "homeScore": 105,
+    "awayScore": 104,
+    "units": 0.0
+   },
+   "clv": {
+    "points": 0.0,
+    "closeLine": 1.5,
+    "source": "last available pre-start ledger snapshot"
+   }
   },
   {
    "id": "nba:401910205",
@@ -1223,7 +1278,7 @@
    },
    "note": "model -4.8 vs market -8.5: leans LAC by 3.7 pts (threshold 3.0)",
    "lockedAt": "2026-12-27T06:42:58Z",
-   "status": "playable",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-12-28T00:31:57Z",
     "line": 9.5,
@@ -1232,7 +1287,18 @@
     "lineObservedAt": "2026-12-28T00:14:49Z"
    },
    "rank": 7,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "result": {
+    "outcome": "win",
+    "homeScore": 117,
+    "awayScore": 119,
+    "units": 0.0
+   },
+   "clv": {
+    "points": -3.0,
+    "closeLine": 11.5,
+    "source": "last available pre-start ledger snapshot"
+   }
   },
   {
    "id": "nba:401910206",
@@ -1325,7 +1391,7 @@
    },
    "note": "model +3.2 vs market -1.5: leans LAL by 4.7 pts (threshold 3.0)",
    "lockedAt": "2026-12-28T00:31:52Z",
-   "status": "playable",
+   "status": "graded",
    "current": {
     "checkedAt": "2026-12-28T00:31:57Z",
     "line": 1.5,
@@ -1333,7 +1399,18 @@
     "edgePts": 4.7,
     "lineObservedAt": "2026-12-28T00:14:49Z"
    },
-   "rank": 6
+   "rank": 6,
+   "result": {
+    "outcome": "win",
+    "homeScore": 110,
+    "awayScore": 98,
+    "units": 0.0
+   },
+   "clv": {
+    "points": 3.0,
+    "closeLine": -1.5,
+    "source": "last available pre-start ledger snapshot"
+   }
   }
  ]
 }
