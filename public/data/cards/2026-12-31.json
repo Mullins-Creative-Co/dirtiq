@@ -1063,12 +1063,23 @@
    },
    "note": "model +7.1 vs market -1.5: leans KENN by 8.6 pts (threshold 3.0)",
    "lockedAt": "2026-12-31T11:50:46Z",
-   "status": "started",
+   "status": "graded",
    "current": {
     "checkedAt": "2027-01-01T01:14:51Z"
    },
    "rank": 1,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "result": {
+    "outcome": "loss",
+    "homeScore": 61,
+    "awayScore": 65,
+    "units": -0.0
+   },
+   "clv": {
+    "points": 0.0,
+    "closeLine": 1.5,
+    "source": "last available pre-start ledger snapshot"
+   }
   },
   {
    "id": "nba:401910232",
@@ -1161,12 +1172,23 @@
    },
    "note": "model -7.3 vs market -12.5: leans NO by 5.2 pts (threshold 3.0)",
    "lockedAt": "2026-12-31T11:50:46Z",
-   "status": "started",
+   "status": "graded",
    "current": {
     "checkedAt": "2027-01-01T01:14:51Z"
    },
    "rank": 7,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "result": {
+    "outcome": "win",
+    "homeScore": 111,
+    "awayScore": 116,
+    "units": 0.0
+   },
+   "clv": {
+    "points": 1.0,
+    "closeLine": 11.5,
+    "source": "last available pre-start ledger snapshot"
+   }
   },
   {
    "id": "nfl:2026_17_BAL_CIN",
@@ -1259,7 +1281,7 @@
    },
    "note": "model +6.6 vs market +11.5: leans BAL by 4.9 pts (threshold 2.0)",
    "lockedAt": "2026-12-31T11:50:46Z",
-   "status": "playable",
+   "status": "graded",
    "current": {
     "checkedAt": "2027-01-01T01:14:51Z",
     "line": 10.5,
@@ -1268,7 +1290,18 @@
     "lineObservedAt": "2027-01-01T00:56:18Z"
    },
    "rank": 11,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "result": {
+    "outcome": "win",
+    "homeScore": 37,
+    "awayScore": 30,
+    "units": 0.0
+   },
+   "clv": {
+    "points": 1.0,
+    "closeLine": 10.5,
+    "source": "last available pre-start ledger snapshot"
+   }
   }
  ]
 }
