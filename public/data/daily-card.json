@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
- "generatedAt": "2027-01-01T20:29:43Z",
- "forecastsRefreshedAt": "2027-01-01T20:22:06Z",
+ "generatedAt": "2027-01-02T00:26:17Z",
+ "forecastsRefreshedAt": "2027-01-02T00:12:34Z",
  "unit": "1 unit = 1% of bankroll",
  "rules": [
   "Spread picks in NFL, NBA and college basketball; one pick per game, including unstaked tracking picks. College football is off the card: forecast and tracked in the ledger only.",
@@ -15,7 +15,7 @@
   "A pick is locked at the line it was first listed with and graded at that line."
  ],
  "evidence": "Stakes require both documented evidence conditions; each pick shows its sport's backtest record and gate. Unstaked picks remain tracked. Historical bucket frequencies are not per-game probabilities.",
- "priced": 11,
+ "priced": 5,
  "qualified": 2,
  "stakingGates": {
   "nfl": {
@@ -66,19 +66,19 @@
  },
  "totalUnits": 0.0,
  "record": {
-  "days": 49,
-  "wins": 215,
+  "days": 50,
+  "wins": 216,
   "losses": 238,
   "pushes": 0,
   "units": -9.564,
   "staked": 32.5,
   "roi": -0.2943,
-  "unstakedGraded": 397,
+  "unstakedGraded": 398,
   "clv": {
-   "count": 454,
-   "meanPts": 0.33370044052863435,
-   "totalPts": 151.5,
-   "positiveRate": 0.3788546255506608
+   "count": 455,
+   "meanPts": 0.3373626373626374,
+   "totalPts": 153.5,
+   "positiveRate": 0.3802197802197802
   }
  },
  "picks": [
@@ -173,12 +173,23 @@
    },
    "note": "model +8.1 vs market +4.5: leans SHU by 3.6 pts (threshold 3.0)",
    "lockedAt": "2027-01-01T09:11:22Z",
-   "status": "started",
+   "status": "graded",
    "current": {
     "checkedAt": "2027-01-01T20:29:45Z"
    },
    "rank": 3,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "clv": {
+    "points": 2.0,
+    "closeLine": -6.5,
+    "source": "last available pre-start ledger snapshot"
+   },
+   "result": {
+    "outcome": "win",
+    "homeScore": 89,
+    "awayScore": 72,
+    "units": 0.0
+   }
   },
   {
    "id": "nba:401910238",
@@ -273,11 +284,11 @@
    "lockedAt": "2027-01-01T09:11:22Z",
    "status": "playable",
    "current": {
-    "checkedAt": "2027-01-01T20:29:45Z",
-    "line": 12.5,
-    "price": -114,
-    "edgePts": 6.41,
-    "lineObservedAt": "2027-01-01T20:19:21Z"
+    "checkedAt": "2027-01-02T00:26:22Z",
+    "line": 11.5,
+    "price": -106,
+    "edgePts": 5.41,
+    "lineObservedAt": "2027-01-02T00:07:58Z"
    },
    "rank": 2,
    "originallyListedStakeUnits": 0.0
@@ -375,11 +386,11 @@
    "lockedAt": "2027-01-01T09:11:22Z",
    "status": "playable",
    "current": {
-    "checkedAt": "2027-01-01T20:29:45Z",
+    "checkedAt": "2027-01-02T00:26:22Z",
     "line": 13.5,
     "price": -112,
     "edgePts": 8.54,
-    "lineObservedAt": "2027-01-01T20:19:21Z"
+    "lineObservedAt": "2027-01-02T00:07:58Z"
    },
    "rank": 1,
    "originallyListedStakeUnits": 0.0
