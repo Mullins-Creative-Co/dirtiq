@@ -282,7 +282,7 @@
    },
    "note": "model -6.1 vs market -11.5: leans MIL by 5.4 pts (threshold 3.0)",
    "lockedAt": "2027-01-01T09:11:22Z",
-   "status": "playable",
+   "status": "graded",
    "current": {
     "checkedAt": "2027-01-02T00:26:22Z",
     "line": 11.5,
@@ -291,7 +291,18 @@
     "lineObservedAt": "2027-01-02T00:07:58Z"
    },
    "rank": 2,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "result": {
+    "outcome": "loss",
+    "homeScore": 101,
+    "awayScore": 113,
+    "units": -0.0
+   },
+   "clv": {
+    "points": 0.0,
+    "closeLine": 11.5,
+    "source": "last available pre-start ledger snapshot"
+   }
   },
   {
    "id": "nba:401910239",
@@ -384,7 +395,7 @@
    },
    "note": "model +5.0 vs market +14.5: leans DAL by 9.5 pts (threshold 3.0)",
    "lockedAt": "2027-01-01T09:11:22Z",
-   "status": "playable",
+   "status": "graded",
    "current": {
     "checkedAt": "2027-01-02T00:26:22Z",
     "line": 13.5,
@@ -393,7 +404,18 @@
     "lineObservedAt": "2027-01-02T00:07:58Z"
    },
    "rank": 1,
-   "originallyListedStakeUnits": 0.0
+   "originallyListedStakeUnits": 0.0,
+   "result": {
+    "outcome": "win",
+    "homeScore": 104,
+    "awayScore": 114,
+    "units": 0.0
+   },
+   "clv": {
+    "points": 1.0,
+    "closeLine": 13.5,
+    "source": "last available pre-start ledger snapshot"
+   }
   }
  ]
 }
